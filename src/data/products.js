@@ -107,7 +107,8 @@ const products = [
             "https://res.cloudinary.com/rmmufvrh/image/upload/v1795355867/LenovoThinkCentreM720Sside.jpg"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "out"
     },
 
     {
@@ -576,7 +577,8 @@ const products = [
             "https://res.cloudinary.com/rmmufvrh/image/upload/v1795361512/95369892_0732134195.jpg"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -1401,7 +1403,8 @@ const products = [
             "https://res.cloudinary.com/rmmufvrh/image/upload/v1795531168/20200302_195146__75232.1584125278.1280.1280__30604.jpg"
         ],
         options: [],
-        category: "PC Accessories"
+        category: "PC Accessories",
+        status: "out"
     },
 
     
