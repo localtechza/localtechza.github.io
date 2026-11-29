@@ -13,6 +13,7 @@ about
 returns
 terms
 privacy
+products/refurbished-dell-xps-8930-tower-i7-9th-gen-16gb-ddr4-512gb-nvme-nvidia-geforce-rtx-2060-computer
 products/dell-pro-slim-qcs1250-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo
 products/refurbished-hp-elitedesk-800-g5-mini-pc-i5-9th-gen-16gb-ddr4-256gb-ssd-computer
 products/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer

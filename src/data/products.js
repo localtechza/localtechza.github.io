@@ -22,6 +22,25 @@ const products = [
     // Desktop PCs
     // =====================
     {
+        id: 79,
+        handle: "refurbished-dell-xps-8930-tower-i7-9th-gen-16gb-ddr4-512gb-nvme-nvidia-geforce-rtx-2060-computer",
+        title: "REFURBISHED - DELL XPS 8930 TOWER - I7 9TH GEN - 16GB DDR4 - 512GB NVME - NVIDIA GEFORCE RTX 2060 - COMPUTER",
+        description: "The Dell XPS 8930 Tower delivers reliable performance for work and play. This refurbished desktop PC features a powerful Intel Core i7 processor, 16GB of DDR4 memory and a fast 512GB NVMe SSD. It also includes an NVIDIA GeForce RTX 2060 graphics card, making it a solid choice for users needing extra power.\n\nCONDITION/GRADE:\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nDell\n\nMODEL:\nXPS 8930\n\nFORM FACTOR:\nTower\n\nCPU:\nIntel® Core™ i7-9700\n\nGPU:\nNvidia GeForce RTX 2060\n\nRAM:\n16GB DDR4\n\nSSD:\n512GB NVMe Solid-State Drive\n\nGPU Memory:\n6GB GDDR6\n\nMemory Interface:\n192-bit\n\nMemory Bandwidth:\nUp to 336GB/s\n\nNVIDIA CUDA® Cores:\n1920\n\nSystem Interface:\nPCI Express 3.0 x16\n\nIntel® UHD Graphics 630\n\nDisplay:\nNo Monitor\n\nOptical Drive:\nNone\n\nPorts:\n2 x USB 2.0\n6 x USB 3.0\nHeadphone/Microphone combo port\n1 x Display port\n1 x HDMI\n1 x RJ-45\n1 x Type-C\n\nOperating System:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n\nDELL XPS 8930 TOWER\nPower Cable\n\nWARRANTY:\n\n12 Months",
+        price: 10950.00,
+        images: {
+            "REFURBISHED - DELL XPS 8930 TOWER - I7 9TH GEN - 16GB DDR4 - 512GB NVME - NVIDIA GEFORCE RTX 2060 - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/61025338-5641972329-3.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/59957229-5224999687.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/61025338-3069742777.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/61025338-7551954605.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/s-l1600-1.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
         id: 78,
         handle: "dell-pro-slim-qcs1250-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo",
         title: "DELL PRO SLIM QCS1250 - I5 14TH GEN - 16GB DDR5 - 512GB NVME - COMPUTER - DEMO",
