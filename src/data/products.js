@@ -349,6 +349,46 @@ const products = [
     // =====================
     // Laptops
     // =====================
+    {
+        id: 83,
+        handle: "refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade",
+        title: "REFURBISHED - DELL PRECISION 5570 - I7 12TH GEN - 64GB DDR5 - 1TB NVME - NVIDIA RTX A1000 - 15.6INCH - LAPTOP - AUTOCAD WORKSTATION - C-GRADE",
+        description: "The Dell Precision 5570 mobile workstation delivers powerful performance for professionals. This refurbished laptop features a 12th generation Intel Core i7 processor, 64GB of DDR5 memory, and a spacious 1TB NVMe SSD. With dedicated NVIDIA RTX A1000 graphics and a 15.6-inch display, it is perfectly suited for demanding tasks like AutoCAD and other professional workloads. \n\nCONDITION/GRADE: REFURBISHED GRADE: C-Grade\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nPrecision 5570\n\nCPU:\nIntel® Core™ I7-12800H\n\nRAM:\n64GB DDR5\n\nSSD:\n1TB NVMe Solid-State Drive\n\nGPU:\nNVIDIA RTX A1000\n\nGPU Memory:\n4GB\n\nGPU Type:\nGDDR6\n\nCUDA Cores:\n2048\n\nMemory interface:\n128-bit\n\nIntel® Iris® Xe Graphics:\nIntegrated\n\nDISPLAY:\n15.6\" Full HD\n\nLED-backlit:\nYes\n\n16:10 Aspect Ratio:\nYes\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nHD Audio\n\nWaves:\nYes\n\nWEBCAM:\nHD\n\nNETWORKING:\nBluetooth\n\nWi-Fi 5 (802.11ac)\n\nPORTS:\n2 x Type-C\n\n1 x Type-C Charging port\n\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Precision 5570\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 15950.00,
+        images: {
+            "REFURBISHED - DELL PRECISION 5570 - I7 12TH GEN - 64GB DDR5 - 1TB NVME - NVIDIA RTX A1000 - 15.6INCH - LAPTOP - AUTOCAD WORKSTATION - C-GRADE": "https://localtechza.co.za/images/Laptops/dellprecision5560laptoprefurbished-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/dellprecision5560workstationlaptoprefurbished2.webp",
+            "https://localtechza.co.za/images/Laptops/dell5570c2.webp",
+            "https://localtechza.co.za/images/Laptops/dellprecision5560workstationlaptoprefurbished5.webp",
+            "https://localtechza.co.za/images/Laptops/dellprecision5560workstationlaptoprefurbished1.webp",
+            "https://localtechza.co.za/images/Laptops/dellprecision5560workstationlaptoprefurbished4.webp",
+            "https://localtechza.co.za/images/Laptops/dellprecision5560workstationlaptoprefurbished3.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
+        id: 82,
+        handle: "refurbished-hp-dragonfly-g4-i7-13th-gen-16gb-ddr5-256gb-nvme-13-5-inch-laptop",
+        title: "REFURBISHED - HP DRAGONFLY G4 - I7 13TH GEN - 16GB DDR5 - 256GB NVME - 13.5 INCH - LAPTOP",
+        description: "The HP Dragonfly G4 is a premium, ultra-light business laptop designed for professionals who require portability, performance and advanced security. With its sleek design, powerful 13th Generation Intel processor and high-quality 13.5-inch display, it is ideal for business travel and everyday productivity.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nDragonfly G4\n\nPROCESSOR:\nIntel® Core™ i7-1365U\n12 MB Intel® Smart Cache\n\nPROCESSOR SPEED:\nPerformance-core Base Frequency: 1.80GHz\nEfficient-core Max Turbo Frequency: 3.90GHz\nPerformance-core Max Turbo Frequency: 5.20GHz\n\nPROCESSOR CORES - THREADS:\n10 Cores\n12 Threads\n\nMEMORY:\n16GB DDR5\n\nSTORAGE:\n256GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel® Iris® Xe Graphics eligible\n\nDISPLAY:\n13.5\" FHD\nLED-backlit\nAnti-glare screen\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nYes\n\nWEBCAM:\nYes\n\nNETWORKING:\nWi-Fi\nBluetooth\n\nPORTS:\n1 x USB 3.2\n2 x Type-C\n1 x HDMI\n1 x Headphone / Microphone Combo Jack\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP DRAGONFLY G4\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 15950.00,
+        images: {
+            "REFURBISHED - HP DRAGONFLY G4 - I7 13TH GEN - 16GB DDR5 - 256GB NVME - 13.5 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/hpdragonflyg4.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/hpdragonflyg42.webp",
+            "https://localtechza.co.za/images/Laptops/hpdragonflyg41.webp",
+            "https://localtechza.co.za/images/Laptops/hpdragonflyg43.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    
     
     {
         id: 55,
@@ -717,6 +757,60 @@ const products = [
     // =====================
     // Mini PCs
     // =====================
+    {
+        id: 84,
+        handle: "refurbished-lenovo-thinkcentre-neo-50q-gen-4-mini-pc-i5-13th-gen-16gb-ddr4-512gb-nvme-mini-pc",
+        title: "REFURBISHED - LENOVO THINKCENTRE NEO 50Q GEN 4 MINI PC - I5 13TH GEN - 16GB DDR4 - 512GB NVME - MINI PC",
+        description: "The Lenovo ThinkCentre Neo 50q Gen 4 Mini PC is a compact and efficient business computer designed for reliable everyday performance. Perfect for modern offices, home workstations, or small workspaces, this refurbished desktop offers powerful Intel processing and fast SSD storage in a space-saving design.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND & MODEL:\nLenovo ThinkCentre Neo 50q Gen 4\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nIntel® Core™ i5-13420H\n\nPROCESSOR CORES – THREADS:\nCores: 8\nThreads: 12\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n500GB NVMe Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics for 13th Gen Intel® Processors\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\nWiFi\n\nPORTS & CONNECTIVITY:\nFront Ports\n1 × USB 3.2 Gen 1\n1 × USB-C (Gen 1)\n1 × Headset jack \nRear Ports\n4 × USB 3.2 Gen 1\n1 x DisplayPort\n1 x HDMI\n1 x RJ-45 Ethernet \n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre Neo 50Q GEN 4\nPower Cable\n\nWARRANTY:\n12 months",
+        price: 9950.00,
+        images: {
+            "REFURBISHED - LENOVO THINKCENTRE NEO 50Q GEN 4 MINI PC - I5 13TH GEN - 16GB DDR4 - 512GB NVME - MINI PC": "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentreneo50qgen4minipc1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentreneo50qgen4minipc33.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentreneo50qgen4minipc32.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentreneo50qgen4minipc2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentreneo50qgen4minipc.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 81,
+        handle: "refurbished-dell-optiplex-7010-plus-sff-i7-13th-gen-16gb-ddr5-512gb-nvme-4gb-amd-radeon-rx-6500-computer",
+        title: "REFURBISHED - DELL OPTIPLEX 7010 PLUS SFF - I7 13TH GEN - 16GB DDR5 - 512GB NVME - 4GB AMD RADEON RX 6500 - COMPUTER",
+        description: "The Dell OptiPlex 7010 PLUS SFF is a powerful and compact business desktop that delivers reliable performance for work and everyday tasks. Featuring a fast Intel Core i7 processor, 16GB of DDR5 memory and a speedy 512GB NVMe SSD, this system is ready to handle your productivity needs with ease.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 7010 PLUS\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i7-13700\n\nBASE FREQUENCY:\n2.10 GHz\n\nMAX TURBO FREQUENCY:\n5.20 GHz\n\nCORES – THREADS:\n16 Cores\n24 Threads\n\nRAM:\n16GB DDR5\n\nSSD:\n512GB NVMe Solid State Drive\n\nGPU:\nAMD Radeon RX 6500\n\nIntel® UHD Graphics 770\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\nHeadphone/Microphone combo port\n1 x LAN Port\n3 x DisplayPorts\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell OptiPlex 7010 SFF\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 15950.00,
+        images: {
+            "REFURBISHED - DELL OPTIPLEX 7010 PLUS SFF - I7 13TH GEN - 16GB DDR5 - 512GB NVME - 4GB AMD RADEON RX 6500 - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex7010plus.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex7010plus2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex7010plus1.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex7010plus3.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 80,
+        handle: "dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo",
+        title: "DELL OPTIPLEX 7020 SFF - I5 14TH GEN - 16GB DDR5 - 512GB NVME - COMPUTER - DEMO",
+        description: "The Dell OptiPlex 7020 SFF is a compact and dependable business desktop designed for everyday office work, productivity, multitasking, and professional applications. Its Small Form Factor design makes it an excellent choice for workplaces where desk space is limited.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 7020\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ I5 14500\n\n24 MB Intel® Smart Cache\n\nBASE FREQUENCY:\n2.50 GHz\n\nMAX TURBO FREQUENCY:\n5.00 GHz\n\nPERFORMANCE-CORE FREQUENCY:\n5.00 GHz\n\nCORES – THREADS:\n14 Cores\n20 Threads\n\nRAM:\n16GB DDR5\n\nSSD:\n512GB NVMe Solid State Drive\n\nGPU:\nIntel® UHD Graphics 770\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\nHeadphone/Microphone combo port\n1 x LAN Port\n1 x Type-C\n1 x DisplayPorts\n1 x HDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell OptiPlex 7020 SFF\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 13950.00,
+        images: {
+            "DELL OPTIPLEX 7020 SFF - I5 14TH GEN - 16GB DDR5 - 512GB NVME - COMPUTER - DEMO": "https://localtechza.co.za/images/Desktop%20PCs/1e49abeb466247dee6c3b385564d8903c48c4271-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/8d305a7fac.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/359e25fe9e.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
     {
         id: 73,
         handle: "refurbished-5-x-hp-elitedesk-705-g4-mini-pc-amd-ryzen-3-pro-8gb-ddr4-256gb-ssd-computer",
@@ -1250,6 +1344,44 @@ const products = [
     // =====================
     // Monitors
     // =====================
+    {
+        id: 86,
+        handle: "dell-se2426h-24inch-fhd-led-144hz-computer-monitor-new",
+        title: "DELL SE2426H - 24INCH - FHD - LED - 144HZ - COMPUTER MONITOR - NEW",
+        description: "Elevate your setup with the Dell SE2426H 24-inch monitor. Featuring Full HD resolution and a smooth 144Hz refresh rate, this LED display delivers crisp visuals and fluid motion for work or play. Its slim bezel and anti-glare screen make it a great addition to any home office or everyday computing space.\n\nCONDITION/GRADE: NEW\n\nSPECIFICATIONS:\nBRAND:\nDELL\n\nMODEL:\nSE2426H\n\nDISPLAY SIZE:\n24-inch\n\nRESOLUTION:\nFull HD (1920 × 1080)\n\nPANEL TYPE:\nIPS LED\n\nREFRESH RATE:\n144Hz\n\nRESPONSE TIME:\n1ms MPRT\n\nASPECT RATIO:\n16:9\n\nBRIGHTNESS:\n300 cd/m²\n\nCONTRAST RATIO:\n1000:1\n\nVIEWING ANGLES:\n178° horizontal / 178° vertical\n\nCOLOUR SUPPORT:\n16.7 million colours\n\nADAPTIVE SYNC:\nAMD FreeSync\n\nSCREEN SURFACE:\nAnti-glare\n\nCONNECTIVITY:\n2 × HDMI 1.4\n\nVESA MOUNTING:\n100 × 100 mm\n\nSTAND ADJUSTMENTS:\nTilt (-5° to +21°)\n\nCOLOUR:\nBlack\n\nBOX CONTENTS:\nWhat's in the box?\nDell SE2426H\nPower cable\nHDMI Cable\n\nWARRANTY:\n12 Months",
+        price: 2950.00,
+        images: {
+            "DELL SE2426H - 24INCH - FHD - LED - 144HZ - COMPUTER MONITOR - NEW": "https://localtechza.co.za/images/Monitors/dellse2426h11.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Monitors/dell24-inchmonitorproductshot6.webp",
+            "https://localtechza.co.za/images/Monitors/dellse2426h24.webp",
+            "https://localtechza.co.za/images/Monitors/dellse2h33.webp",
+            "https://localtechza.co.za/images/Monitors/dellse2426h42.webp"
+        ],
+        options: [],
+        category: "Monitors"
+    },
+
+    {
+        id: 85,
+        handle: "dell-se2726h-27inch-fhd-led-144hz-computer-monitor-new",
+        title: "DELL SE2726H - 27INCH - FHD - LED - 144HZ - COMPUTER MONITOR - NEW",
+        description: "The Dell SE2726H is a 27-inch Full HD monitor designed for home, office and entertainment use. Featuring IPS panel technology, a smooth 144Hz refresh rate and AMD FreeSync, it delivers sharp visuals, vibrant colours and fluid on-screen performance.\n\nREFURBISHED GRADE: NEW\n\nSPECIFICATIONS:\n\nBRAND:\nDell\n\nMODEL:\nSE2726H\n\nSIZE:\n27 inch\n\nRESOLUTION:\n1920 x 1080 pixels\n\nREFRESH RATE:\n144Hz\n\nPANEL TYPE:\nIPS\n\nBACKLIGHT:\nLED\n\nBRIGHTNESS:\n300 cd/m2\n\nCONTRAST RATIO:\n1000:1\n\nAMD FREESYNC:\nYes\n\nVIEWING ANGLE:\n178° horizontal / 178° vertical\n\nVESA MOUNTING:\n100 x 100 mm\n\nSTAND ADJUSTMENTS:\nTilt\n\nTILT:\n-5° / +21°\n\nPRODUCT COLOUR:\nBlack\n\nWEIGHT:\n4.46 kg\n\nPORTS AND SLOTS:\nSecurity lock slot\nPower connector\n2x HDMI\n\nBOX CONTENTS:\n\nWhat's in the box?\nDell SE2726H\nPower cable\nHDMI Cable\n\nWARRANTY:\n12 Months",
+        price: 3450.00,
+        images: {
+            "DELL SE2726H - 27INCH - FHD - LED - 144HZ - COMPUTER MONITOR - NEW": "https://localtechza.co.za/images/Monitors/dellse2426h1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Monitors/dellse2726hnew.webp",
+            "https://localtechza.co.za/images/Monitors/dellse2426h2.webp",
+            "https://localtechza.co.za/images/Monitors/dellse2h3.webp",
+            "https://localtechza.co.za/images/Monitors/dellse2426h4.webp"
+        ],
+        options: [],
+        category: "Monitors"
+    },
+
     {
         id: 7,
         handle: "dell-p2724deb-27inch-wqhd-led-video-conferencing-computer-monitor-demo",
