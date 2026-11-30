@@ -7,6 +7,106 @@ import { useAuth } from '../../context/AuthContext';
 import { recordView } from '../../utils/viewed';
 import { productStatus } from '../../utils/productStatus';
 
+// Descriptions are written with blank lines between paragraphs and "- " in
+// front of feature lines. Older/raw imports can arrive as one long block, so
+// tidy those into the same shape before rendering.
+const BULLET_PREFIX = /^\s*(?:[-•*]|\d+[.)])\s+/;
+const FEATURE_START = /^(?:supports|features|automatically|compatible|includes|delivers|provides|offers|ensures|allows|works with|designed to|helps|equipped with|boasts|comes with|uses|built with|connects|operates|reduces|protects|boosts|eliminates)\b/i;
+const PARAGRAPH_BREAK = /^(?:users have praised|customers have|many users|don[’']t let|order your|get yours|say goodbye)\b/i;
+const DESIGN_BREAK = /^the\b.{0,90}\bis designed\b/i;
+
+function formatPlainDescription(description) {
+    const value = String(description || "").replace(/\r\n/g, "\n").trim();
+    if (!value || /\n/.test(value)) return value;
+    // Never reformat a proper spec sheet — those line breaks are intentional.
+    if (/SPECIFICATIONS|CONDITION\/GRADE|WARRANTY|BOX CONTENTS|WHAT'S IN THE BOX/i.test(value)) return value;
+    if (value.length < 300) return value;
+
+    const sentences = value
+        .replace(/\s+/g, " ")
+        // Raw supplier copy often runs feature sentences together without a
+        // full stop (e.g. "...streaming Features 2dBi antennas...").
+        .replace(/([a-z,;:])\s+(?=(?:Supports|Features|Automatically|Compatible|Users have praised|Don[’']t let|Upgrade your|Experience the)\b)/g,
+            "$1. ")
+        .split(/(?<=[.!?])\s+(?=[A-Z0-9])/)
+        .map(sentence => sentence.trim())
+        .filter(Boolean);
+    if (sentences.filter(sentence => FEATURE_START.test(sentence)).length < 2) return value;
+
+    const parts = [];
+    let paragraph = [];
+    let bullets = [];
+    const flushParagraph = () => {
+        if (paragraph.length) parts.push(paragraph.join(" "));
+        paragraph = [];
+    };
+    const flushBullets = () => {
+        if (bullets.length) parts.push(bullets.join("\n"));
+        bullets = [];
+    };
+
+    sentences.forEach((sentence, index) => {
+        if (FEATURE_START.test(sentence)) {
+            flushParagraph();
+            bullets.push(`- ${sentence}`);
+            return;
+        }
+        flushBullets();
+        if (index === 0 || PARAGRAPH_BREAK.test(sentence) || DESIGN_BREAK.test(sentence)) {
+            flushParagraph();
+        }
+        paragraph.push(sentence);
+    });
+    flushParagraph();
+    flushBullets();
+    return parts.join("\n\n");
+}
+
+function renderDescription(description) {
+    const text = formatPlainDescription(description);
+    if (!text) return null;
+    const nodes = [];
+    let key = 0;
+
+    text.split(/\n\s*\n/).forEach(block => {
+        const lines = block.split("\n").map(line => line.trim()).filter(Boolean);
+        if (!lines.length) return;
+
+        const flushParagraph = linesToRender => {
+            if (linesToRender.length) {
+                nodes.push(<p key={`p${key++}`}>{linesToRender.join('\n')}</p>);
+            }
+        };
+        const flushBullets = linesToRender => {
+            if (linesToRender.length) {
+                nodes.push(
+                    <ul className="product-description-list" key={`u${key++}`}>
+                        {linesToRender.map((line, i) => <li key={i}>{line}</li>)}
+                    </ul>
+                );
+            }
+        };
+
+        let paragraph = [];
+        let bullets = [];
+        lines.forEach(line => {
+            if (BULLET_PREFIX.test(line)) {
+                flushParagraph(paragraph);
+                paragraph = [];
+                bullets.push(line.replace(BULLET_PREFIX, ''));
+            } else {
+                flushBullets(bullets);
+                bullets = [];
+                paragraph.push(line);
+            }
+        });
+        flushParagraph(paragraph);
+        flushBullets(bullets);
+    });
+
+    return nodes;
+}
+
 const ProductDetails = () => {
     const { handle } = useParams();
     const navigate = useNavigate();
@@ -274,9 +374,9 @@ const ProductDetails = () => {
                     ✓ Free courier delivery on orders over R1500
                 </p>
 
-                {/* Description comes last */}
+                {/* Description comes last — paragraphs and real bullets */}
                 <div className="product-description">
-                    <p>{product.description}</p>
+                    {renderDescription(product.description)}
                 </div>
             </div>
 

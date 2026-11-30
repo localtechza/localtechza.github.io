@@ -155,8 +155,32 @@
 .product-description p {
     font-size: 17px;
     color: #000;
-    margin: 0;
+    margin: 0 0 14px;
     white-space: pre-wrap;
+}
+
+.product-description p:last-child {
+    margin-bottom: 0;
+}
+
+.product-description-list {
+    margin: 0 0 14px;
+    padding-left: 22px;
+    font-size: 17px;
+    color: #000;
+}
+
+.product-description-list:last-child {
+    margin-bottom: 0;
+}
+
+.product-description-list li {
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+.product-description-list li:last-child {
+    margin-bottom: 0;
 }
 
 .product-option {
@@ -297,7 +321,8 @@ button.add-to-cart:focus {
         font-size: 22px;
     }
 
-    .product-description p {
+    .product-description p,
+    .product-description-list {
         font-size: 16px;
     }
 }
