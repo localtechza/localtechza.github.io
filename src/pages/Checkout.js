@@ -11,10 +11,15 @@ import "../styles/Checkout.css";
 // Where CheckoutResult picks the payment reference up after Paystack
 const PENDING_KEY = "lt_pending_payment";
 
-// Courier is FREE on every order. Set back to 120 to charge for it again —
-// this must match COURIER_FEE in backend/server.js or the invoice will
-// disagree with what the customer was shown at checkout.
-const COURIER_FEE = 0;
+// Courier pricing: free on orders of R1500 or more, R219 below that.
+// Product orders are courier-only (no pickup option at checkout).
+// Repair bookings already pay for their courier trips (R240), so booking
+// carts are never charged here — and repairs can still be dropped off at
+// the workshop in person.
+// Must match COURIER_FEE / FREE_SHIPPING_MIN in backend/server.js or the
+// invoice will disagree with what the customer was shown at checkout.
+const COURIER_FEE = 219;
+const FREE_SHIPPING_MIN = 1500;
 
 // Stitch reviewers need to reach the card checkout while the site is still
 // EFT-only for everyone else. Adding this token to the checkout URL turns the
@@ -46,7 +51,7 @@ const Checkout = () => {
         address: "",
     });
 
-    const [shippingOption, setShippingOption] = useState("pickup");
+    const [shippingOption, setShippingOption] = useState("courier");
     const [paymentMethod, setPaymentMethod] = useState(
         cardsEnabled ? "card" : "eft"
     );
@@ -57,9 +62,10 @@ const Checkout = () => {
     const hasSubmittedRef = useRef(false); // 🔥 prevents double checkout
 
     useEffect(() => {
-        // Arriving from the booking page? Prefill with the booking details
-        // and default to pickup — the R240 service charge already covers
-        // the courier trips, so no extra shipping fee should be added.
+        // Arriving from the booking page? Prefill with the booking details.
+        // The R240 service charge already covers the courier trips, and
+        // booking carts are exempt from the R219, so courier costs nothing
+        // extra here.
         const booking = location.state;
         if (booking && booking.fromBooking) {
             setFormData({
@@ -68,7 +74,7 @@ const Checkout = () => {
                 phone: booking.phone || "",
                 address: booking.address || "",
             });
-            setShippingOption("pickup");
+            setShippingOption("courier");
             return;
         }
 
@@ -88,7 +94,13 @@ const Checkout = () => {
     };
 
     const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
-    const shippingFee = shippingOption === "courier" ? COURIER_FEE : 0;
+    // Booking carts (repair courier trips already paid for separately at
+    // R240) never pick up the R219. Product orders are courier-only.
+    const isBookingCart = cart.some((item) => item && item.booking);
+    const shippingFee =
+        shippingOption === "courier" && !isBookingCart && total < FREE_SHIPPING_MIN
+            ? COURIER_FEE
+            : 0;
     const grandTotal = total + shippingFee;
 
     // Items the shop has taken off sale since they went into the cart —
@@ -109,7 +121,7 @@ const Checkout = () => {
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
             return "Enter a valid email address — we use it to link this order to your account and email your invoice.";
         }
-        if (!formData.address.trim()) return "Enter your delivery or pickup address.";
+        if (!formData.address.trim()) return "Enter your delivery address.";
         if (cart.length === 0) return "Your cart is empty.";
         if (hasBlockedItems) {
             return "Your cart has items that are out of stock or no longer " +
@@ -412,14 +424,16 @@ const Checkout = () => {
                     <input name="phone" value={formData.phone} onChange={handleChange} placeholder="Phone" />
                     <input name="address" value={formData.address} onChange={handleChange} placeholder="Address" />
 
-                    <select value={shippingOption} onChange={(e) => setShippingOption(e.target.value)}>
-                        <option value="pickup">Pickup from our workshop</option>
-                        <option value="courier">Courier — FREE on all orders</option>
-                    </select>
+                    {/* Product orders are courier-only — no pickup choice. */}
+                    <p className="checkout-delivery-line">🚚 Courier delivery to your address</p>
 
                     {shippingOption === "courier" && (
-                        <p className="checkout-free-shipping">
-                            🚚 Free courier shipping — you pay nothing extra for delivery.
+                        <p className={`checkout-free-shipping${shippingFee > 0 ? " checkout-shipping-charge" : ""}`}>
+                            {shippingFee > 0
+                                ? `🚚 Courier delivery: R${COURIER_FEE} — free on orders of R${FREE_SHIPPING_MIN} or more.`
+                                : isBookingCart
+                                    ? "🚚 Courier collection & return for your repair is already included."
+                                    : `🚚 Free courier delivery — your order is R${FREE_SHIPPING_MIN} or more.`}
                         </p>
                     )}
 
@@ -440,6 +454,9 @@ const Checkout = () => {
                     )}
 
                     <div className="total-summary">
+                        {shippingFee > 0 && (
+                            <p className="summary-shipping">Courier delivery: R{shippingFee.toFixed(2)}</p>
+                        )}
                         <h3>Total: R{grandTotal.toFixed(2)}</h3>
                     </div>
 

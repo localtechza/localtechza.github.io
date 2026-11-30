@@ -15,6 +15,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS = os.path.join(ROOT, "src", "data", "products.js")
+CATEGORIES = os.path.join(ROOT, "src", "data", "categories.js")
 OUT = os.path.join(ROOT, "public", "sitemap.xml")
 BASE = "https://localtechza.co.za"
 
@@ -68,16 +69,19 @@ for m in re.finditer(r"\{\s*\n\s*id:\s*(\d+),", text):
         continue  # hidden from the site, so not indexable
     handles.append(un_js_str(handle_m.group(1)))
 
+# Category pages are read straight out of src/data/categories.js, so a category
+# Product Lister creates is indexed by Google without editing this script.
+def category_pages():
+    try:
+        with open(CATEGORIES, "r", encoding="utf-8", newline="") as f:
+            src = f.read()
+    except OSError:
+        return []
+    return list(dict.fromkeys(re.findall(r'path:\s*"(/[^"]+)"', src)))
+
+
 # Static pages, in a sensible crawl order (root is handled separately).
-static_pages = [
-    "/products/all",
-    "/products/desktop-pcs",
-    "/products/laptops",
-    "/products/mini-pcs",
-    "/products/monitors",
-    "/products/gaming-pcs",
-    "/products/pc-accessories",
-    "/products/other-tech",
+static_pages = ["/products/all"] + category_pages() + [
     "/services",
     "/bookings",
     "/contact",
@@ -86,6 +90,7 @@ static_pages = [
     "/terms",
     "/privacy",
 ]
+static_pages = list(dict.fromkeys(static_pages))
 
 pages = ["/"] + [p + "/" for p in static_pages]
 pages += ["/products/" + h + "/" for h in handles]

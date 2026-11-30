@@ -78,7 +78,8 @@ const About = () => {
                             work.
                         </li>
                         <li>
-                            Collect from our workshop in Waterfall, or have it couriered to you.
+                            Your order is couriered to your door — free on orders of R1500
+                            or more.
                         </li>
                     </ol>
 
@@ -100,8 +101,8 @@ const About = () => {
                     <h2>Buying from us</h2>
                     <ul>
                         <li>
-                            <strong>Delivery is free on every order</strong> — pickup from our
-                            workshop, or free courier straight to your door.
+                            <strong>Delivery is free on orders of R1500 or more</strong> —
+                            courier straight to your door. Smaller orders are R219 to courier.
                         </li>
                         <li>
                             Pay by EFT or card. EFT details are in our{" "}

@@ -97,6 +97,29 @@
     font-weight: 600;
 }
 
+/* Courier-only delivery line (replaces the old pickup/courier dropdown) */
+.checkout-delivery-line {
+    margin: 0 0 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Amber version when the R219 courier fee does apply */
+.checkout-shipping-charge {
+    background-color: #fffbeb;
+    border-color: #fcd34d;
+    color: #b45309;
+}
+
+/* Courier line above the total when a fee is being charged */
+.summary-shipping {
+    margin: 0 0 4px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #b45309;
+}
+
 /* Total Summary */
 .total-summary {
     text-align: right;

@@ -108,7 +108,7 @@ const Header = () => {
         <>
             {/* Announcement bar — site-wide offers, above everything */}
             <div className="announcement-bar" role="note">
-                <span className="announcement-bar-main">Free shipping on all orders</span>
+                <span className="announcement-bar-main">Free shipping for orders over R1500</span>
                 <span className="announcement-bar-sep" aria-hidden="true">•</span>
                 <span className="announcement-bar-sub">
                     Every refurbished &amp; used PC tested before it ships

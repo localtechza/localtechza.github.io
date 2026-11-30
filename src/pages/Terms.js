@@ -82,9 +82,10 @@ const Terms = () => {
                     <h2>Delivery and collection</h2>
                     <ul>
                         <li>
-                            Choose <strong>pickup from our workshop</strong> (Waterfall, KZN) or{" "}
-                            <strong>courier</strong> at checkout —{" "}
-                            <strong>courier delivery is free on all orders</strong>.
+                            Product orders are <strong>couriered to your door</strong> —{" "}
+                            <strong>free on orders of R1500 or more</strong>, and R219 on smaller
+                            orders. Repairs can still be dropped off or collected at our workshop
+                            in Waterfall, KZN.
                         </li>
                         <li>
                             Courier delivery times are estimates, not guarantees. You are

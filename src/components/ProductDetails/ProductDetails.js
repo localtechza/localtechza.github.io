@@ -271,7 +271,7 @@ const ProductDetails = () => {
                     </p>
                 )}
                 <p className="product-shipping-note">
-                    ✓ Free courier delivery on all orders
+                    ✓ Free courier delivery on orders over R1500
                 </p>
 
                 {/* Description comes last */}

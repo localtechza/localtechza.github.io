@@ -7,13 +7,10 @@ import Home from "./pages/Home";
 import Services from "./pages/Services";
 import Bookings from "./pages/Bookings";
 import Contact from "./pages/Contact";
-import DesktopPCs from "./pages/Products/DesktopPCs";
-import Laptops from "./pages/Products/Laptops";
-import MiniPCs from "./pages/Products/MiniPCs";
-import Monitors from "./pages/Products/Monitors";
-import GamingPCs from "./pages/Products/GamingPCs";
-import PCAccessories from "./pages/Products/PCAccessories";
-import OtherTech from "./pages/Products/OtherTech";
+// Category pages are generated from src/data/categories.js — adding a category
+// there is enough, no new route file is needed.
+import categories from "./data/categories";
+import CategoryPage from "./pages/Products/CategoryPage";
 import ShopAll from "./pages/Products/ShopAll";
 import ProductPage from "./pages/Products/ProductPage";
 import Cart from "./pages/cart";
@@ -44,13 +41,14 @@ function AppWrapper() {
         <Route path="/services" element={<Services />} />
         <Route path="/bookings" element={<Bookings />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/products/desktop-pcs" element={<DesktopPCs />} />
-        <Route path="/products/laptops" element={<Laptops />} />
-        <Route path="/products/mini-pcs" element={<MiniPCs />} />
-        <Route path="/products/monitors" element={<Monitors />} />
-        <Route path="/products/gaming-pcs" element={<GamingPCs />} />
-        <Route path="/products/pc-accessories" element={<PCAccessories />} />
-        <Route path="/products/other-tech" element={<OtherTech />} />
+        {/* One route per entry in data/categories.js */}
+        {categories.map((category) => (
+          <Route
+            key={category.path}
+            path={category.path}
+            element={<CategoryPage title={category.title} category={category.title} />}
+          />
+        ))}
         <Route path="/products/all" element={<ShopAll />} />
         <Route path="/products/:handle" element={<ProductPage />} />
         <Route path="/cart" element={<Cart />} />
