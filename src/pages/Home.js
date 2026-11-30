@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import FeaturedCarousel from "../components/FeaturedCarousel";
-import { categoryHasProducts } from "../data/categories";
+import categories, { categoryHasProducts } from "../data/categories";
 import "../styles/Home.css";
 import "../styles/HybridBanner.css";
 import paletteImage from "../assets/palette.webp";  // Repairs banner (desktop) — wording baked into the image
@@ -12,6 +12,10 @@ import rightImage from "../assets/right.webp";  // Right tile: Home & gaming
 import bannerImage from "../assets/banner.webp";  // Top banner (desktop) — wording baked into the image
 import bannerMobileImage from "../assets/banner-mobile.webp";  // PHONE version of the top banner — replace this file with your phone-sized image
 import middleImage from "../assets/middle.webp";  // Middle tile: Accessories
+
+// The tiles/carousels below are hand-picked. Skip any whose category has
+// been removed in Product Lister so no dead links are left on the home page.
+const hasCategory = (title) => categories.some((c) => c.title === title);
 
 const Home = () => {
     return (
@@ -51,36 +55,40 @@ const Home = () => {
 
                     {/* Category carousels — same look and behaviour as Featured,
                         capped at 10 cards each with a Show all link underneath */}
-                    <FeaturedCarousel
-                        title="Desktop PCs"
-                        category="Desktop PCs"
-                        showAllPath="/products/desktop-pcs"
-                    />
-                    <FeaturedCarousel
-                        title="Laptops"
-                        category="Laptops"
-                        showAllPath="/products/laptops"
-                    />
+                    {hasCategory("Desktop PCs") && (
+                        <FeaturedCarousel
+                            title="Desktop PCs"
+                            category="Desktop PCs"
+                            showAllPath="/products/desktop-pcs"
+                        />
+                    )}
+                    {hasCategory("Laptops") && (
+                        <FeaturedCarousel
+                            title="Laptops"
+                            category="Laptops"
+                            showAllPath="/products/laptops"
+                        />
+                    )}
 
                     {/* Block 2: three clickable category tiles — labels are part
-                        of the images, so nothing sits on top of them. The first
-                        two follow the empty-category hiding rule; the right tile
-                        stays visible and points at Mini PCs while Gaming PCs
-                        has no products yet. */}
+                        of the images, so nothing sits on top of them. Each tile
+                        is skipped if its category was removed in Product Lister. */}
                     <div className="home-images">
-                        {categoryHasProducts("Desktop PCs") && (
+                        {hasCategory("Desktop PCs") && categoryHasProducts("Desktop PCs") && (
                             <Link to="/products/desktop-pcs" className="image-container category-tile">
                                 <img src={leftImage} alt="Office solutions — desktop PCs" className="home-image" />
                             </Link>
                         )}
-                        {categoryHasProducts("PC Accessories") && (
+                        {hasCategory("PC Accessories") && categoryHasProducts("PC Accessories") && (
                             <Link to="/products/pc-accessories" className="image-container category-tile">
                                 <img src={middleImage} alt="Accessories — PC accessories" className="home-image" />
                             </Link>
                         )}
-                        <Link to="/products/mini-pcs" className="image-container category-tile">
-                            <img src={rightImage} alt="Home &amp; gaming — mini PCs" className="home-image" />
-                        </Link>
+                        {hasCategory("Mini PCs") && (
+                            <Link to="/products/mini-pcs" className="image-container category-tile">
+                                <img src={rightImage} alt="Home &amp; gaming — mini PCs" className="home-image" />
+                            </Link>
+                        )}
                     </div>
                 </div>
 
