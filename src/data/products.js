@@ -1521,6 +1521,171 @@ const products = [
     // PC Accessories
     // =====================
     {
+        id: 100,
+        handle: "volume-adjusting-wired-keyboard",
+        title: "Volume Adjusting Wired Keyboard",
+        description: "A reliable wired keyboard is a must-have for any desktop setup. This rainbow backlit model with ergonomic design and multimedia knobs offers great value for both gaming and office use.",
+        price: 380.99,
+        images: {
+            "Volume Adjusting Wired Keyboard": "https://localtechza.co.za/images/PC%20Accessories/screenshot2025-06-24154919.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/5c31a5a65dc80bb800bdf235b47b712e.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/image-2file-682278-1656685683.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/screenshot2025-06-24142823.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 99,
+        handle: "professional-gamer-gaming-keyboard",
+        title: "Professional Gamer Gaming Keyboard",
+        description: "Enhance your gaming setup with this Professional Gamer keyboard, designed for precision and comfort during intense sessions. This wired ergonomic keyboard features 68 keys and rainbow backlit lighting, making it a versatile choice for both gaming and everyday use.\n\n- Brand: Professional Gamer KEYBOARD TYPE: Wired INTERFACE: USB KEYBOARD STANDARD: 68 keys MECHANICAL: No WRIST SUPPORT: No PROGRAMMABLE: No WATERPROOF: No PRIVATE MOLD: No KEYBOARD BACKLIT: Rainbow Light MULTIMEDIA FUNCTION KEYS: Yes SUPPORTS HUMAN ENGINEERING: Yes",
+        price: 380.99,
+        images: {
+            "Professional Gamer Gaming Keyboard": "https://localtechza.co.za/images/PC%20Accessories/h4cda9b095ae54afaa0fc2660ef7dc25.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/h51f6dd73944c4f93988e76adf5c199d.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/hfaba5b5820ca4ffe953ace3f827b14d.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/h0d670dfd0a044ceba8d766e0703daa3.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/h2a0d06f40d4440aabe70e0e92cbe6b2.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 98,
+        handle: "retroforge-wired-keyboard-and-mouse-combo",
+        title: "RetroForge Wired Keyboard And Mouse Combo",
+        description: "Upgrade your setup with the RetroForge Wired Keyboard And Mouse Combo, a stylish and reliable addition to any desk. This wired combo combines retro charm with modern performance, perfect for gamers and office workers alike who want a comfortable, responsive typing experience.\n\n- Model: Wired Keyboard And Mouse Combo\n- Type: Keyboard and mouse combo\n- Connection: Wired\n- Keyboard Layout: Standard\n- Keycap Material: Plastic\n- Mouse Dpi: 800\n- Colour: Cream, gray, orange\n- Other Features: Retro design",
+        price: 399.99,
+        images: {
+            "RetroForge Wired Keyboard And Mouse Combo": "https://localtechza.co.za/images/PC%20Accessories/41xw8klxqwl-ac.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/retro-orange-accent-keyboard-and-mouse-1.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/41y0-hjp7el-ac.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/41r0v-djngl-ac.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/41pnnvfzx3l-ac.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/41nyq8hhdrl-ac.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 97,
+        handle: "tech-essentials-combo",
+        title: "Tech Essentials Combo",
+        description: "Work smarter with the perfect desktop trio.\n\nUpgrade your workspace with this all‑in‑one bundle designed for productivity and style.\n\nPerfect for students, professionals, or anyone building a clean and efficient setup.\n\nNo more cable chaos — just seamless performance at your fingertips.",
+        price: 250.99,
+        images: {
+            "Tech Essentials Combo": "https://localtechza.co.za/images/PC%20Accessories/magejul22-2026-07-29-20pm.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 96,
+        handle: "usb-keyboard-mouse-combo-set-with-rgb-lighting",
+        title: "USB Keyboard Mouse Combo Set with RGB Lighting",
+        description: "A USB keyboard mouse combo set is the perfect solution for anyone looking to upgrade their home or office setup without breaking the bank. These plug-and-play peripherals offer reliable performance for everyday tasks, from word processing to casual browsing, and the built-in LED RGB lighting adds a modern, stylish touch to any desk.\n\nUSB Keyboard Mouse Combo Set with RGB Lighting\n\nCONNECTIVITY:\n\nUSB / USB-C compatible\n\n- Built-in LED/RGB lighting effects\n\nBrand new, quality-checked and ready to use",
+        price: 399.99,
+        images: {
+            "USB Keyboard Mouse Combo Set with RGB Lighting": "https://localtechza.co.za/images/PC%20Accessories/15-kos-37007-2-800x.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37007-3-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37007-5-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37007-4-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37007-1-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37007-800x.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 95,
+        handle: "keyboard-mouse-combo-gaming-set",
+        title: "Keyboard Mouse Combo Gaming Set",
+        description: "Enhance your gaming setup with a matching keyboard and mouse combo designed for both performance and everyday desktop use. This quality-checked set provides a consistent feel and reliable response, perfect for hours of gameplay or work. Whether you are building a new rig or upgrading your current station, this combo delivers the responsiveness and comfort you need.\n\nBrand new\n\n- Matched keyboard and mouse pairing for a consistent feel\n- Ready to use out of the box\n- The combo is designed for seamless integration with your gaming or work setup, ensuring reliable performance for all your computing needs.",
+        price: 299.99,
+        images: {
+            "Keyboard Mouse Combo Gaming Set": "https://localtechza.co.za/images/PC%20Accessories/neon-kouvolen-gaming-setup.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37020-800x.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 94,
+        handle: "kouvolsen-usb-wired-keyboard-kos-37006",
+        title: "Kouvolsen USB Wired Keyboard KOS-37006",
+        description: "Elevate your typing experience with the Kouvolsen USB Wired Keyboard KOS-37006, designed for everyday practicality and reliable performance. This USB wired keyboard offers universal connectivity perfect for home or office setups, delivering consistent performance you can depend on.\n\nSPECS:\n\nBRAND:\nKouvolsen\n\nMODEL:\nKOS-37006\n\nCONNECTIVITY:\nUSB",
+        price: 199.99,
+        images: {
+            "Kouvolsen USB Wired Keyboard KOS-37006": "https://localtechza.co.za/images/PC%20Accessories/designer-21.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/12-kos-37006-3-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/12-kos-37006-2-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/12-kos-37006-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/12-kos-37006-1-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/12-kos-37006-4-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/12-kos-37006-5-800x.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 93,
+        handle: "usb-illuminated-wired-mouse",
+        title: "USB Illuminated Wired Mouse",
+        description: "A plug-and-play USB wired mouse that adds a soft ambient glow to your desktop setup without sacrificing everyday reliability. Built around an optical sensor for smooth, accurate tracking on most desk surfaces, it's a straightforward upgrade for anyone replacing a worn-out mouse or setting up a new workstation.\n\nOptical sensor for smooth, accurate cursor tracking\nErgonomic shape for comfortable everyday use\nPlug-and-play USB connection — no drivers or pairing required\nIlluminated design adds ambient light to your setup\nCompatible with Windows and most standard USB ports\nA simple, dependable mouse for office, home, or study use.",
+        price: 150.99,
+        images: {
+            "USB Illuminated Wired Mouse": "https://localtechza.co.za/images/PC%20Accessories/15-kos-37016-2-1600x.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37016-5-1600x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37016-1600x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37016-4-1600x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37016-3-1600x.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 92,
+        handle: "usb-metal-gaming-keyboard-k16-usb-gaming-keyboard",
+        title: "USB Metal Gaming Keyboard K16 USB Gaming Keyboard",
+        description: "Elevate your gaming setup with the K16 USB Gaming Keyboard, a sleek and robust peripheral designed for gamers who demand both performance and style. This keyboard combines functionality with a striking aesthetic, ensuring you dominate your sessions while enjoying comfort and precision.\n\nSPEAKS:\nUSB\n\n- Model: K16\n- Type: Keyboard\n- Connection: USB\n- Features: Metal Stable Surface Cover Suspension Keycaps Magnet Hand Support Vibrant Rainbow Backlight\n\nThe K16 USB Gaming Keyboard is a premium addition to any gaming setup. Its durable metal construction and innovative suspension keycaps ensure reliability and a responsive typing experience. The integrated magnet hand support provides ergonomic comfort during extended sessions, while the vibrant rainbow backlight allows for extensive personalisation. Upgrade your gear with this stylish and high-performing keyboard.",
+        price: 420.99,
+        images: {
+            "USB Metal Gaming Keyboard K16 USB Gaming Keyboard": "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-24.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-21.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-22.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-23.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
         id: 91,
         handle: "wireless-usb-mouse-with-scroll-roller",
         title: "Wireless USB Mouse with Scroll Roller",

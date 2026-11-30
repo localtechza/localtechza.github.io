@@ -91,6 +91,15 @@ products/refurbished-dell-e2418hn-24inch-hd-computer-monitor
 products/refurbished-lg-23mp57hq-23inch-hd-computer-monitor
 products/refurbished-lg-22mp57hq-22inch-hd-computer-monitor
 products/refurbished-samsung-s22f350fha-21-5inch-led-computer-monitor
+products/volume-adjusting-wired-keyboard
+products/professional-gamer-gaming-keyboard
+products/retroforge-wired-keyboard-and-mouse-combo
+products/tech-essentials-combo
+products/usb-keyboard-mouse-combo-set-with-rgb-lighting
+products/keyboard-mouse-combo-gaming-set
+products/kouvolsen-usb-wired-keyboard-kos-37006
+products/usb-illuminated-wired-mouse
+products/usb-metal-gaming-keyboard-k16-usb-gaming-keyboard
 products/wireless-usb-mouse-with-scroll-roller
 products/usb-illuminated-wired-mouse-with-rgb-lighting
 products/rgb-rechargeable-wireless-mouse
