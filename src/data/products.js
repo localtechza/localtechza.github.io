@@ -37,7 +37,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/s-l1600-1.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "out"
     },
 
     {
@@ -126,7 +127,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex3060minitowerrefurbished3.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "out"
     },
 
     {
@@ -673,7 +675,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/100207288-7516789318.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -826,7 +829,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g41.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -1279,7 +1283,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g5desktopcomputerrefurbished2.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -1470,7 +1475,8 @@ const products = [
             "https://localtechza.co.za/images/Monitors/hp23mp55hq1.webp"
         ],
         options: [],
-        category: "Monitors"
+        category: "Monitors",
+        status: "out"
     },
 
     {
