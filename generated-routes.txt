@@ -91,6 +91,9 @@ products/refurbished-dell-e2418hn-24inch-hd-computer-monitor
 products/refurbished-lg-23mp57hq-23inch-hd-computer-monitor
 products/refurbished-lg-22mp57hq-22inch-hd-computer-monitor
 products/refurbished-samsung-s22f350fha-21-5inch-led-computer-monitor
+products/wireless-usb-mouse-with-scroll-roller
+products/usb-illuminated-wired-mouse-with-rgb-lighting
+products/rgb-rechargeable-wireless-mouse
 products/large-professional-keyboard-shortcut-reference-mouse-pad
 products/wifi-repeater-range-extender
 products/refurbished-lenovo-thinkpad-hybrid-135w-usb-c-lenovo-accessories

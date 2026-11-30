@@ -1521,6 +1521,62 @@ const products = [
     // PC Accessories
     // =====================
     {
+        id: 91,
+        handle: "wireless-usb-mouse-with-scroll-roller",
+        title: "Wireless USB Mouse with Scroll Roller",
+        description: "A reliable wireless mouse designed for everyday practicality and dependable performance. The wireless design offers cable-free convenience, while USB and USB-C compatibility ensures universal connectivity for most setups.\n\n- Scroll Wheel: Scroll Roller\n- Connectivity: Wireless\n- Port: USB / USB-C compatible",
+        price: 199.99,
+        images: {
+            "Wireless USB Mouse with Scroll Roller": "https://localtechza.co.za/images/PC%20Accessories/15-kos-37005-5-800x.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37005-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37005-1-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37005-2-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37005-3-800x.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/15-kos-37005-4-800x.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 90,
+        handle: "usb-illuminated-wired-mouse-with-rgb-lighting",
+        title: "USB Illuminated Wired Mouse with RGB Lighting",
+        description: "A wired gaming mouse built for precision and speed, wrapped in a striking multi-zone RGB light show that brings your desk setup to life. The high-precision optical sensor tracks fast, accurate movement across a wide range of DPI settings, giving gamers the responsiveness needed for competitive play, while everyday users get a smooth, lag-free cursor for browsing and work.\n\n- Type: Mouse\n- Connectivity: Wired USB\n- Sensor: High-precision optical sensor\n- Dpi: Multiple settings\n- Lighting: Multi-zone RGB lighting with smooth colour cycling\n- Features: Ergonomic gaming grip designed for extended sessions Multiple programmable-feel buttons",
+        price: 250.99,
+        images: {
+            "USB Illuminated Wired Mouse with RGB Lighting": "https://localtechza.co.za/images/PC%20Accessories/screenshot2026-08-30090506.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/screenshot2026-08-30090513.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/screenshot2026-08-30090521.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/screenshot2026-08-30090530.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
+        id: 89,
+        handle: "rgb-rechargeable-wireless-mouse",
+        title: "RGB Rechargeable Wireless Mouse",
+        description: "The RGB Rechargeable Wireless Mouse, a versatile addition to any desktop setup. This sleek device features dual connectivity via Bluetooth and a 2.4GHz USB receiver, ensuring reliable performance across multiple devices. The built‑in rechargeable battery eliminates the need for disposable batteries, making it an eco‑friendly choice for everyday use.\n\nSPECFICATIONS:\nBRAND:\nWireless\n\nMODEL:\nRGB Rechargeable Wireless Mouse\n\nCONNECTIVITY:\nBluetooth\n2.4GHz USB receiver\n\nBATTERY:\nRechargeable\n\nLED LIGHTING:\nStylish LED lighting\n\nERGONOMIC DESIGN:\nErgonomic design for comfortable long‑term use\n\nCOMPACT AND PORTABLE:\nCompact and portable — perfect for home, office, or travel\n\n- Dual connectivity via Bluetooth and 2.4GHz receiver\n- Rechargeable battery for eco‑friendly convenience\n- LED lighting for a sleek, modern look\n- Ergonomic design for comfortable long‑term use\n- Compact and portable — perfect for home, office, or travel",
+        price: 150.99,
+        images: {
+            "RGB Rechargeable Wireless Mouse": "https://localtechza.co.za/images/PC%20Accessories/5.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/1.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/4.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/3.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
         id: 88,
         handle: "large-professional-keyboard-shortcut-reference-mouse-pad",
         title: "Large Professional Keyboard Shortcut Reference Mouse Pad",
