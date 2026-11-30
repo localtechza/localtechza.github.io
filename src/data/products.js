@@ -1521,6 +1521,23 @@ const products = [
     // PC Accessories
     // =====================
     {
+        id: 87,
+        handle: "wifi-repeater-range-extender",
+        title: "WiFi Repeater Range Extender",
+        description: "When your WiFi signal drops or fails to reach certain areas of your home or office, it can disrupt your work, entertainment, and communication. Dead zones and weak signals often cause frustrating buffering, slow downloads, and dropped connections, making even simple online tasks a challenge. This constant interference impacts productivity and wastes valuable time. The WiFi Repeater Range Extender is designed to solve these common wireless coverage issues by boosting your existing WiFi signal and eliminating dead spots. With this device, you can enjoy a stronger, more reliable wireless network throughout your space without complicated setups or additional wiring. Supports wireless transmission speeds of up to 300Mbps for smooth browsing and streaming Features 2dBi ceramic chip antennas to deliver enhanced wireless performance and stable connections Automatically avoids interference with channel selection technology to maintain consistent, high-quality signal strength Compatible with networks following 802.11b/g/n protocols, ensuring broad device support Users have praised the WiFi Repeater Range Extender for its easy setup and noticeable improvement in network coverage, with many experiencing stable connections even in previously unreachable areas. This product truly transforms your WiFi experience by extending your network over a wider area and improving wireless access throughout your home, study, or office. Don’t let weak WiFi signals hold you back. Upgrade your wireless coverage today with the WiFi Repeater Range Extender and enjoy fast, reliable internet access wherever you need it most. Experience the freedom of seamless connectivity and enhanced productivity now!",
+        price: 399.99,
+        images: {
+            "WiFi Repeater Range Extender": "https://localtechza.co.za/images/PC%20Accessories/3.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/16.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/18.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
         id: 77,
         handle: "refurbished-lenovo-thinkpad-hybrid-135w-usb-c-lenovo-accessories",
         title: "REFURBISHED - LENOVO THINKPAD HYBRID - 135W - USB-C - LENOVO - ACCESSORIES",
