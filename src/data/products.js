@@ -1527,10 +1527,9 @@ const products = [
         description: "Add a sleek and functional accessory to your setup with this large professional keyboard shortcut reference mouse pad. Designed for students, creatives, and office professionals, it provides a quick-access guide to essential commands for Microsoft Office, Excel, Word, Adobe Photoshop, and AutoCAD. The extended size ensures a clean, organized workspace, making it an ideal addition for anyone looking to enhance their productivity and keep their desk tidy.\n\n- Size: Large\n- Surface: Smooth microfiber\n- Base: Non-slip rubber\n- Edges: Stitched\n- Features: Comprehensive shortcut reference – includes Office, Photoshop, and CAD commands for instant access. Large ergonomic design – fits keyboard and mouse comfortably. Smooth tracking surface – enhances precision for all mouse types. Durable stitched edges – prevents wear and curling. Non-slip rubber base – keeps the pad securely in place.\n\nWHAT'S IN THE BOX?:\nMouse pad",
         price: 150.00,
         images: {
-            "Large Professional Keyboard Shortcut Reference Mouse Pad": "https://localtechza.co.za/images/PC%20Accessories/3.webp"
+            "Large Professional Keyboard Shortcut Reference Mouse Pad": "https://localtechza.co.za/images/PC%20Accessories/2.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/PC%20Accessories/2.webp",
             "https://localtechza.co.za/images/PC%20Accessories/5.webp",
             "https://localtechza.co.za/images/PC%20Accessories/4.webp",
             "https://localtechza.co.za/images/PC%20Accessories/7.webp",
