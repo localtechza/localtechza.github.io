@@ -91,8 +91,6 @@ products/refurbished-dell-e2418hn-24inch-hd-computer-monitor
 products/refurbished-lg-23mp57hq-23inch-hd-computer-monitor
 products/refurbished-lg-22mp57hq-22inch-hd-computer-monitor
 products/refurbished-samsung-s22f350fha-21-5inch-led-computer-monitor
-products/large-professional-keyboard-shortcut-reference-mouse-pad
-products/wifi-repeater-range-extender
 products/refurbished-lenovo-thinkpad-hybrid-135w-usb-c-lenovo-accessories
 products/refurbished-dell-wd19s-180w-thunderbolt-docking-station-usb-c-dell-accessories
 products/refurbished-5-x-dell-wd19s-180w-thunderbolt-docking-station-usb-c-dell-accessories

@@ -1520,44 +1520,8 @@ const products = [
     // =====================
     // PC Accessories
     // =====================
-    {
-        id: 88,
-        handle: "large-professional-keyboard-shortcut-reference-mouse-pad",
-        title: "Large Professional Keyboard Shortcut Reference Mouse Pad",
-        description: "Add a sleek and functional accessory to your setup with this large professional keyboard shortcut reference mouse pad. Designed for students, creatives, and office professionals, it provides a quick-access guide to essential commands for Microsoft Office, Excel, Word, Adobe Photoshop, and AutoCAD. The extended size ensures a clean, organized workspace, making it an ideal addition for anyone looking to enhance their productivity and keep their desk tidy.\n\n- Size: Large\n- Surface: Smooth microfiber\n- Base: Non-slip rubber\n- Edges: Stitched\n- Features: Comprehensive shortcut reference – includes Office, Photoshop, and CAD commands for instant access. Large ergonomic design – fits keyboard and mouse comfortably. Smooth tracking surface – enhances precision for all mouse types. Durable stitched edges – prevents wear and curling. Non-slip rubber base – keeps the pad securely in place.\n\nWHAT'S IN THE BOX?:\nMouse pad",
-        price: 150.00,
-        images: {
-            "Large Professional Keyboard Shortcut Reference Mouse Pad": "https://localtechza.co.za/images/PC%20Accessories/2.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/PC%20Accessories/5.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/4.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/7.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/1.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/9.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/6.webp"
-        ],
-        options: [],
-        category: "PC Accessories"
-    },
-
-    {
-        id: 87,
-        handle: "wifi-repeater-range-extender",
-        title: "WiFi Repeater Range Extender",
-        description: "When your WiFi signal drops or fails to reach certain areas of your home or office, it can disrupt your work, entertainment, and communication. Dead zones and weak signals often cause frustrating buffering, slow downloads, and dropped connections, making even simple online tasks a challenge. This constant interference impacts productivity and wastes valuable time.\n\nThe WiFi Repeater Range Extender is designed to solve these common wireless coverage issues by boosting your existing WiFi signal and eliminating dead spots. With this device, you can enjoy a stronger, more reliable wireless network throughout your space without complicated setups or additional wiring.\n\nSPEEDS:\n300Mbps\n\nANTENNAS:\n2dBi ceramic chip antennas\n\nINTERFERENCE:\nAutomatically avoids interference with channel selection technology\n\nPROTOCOLS:\n802.11b/g/n\n\n- Easy setup\n- Noticeable improvement in network coverage\n- Stable connections in previously unreachable areas\n- Transforms your WiFi experience\n- Extends your network over a wider area\n- Improves wireless access throughout your home, study, or office",
-        price: 399.00,
-        images: {
-            "WiFi Repeater Range Extender": "https://localtechza.co.za/images/PC%20Accessories/3.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/PC%20Accessories/16.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/18.webp"
-        ],
-        options: [],
-        category: "PC Accessories"
-    },
-
+    
+    
     
     
     {
