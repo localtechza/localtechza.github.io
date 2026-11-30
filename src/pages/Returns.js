@@ -11,7 +11,7 @@ const Returns = () => {
             <main className="legal-page">
                 <article className="legal-card">
                     <h1>Returns &amp; Refunds</h1>
-                    <p className="legal-updated">Last updated: 25 November 2026</p>
+                    <p className="legal-updated">Last updated: 30 November 2026</p>
 
                     <p>
                         We want you to be happy with what you bought. If something is wrong,
@@ -106,6 +106,41 @@ const Returns = () => {
                             not cover accidental damage, liquid damage, or unauthorised repair.
                         </li>
                     </ul>
+
+                    <h2>Supplier warranty terms (where applicable)</h2>
+                    <p>
+                        Some products carry a warranty from the manufacturer or supplier. Where
+                        a product page or invoice says a supplier warranty applies, the following
+                        rules apply in addition to the rights above:
+                    </p>
+                    <ul>
+                        <li>
+                            Report a manufacturing fault within <strong>2 working days</strong> of
+                            delivery or collection, with your order number (invoice number) and
+                            photos or a short video.
+                        </li>
+                        <li>
+                            Electronics with a retail value of <strong>R699 or more</strong> have
+                            a <strong>30-day warranty</strong>.
+                        </li>
+                        <li>
+                            Approved returns must reach the supplier within{" "}
+                            <strong>4 working days</strong>, unused and in original packaging.
+                        </li>
+                        <li>
+                            Replacements ship with your next order, or a credit is issued.
+                        </li>
+                        <li>
+                            Credits and refunds are processed on Wednesdays.
+                        </li>
+                        <li>
+                            The supplier&apos;s Terms &amp; Conditions apply to that warranty.
+                        </li>
+                    </ul>
+                    <p>
+                        These supplier rules do not limit your rights under the Consumer
+                        Protection Act — see below.
+                    </p>
 
                     <h2>Booking and repair payments</h2>
                     <ul>
