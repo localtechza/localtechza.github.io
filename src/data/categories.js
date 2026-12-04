@@ -16,6 +16,8 @@ const categories = [
     { title: "Gaming PCs", path: "/products/gaming-pcs" },
     { title: "PC Accessories", path: "/products/pc-accessories" },
     { title: "Vehicle Tech", path: "/products/vehicle-tech" },
+    { title: "Security Tech", path: "/products/diy-security" },
+    { title: "Visual Tech", path: "/products/visual-tech" },
 ];
 
 // Does this category currently have at least one product people can see?

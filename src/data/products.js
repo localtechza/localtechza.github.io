@@ -1883,6 +1883,59 @@ const products = [
         category: "Vehicle Tech"
     },
 
+
+    // =====================
+    // DIY Security
+    // =====================
+    {
+        id: 102,
+        handle: "4k-4g-sim-card-dual-lens-solar-camera-v380-pro",
+        title: "4K 4G SIM Card Dual Lens Solar Camera (V380 Pro)",
+        description: "Looking for a reliable outdoor security camera that keeps your home or business protected? This 4K 4G SIM card dual lens solar camera offers crystal-clear 8MP resolution and colour night vision, ensuring you never miss a detail. With easy 4G connectivity and solar-powered standby, it’s a hassle-free choice for anyone wanting flexible, long-lasting surveillance.\n\n- Model: 4K 4G SIM Card Dual Lens Solar Camera\n- Resolution: 8MP\n- Color Night Vision: Supported\n- Two-Way Audio: Supported\n- Rotation: Head: 355° horizontal rotation, 90° vertical rotation\n- Battery Standby: Up to 365 days\n- Ip Rating: IP66 outdoor battery camera\n- Cloud Storage: Supported; requires in-app subscription and payment\n- Supports micro SD card up to 128GB (not built-in)\n- Supports sharing to up to 4 families\n- Input/Output: Built-in microphone and speaker\n- Operating Temperature: -20°C to 60°C (4°F to 140°F)\n- Apps: V380 Pro APP",
+        price: 1499.99,
+        images: {
+            "4K 4G SIM Card Dual Lens Solar Camera (V380 Pro)": "https://localtechza.co.za/images/DIY-Security%28A%29/s44a95629ba7f4132b6b52ec2452cdf2.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s9f30aec3877947e2bcd08be50d478b9.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s11d3ba07ffa24af5b0cefbb78f17b46.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s97d14d07617e41d890f079ae5e589a9.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s8987300d1dac46f7ad8d57d9c011edd.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s9504814f627f4bb89259c617404b19e.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/sfd56b5448da949bfb68900867b3758a.webp"
+        ],
+        options: [],
+        category: "DIY Security"
+    },
+
+
+    // =====================
+    // Visual Tech
+    // =====================
+    {
+        id: 103,
+        handle: "4k-smart-projector",
+        title: "4K Smart Projector",
+        description: "Experience cinema-quality entertainment right in your living room with this sleek 4K Smart Projector. Perfect for movie nights or gaming sessions, it brings the theatre experience home with stunning clarity and smart features that make streaming your favourite content effortless.\n\nCONTRAST RATIO: 3001:1-4000:1\nBRIGHTNESS: 8000 Lumens\nPROJECTION TECHNOLOGY: LED\nLIGHT SOURCE: LED\nPROJECTED DIMENSION: 40-200 inches\nPROJECTION MODE: T4\nSYSTEM: ANDROID\nZOOM: x 1.35\nREMOTE CONTROLLER: Yes\nBUILT-IN SPEAKER: Yes\nBLUETOOTH-COMPATIBLE: Yes\nPORTABLE: Yes\nHOME THEATER PROJECTOR: Yes\nUSE: Cinema Projector\nCATEGORY: Projectors\nOPTICAL RESOLUTION: 1280x720dpi\nSCREEN SCALE: 4:3/16:9\nPROJECTION DISTANCE: 1.2-4m\nWEIGHT: 0.9\nANSI LUMENS: 200\nINPUT/OUTPUT: HDMI",
+        price: 1599.99,
+        images: {
+            "4K Smart Projector": "https://localtechza.co.za/images/Visual-Tech%28A%29/1218763308-max.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/he05aeeed63634bcba26c23122fc38bf.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/1218763307-max.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/1218763485-max.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/1218763486-max.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/1218763487-max.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/h6d8288c6626e4d4a8b4f4747b4027f8.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/ha7733961c5ea47259fba0bed245bf59.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/screenshot2024-04-11142635.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/untitled-design-2025-08-20t105648-721.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
 ];
 
 export default products;

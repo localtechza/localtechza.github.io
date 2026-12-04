@@ -6,6 +6,8 @@ products/monitors
 products/gaming-pcs
 products/pc-accessories
 products/vehicle-tech
+products/diy-security
+products/visual-tech
 services
 bookings
 contact
@@ -87,3 +89,5 @@ products/wifi-repeater-range-extender
 products/refurbished-lenovo-thinkpad-hybrid-135w-usb-c-lenovo-accessories
 products/refurbished-dell-wd19s-180w-thunderbolt-docking-station-usb-c-dell-accessories
 products/10-in-1-jump-starter-with-air-compressor-power-bank-flashlight
+products/4k-4g-sim-card-dual-lens-solar-camera-v380-pro
+products/4k-smart-projector
