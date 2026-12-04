@@ -1964,6 +1964,26 @@ const products = [
     // Security Tech
     // =====================
     {
+        id: 108,
+        handle: "outdoor-dual-lens-waterproof-wi-fi-camera",
+        title: "Outdoor Dual Lens Waterproof Wi-Fi Camera",
+        description: "Capturing your outdoor space has never been easier with the Outdoor Dual Lens Waterproof Wi-Fi Camera. This advanced surveillance solution is designed to eliminate blind spots and keep your property secure day and night. With its dual lens setup, you can monitor multiple angles simultaneously, ensuring comprehensive coverage for your home or business. The high-resolution imaging with 3 million pixels per lens delivers crystal-clear footage, making it simple to identify any activity remotely.\n\n- Dual lens setup with dual screens and dual channels for simultaneous multi-angle monitoring\n- 3 million pixels per lens for high-resolution, crystal-clear imaging\n- Wireless WiFi connection for seamless remote viewing via smartphone app\n- Automatic tracking and beep function to lock, follow, and alert you about moving objects such as cars, pets, or humans\n- Built-in microphone and speaker supporting real-time two-way audio calls\n- P66 waterproof and dustproof rating with a durable ABS plastic frame ideal for any environment",
+        price: 999.99,
+        images: {
+            "Outdoor Dual Lens Waterproof Wi-Fi Camera": "https://localtechza.co.za/images/DIY-Security%28A%29/s1df57036e7b6497aa1ce84d2c76de06.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/sf769930874bb433d9a2ccda1a0b50ba.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s59134e3156d24cdcb9d007c2993fdcd.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s7091cb0283614d9080a87f09d0a1b39.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/sfba406150a9c446885ace69f0e8e661.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/s09a38f1e672d4ba2a92e2821572ca20.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
         id: 105,
         handle: "dual-lens-wifi-security-camera",
         title: "Dual Lens Wifi Security camera",
@@ -1981,6 +2001,20 @@ const products = [
     // =====================
     // Lighting Tech
     // =====================
+    {
+        id: 107,
+        handle: "intelligent-led-string-wire-lights-15m-150leds",
+        title: "Intelligent LED String Wire Lights (15m)(150leds)",
+        description: "Illuminate your outdoor adventures with these intelligent LED string wire lights, perfect for camping and backyard gatherings. The 15-metre length with 150 bright LEDs creates a vibrant atmosphere for any occasion. Featuring waterproof design and adjustable settings, this USB-powered lighting solution offers both style and functionality.\n\n- Features: Adjustable\n- Light Color: other\n- Material: Plastic\n- Power Source Type: Corded Electric\n- Special Feature: Adjustable",
+        price: 200.99,
+        images: {
+            "Intelligent LED String Wire Lights (15m)(150leds)": "https://localtechza.co.za/images/Lighting-Tech%28A%29/51mqelnthll-ac-sx679.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Lighting Tech"
+    },
+
     {
         id: 104,
         handle: "decorative-christmas-novelty-string-lights-3m",

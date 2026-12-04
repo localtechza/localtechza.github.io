@@ -93,5 +93,7 @@ products/10-in-1-jump-starter-with-air-compressor-power-bank-flashlight
 products/4k-4g-sim-card-dual-lens-solar-camera-v380-pro
 products/hd-outdoor-theater-projector
 products/4k-smart-projector
+products/outdoor-dual-lens-waterproof-wi-fi-camera
 products/dual-lens-wifi-security-camera
+products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
