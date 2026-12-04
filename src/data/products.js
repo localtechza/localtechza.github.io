@@ -75,7 +75,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g4minipcrefurbished1.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -238,7 +239,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/dell-p2419h.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "out"
     },
 
     {
@@ -279,7 +281,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hpp24g5fhdmonitor5.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -369,7 +372,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/dellprecision5560workstationlaptoprefurbished3.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -503,7 +507,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/delllatitude7440refurbishedlaptop2.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -542,7 +547,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/hpzbook14g93.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     
@@ -561,7 +567,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/16a26c511c.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -579,7 +586,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/87625921-8254744732.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -636,7 +644,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/delllatitude3540laptoprefurbished4.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     
@@ -713,7 +722,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/hpelitebook840g8laptoprefurbished3.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -978,7 +988,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/mldkt96023-1.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -1016,7 +1027,6 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
     },
 
     {
@@ -1212,7 +1222,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hpprodesk400g5sffrefurbisheddesktop.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -1284,7 +1295,6 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
     },
 
     {
@@ -1339,7 +1349,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/55566.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     
@@ -1365,7 +1376,8 @@ const products = [
             "https://localtechza.co.za/images/Monitors/dellse2426h42.webp"
         ],
         options: [],
-        category: "Monitors"
+        category: "Monitors",
+        status: "out"
     },
 
     {
@@ -1744,7 +1756,8 @@ const products = [
             "https://localtechza.co.za/images/PC%20Accessories/3.webp"
         ],
         options: [],
-        category: "PC Accessories"
+        category: "PC Accessories",
+        status: "out"
     },
 
     {
@@ -1821,7 +1834,8 @@ const products = [
             "https://localtechza.co.za/images/PC%20Accessories/refurbished-dell-wd19s.webp"
         ],
         options: [],
-        category: "PC Accessories"
+        category: "PC Accessories",
+        status: "out"
     },
 
     {
