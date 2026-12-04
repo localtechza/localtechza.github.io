@@ -1865,6 +1865,24 @@ const products = [
     // Other Tech
     // =====================
     
-    ];
+    
+    // =====================
+    // Vehicle Tech
+    // =====================
+    {
+        id: 101,
+        handle: "10-in-1-jump-starter-with-air-compressor-power-bank-flashlight",
+        title: "10-in-1 Jump Starter with Air Compressor, Power Bank & Flashlight",
+        description: "A compact, all-in-one portable power device designed to get you back on the road fast. This 10-in-1 jump starter combines a powerful battery booster, a digital tyre air compressor, a USB power bank, and an LED flashlight in one rugged handheld unit — perfect for emergency roadside use with petrol and diesel vehicles.\n\n10-in-1 Jump Starter with Air Compressor\n\nPOWER CAPACITY:\n\n12V jump starter compatible with petrol and diesel vehicles\n\nAIR COMPRESSOR:\n\nBuilt-in air compressor with digital LED display showing PSI, BAR, KPA and Kg/cm² readings\n\nPRESET MODES:\n\nMultiple preset modes for car, motorcycle, bicycle and ball inflation\n\nPOWER BANK:\n\nDoubles as a power bank to charge phones and other USB devices\n\nFLASHLIGHT:\n\nIntegrated LED flashlight for emergency lighting\n\nCABLES AND CONNECTORS:\n\nHeavy-duty jumper cables with insulated clamps\n\nINCLUDED ACCESSORIES:\n\nIncludes USB charging cable and multiple air nozzle attachments (for bikes, balls, and valves)\n\n- Multiple protection features for safe operation (overcurrent, short-circuit, etc.)\n\nPORTABILITY:\n\nCompact, portable design ideal for storing in a vehicle glovebox or boot\n\nIDEAL USE:\n\nIdeal for drivers who want a reliable, multi-purpose emergency tool combining jump-starting, tyre inflation, charging, and lighting in a single device.\n\n10-in-1 Jump Starter with Air Compressor\n\nUSB charging cable\n\nMultiple air nozzle attachments (for bikes, balls, and valves)\n\n12 Months",
+        price: 909.99,
+        images: {
+            "10-in-1 Jump Starter with Air Compressor, Power Bank & Flashlight": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/image.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+];
 
 export default products;
