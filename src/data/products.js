@@ -1913,6 +1913,29 @@ const products = [
     // Visual Tech
     // =====================
     {
+        id: 106,
+        handle: "hd-outdoor-theater-projector",
+        title: "HD Outdoor Theater Projector",
+        description: "Watching movies on a projector can truly transform your home entertainment experience. The HD Outdoor Theater Projector brings the cinema to your living room or garden, offering a large, vibrant display that makes every scene feel bigger and more immersive.\n\n- Size: Screen size up to 200 inches\n- Resolution: Physical resolution: 800x480 Maximum resolution supported: 1920x1080\n- Contrast Ratio: 3000:1\n- Connectivity: WiFi, Miracast, DLAN\n- Interface: External TV sticks, USB drives, PS3, tablets, laptops, DVD players, set-top boxes, mobile phones\n- Eye Protection: LED diffuse reflection imaging reduces eye strain\n- Features: Built-in video app\n\nBOX CONTENTS:\nProjector",
+        price: 1995.99,
+        images: {
+            "HD Outdoor Theater Projector": "https://localtechza.co.za/images/Visual-Tech%28A%29/71dhzr76rl-ac-sl1500.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/617rqe1nubl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/51q9e2pxvl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/51d0gvjejkl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/51xhdgzblbl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71eqgmaagsl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71xdbqrr4el-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/710fppklsql-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/715hmjxowyl-ac-sl1500.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
+    {
         id: 103,
         handle: "4k-smart-projector",
         title: "4K Smart Projector",
@@ -1940,6 +1963,42 @@ const products = [
     // =====================
     // Security Tech
     // =====================
+    {
+        id: 105,
+        handle: "dual-lens-wifi-security-camera",
+        title: "Dual Lens Wifi Security camera",
+        description: "Enhance your home or business security with this advanced dual-lens WiFi security camera. Designed for versatile indoor and outdoor monitoring, this camera combines high-resolution imaging with smart detection features to keep your property safe. With easy wireless setup and robust functionality, it is an ideal choice for anyone looking to upgrade their security system.\n\n- Model: Wifi Security camera\n- Resolution: Main resolution: 1920x2160; Sub resolution: 800x896\n- Frame Rate: 12 fps\n- Light Source: 11 infrared+12 white light\n- Lighting Mode: Starlight full color/infrared night vision/dual light alert\n- Minimum Illumination: Color: 0.01Lux @ (F1.2, AGC ON), 0 Lux with IR; Black and white: 0.001 Lux @ (F1.2, AGC ON), 0 Lux with IR\n- Shutter: 1/50 (1/60) seconds to 1/10000 seconds\n- Focal Length: F1.4 x 3.6mm + F1.4 x 6mm\n- Video Format: H.265AI\n- Sensors: 2pcs 2MP 1/2.8\" SC233A CMOS\n- Network Interface: 10M/100M adaptive Ethernet port\n- Wireless Standard: IEEE802.11b/g/n\n- Frequency Range: 2.4GHz -2.4835GHz\n- Power Supply: DC 12V, power consumption: 10W\n\nLocal storage interface:\nTF card maximum 256GB (not included)\n\nPROTOCOL SUPPORT:\nNETIP protocol, support onvif protocol\n\n- Human shape detection, tracking, bidirectional voice, cloud storage, and one click recovery\n\nDUAL LIGHT SUPPORT:\nSupport dual light, human shape and intelligence (line mixing, area care, etc.)\n\nNOISE REDUCTION:\nSupport 2D/3D noise reduction and digital wide dynamic\n\nVIDEO COMPRESSION:\nAdvanced H.265 AI video compression technology, ultra-low bit rate, high-definition image quality\n\nLIGHTNING PROTECTION:\nLightning protection, in accordance with international standard IEC61000-4-5\n\nONVIF PROTOCOL:\nSupport ONVIF protocol and access to third-party backend/platform\n\nMOBILE MONITORING:\nSupport mobile phone monitoring (iOS, Android)\n\nCLOUD TECHNOLOGIES:\nSupport a variety of cloud technologies to achieve network penetration, front-end and back-end docking, and push alarm information to mobile phones and other functions\n\nSUPPORTED PROTOCOL:\nNETIP protocol, support onvif protocol\n\n- Support human shape detection, tracking and capturing\n\nSUPPORTED LIGHTING:\nSupport wired and wireless network connection\n\nBOX CONTENTS:\nWhat's in the box?\n- Dual lens WiFi security camera\n- Power adapter\n- Mounting hardware\n- Quick start guide",
+        price: 900.99,
+        images: {
+            "Dual Lens Wifi Security camera": "https://localtechza.co.za/images/DIY-Security%28A%29/screenshot-2025-04-12-143725.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Security Tech"
+    },
+
+
+    // =====================
+    // Lighting Tech
+    // =====================
+    {
+        id: 104,
+        handle: "decorative-christmas-novelty-string-lights-3m",
+        title: "Decorative Christmas Novelty String Lights (3m)",
+        description: "Add a touch of festive sparkle to your holiday setup with these stunning decorative Christmas string lights. Measuring 3 metres in length, they are perfect for draping over mantels, wrapping around trees, or creating a beautiful backdrop for your celebrations. These LED curtain lights feature classic Christmas ornaments and durable PVC construction, making them an ideal and practical choice for any holiday backdrop decoration. Create a warm, romantic, and gorgeous atmosphere that will delight you and your families throughout the festive season.",
+        price: 199.99,
+        images: {
+            "Decorative Christmas Novelty String Lights (3m)": "https://localtechza.co.za/images/Lighting-Tech%28A%29/0005-row-1-co87lumn-54141-12.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/0005-row-1-co87lumn-556314141-12.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/0005-row-1-cfdfwsolumn-541141-12.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/0005-row-1-column-541141115-12.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
 ];
 
 export default products;
