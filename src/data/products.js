@@ -38,7 +38,7 @@ const products = [
         ],
         options: [],
         category: "Desktop PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -148,7 +148,7 @@ const products = [
         ],
         options: [],
         category: "Desktop PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -167,7 +167,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -220,7 +220,7 @@ const products = [
         ],
         options: [],
         category: "Desktop PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -303,7 +303,7 @@ const products = [
         ],
         options: [],
         category: "Desktop PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -373,7 +373,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -449,7 +449,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -468,7 +468,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -528,7 +528,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -548,7 +548,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     
@@ -587,7 +587,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -666,7 +666,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -723,7 +723,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -742,7 +742,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -840,7 +840,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -989,7 +989,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -1100,7 +1100,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -1223,7 +1223,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -1350,7 +1350,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     
@@ -1488,7 +1488,7 @@ const products = [
         ],
         options: [],
         category: "Monitors",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -1506,7 +1506,7 @@ const products = [
         ],
         options: [],
         category: "Monitors",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -1524,7 +1524,7 @@ const products = [
         ],
         options: [],
         category: "Monitors",
-        status: "out"
+        status: "draft"
     },
 
     
@@ -1856,7 +1856,7 @@ const products = [
         ],
         options: [],
         category: "PC Accessories",
-        status: "out"
+        status: "draft"
     },
 
     
