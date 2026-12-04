@@ -1964,6 +1964,67 @@ const products = [
     // Security Tech
     // =====================
     {
+        id: 114,
+        handle: "wifi-outdoor-security-camera-v380-pro-app",
+        title: "WIFI Outdoor Security Camera (V380 Pro App)",
+        description: "Worrying about the security of your home or business can be a constant source of stress. Without reliable surveillance, it’s difficult to keep an eye on your property, especially in hard-to-see areas, leaving you vulnerable to theft or damage. This uncertainty can affect your peace of mind and make it challenging to respond promptly to any suspicious activity.\n\nThe WIFI Outdoor Security Camera (V380 Pro App) is the perfect solution to these concerns, offering comprehensive surveillance and real-time monitoring to keep you connected wherever you are. With its advanced technology and weather-resistant design, this security camera ensures your property is always protected, rain or shine.\n\n360° pan-tilt rotation provides full horizontal coverage and 120° vertical movement, eliminating blind spots to watch every corner of your property remotely.\n\nHD 1080P resolution delivers crystal-clear images with realistic colors, so you can catch critical details with ease.\n\nIntelligent infrared night vision lets you monitor your surroundings clearly even in complete darkness.\n\nTwo-way voice intercom enables instant communication through your phone for quick responses to any situation.\n\nMobile phone remote real-time monitoring means you can keep an eye on multiple locations anywhere in the world using your smartphone, tablet, or computer.\n\nIP66 rated waterproof and dustproof design ensures durability and reliable performance regardless of weather conditions.\n\nSupport for both cloud storage and TF card provides double protection for your video recordings.\n\nCustomers have praised the camera’s easy setup and reliable multi-platform support, allowing them to keep their homes and businesses secure at all times. One user shared, “The 360-degree view and night vision give me confidence that I’m always in control, even when I’m away.”\n\nDon’t let security concerns disrupt your daily life or business operations. Upgrade your protection with the WIFI Outdoor Security Camera (V380 Pro App) today and enjoy peace of mind knowing your property is safeguarded by cutting-edge technology. Order now to take full control of your security with crystal-clear, all-weather surveillance.",
+        price: 499.99,
+        images: {
+            "WIFI Outdoor Security Camera (V380 Pro App)": "https://localtechza.co.za/images/DIY-Security%28A%29/71dacwd0p3l-ac-sx569.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/6.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/3.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/2.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/5.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/7.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/1.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
+        id: 111,
+        handle: "solar-wifi-2-0mp-bullet-camera",
+        title: "Solar Wifi 2.0mp Bullet Camera",
+        description: "The Solar Wifi 2.0mp Bullet Camera offers reliable surveillance for your property day and night. This modern security camera streams footage directly to your smartphone, giving you complete control and visibility no matter where you are. Designed for easy installation, it eliminates complicated wiring and local storage devices, making it ideal for homes and businesses seeking professional-grade protection.\n\nSPECIFICATIONS:\nBRAND:\nSolar Wifi\n\nMODEL:\n2.0mp Bullet Camera\n\nRESOLUTION:\n1080P\n\nCAMERA TYPE:\n2.0-megapixel\n\nNIGHT VISION:\nbuilt-in low-power infrared lamp\n\nPIR SENSOR:\nPIR human temperature sensor\n\nPOWER CONSUMPTION:\nUltra low power consumption with intelligent power-saving functions\n\nPOWER SOURCE:\nsolar powered\n\nCONSTRUCTION:\naluminum alloy die-casting shell\n\nWATERPROOF RATING:\nIP65\n\nMEMORY:\nsupport for up to 32GB TF card\n\nAUDIO:\nBuilt-in MIC for two-way audio communication\n\nCONNECTIVITY:\nWi-Fi streaming to smartphone\n\nAPP FUNCTIONS:\nremote wake-up and alarm push functions\n\n- automatic video coverage for seamless evidence storage\n\nKEY BENEFITS:\nUsers praise its reliable connection and smart alarm system\n\nEXPERIENCE:\nhassle-free security system that saves time and money\n\nWEATHER PROTECTION:\nprotection in all weather conditions",
+        price: 1449.99,
+        images: {
+            "Solar Wifi 2.0mp Bullet Camera": "https://localtechza.co.za/images/DIY-Security%28A%29/bullet2.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/bullet3.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/bullet4.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/bullet1.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/bullet5.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/bullet6.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/bullet7.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
+        id: 109,
+        handle: "screw-in-wifi-smart-camera",
+        title: "Screw In WIFI Smart Camera",
+        description: "The Screw In WIFI Smart Camera, a versatile and reliable addition to any home or office security setup. This device offers comprehensive monitoring capabilities with its high-resolution imaging and wide field of view, ensuring you never miss a detail. Whether you are keeping an eye on your property or checking in on loved ones, this smart camera provides the peace of mind you deserve through advanced technology and user-friendly design.\n\nSPECIFICATIONS:\nBRAND:\nScrew In WIFI Smart Camera\n\nRESOLUTION:\nHD\n\nFIELD OF VIEW:\n360-degree horizontal and 90-degree vertical rotation\n\nAUDIO:\nBuilt-in microphone and speaker for two-way audio communication\n\nVISION:\nFull-color vision during the day and infrared vision at night\n\nVIEWING:\nMulti-user viewing across multiple platforms including iOS\n\nSTORAGE:\nTF card support and AP hotspot connectivity for offline viewing",
+        price: 200.99,
+        images: {
+            "Screw In WIFI Smart Camera": "https://localtechza.co.za/images/DIY-Security%28A%29/cam2.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/cam3.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/cam4.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/cam1.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
         id: 108,
         handle: "outdoor-dual-lens-waterproof-wi-fi-camera",
         title: "Outdoor Dual Lens Waterproof Wi-Fi Camera",
@@ -2001,6 +2062,58 @@ const products = [
     // =====================
     // Lighting Tech
     // =====================
+    {
+        id: 113,
+        handle: "white-and-blue-double-beam-headlight",
+        title: "White and Blue Double Beam Headlight",
+        description: "The White and Blue Double Beam Headlight is the ultimate hands-free lighting solution for outdoor enthusiasts. Whether you are camping, hiking, night fishing or exploring caves, this powerful headlight provides bright, adjustable illumination exactly when and where you need it. With a secure, adjustable fit and dependable performance, it ensures you can enjoy your nighttime adventures safely and clearly.\n\n- Double Beam Type: Double Beam\n- Headlight Features: Adjustable headband Built-in battery\n- Users: Users rave about how the headlight has transformed their night excursions\n- Sentiment: One camper shared, “This headlight made cave exploration safe and enjoyable. The light is incredibly bright, and the fit is comfortable for hours of wear.”",
+        price: 199.99,
+        images: {
+            "White and Blue Double Beam Headlight": "https://localtechza.co.za/images/Lighting-Tech%28A%29/white-and-blue-double-beam-headlight.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 112,
+        handle: "sound-activated-led-disco-ball",
+        title: "Sound Activated LED Disco Ball",
+        description: "Whether you're hosting a birthday, a family gathering, or a festive celebration, the Sound Activated LED Disco Ball is the perfect way to bring your party to life. This compact yet powerful lighting solution transforms any space with vibrant, swirling effects that sync with the rhythm of your music, creating an exciting atmosphere that keeps guests entertained and energized throughout the night. Its sound-activated design and remote control make it easy to customize the mood, ensuring your events are truly unforgettable.\n\n- Sound activated design captures nearby beats and changes colors and rotation speed in sync with the music\n- Remote control for complete mood customization with solid colors or multicolored modes\n- Durable high-toughness plastic construction with a firm bracket allows simple installation on tables, walls, tents, or even car roofs",
+        price: 189.99,
+        images: {
+            "Sound Activated LED Disco Ball": "https://localtechza.co.za/images/Lighting-Tech%28A%29/db3.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/abb5f44625c8d3954fd771f761c66202.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/db1.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/db2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/db.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 110,
+        handle: "solar-garden-led-decorative-lights-10m",
+        title: "Solar Garden LED Decorative Lights (10m)",
+        description: "Solar-powered outdoor lighting is a practical and attractive way to enhance your garden or patio without the hassle of cables or power points. These decorative string lights let you create a beautiful atmosphere in any outdoor space, perfect for garden parties, festive seasons, or simply enjoying evening gatherings. Designed for ease of use, they harness solar energy to provide vibrant, multi-colour illumination exactly where you need it.\n\nWeather-resistant design: Featuring an IP44 rating, these lights withstand rain and moisture, making them ideal for year-round outdoor use.\nDurable construction: Made from quality plastic and LED bulbs to ensure long-lasting brightness and performance.\n\n- Easy to install: Simply position the solar panel module and lights, then watch as your space comes alive.\n- Weather-resistant design: Featuring an IP44 rating, these lights withstand rain and moisture, making them ideal for year-round outdoor use.\n- Durable construction: Made from quality plastic and LED bulbs to ensure long-lasting brightness and performance.\n- Loved by customers: “These lights completely changed our backyard ambiance—easy to set up and incredibly charming,” reports a satisfied user.\n\nEnhance your garden’s atmosphere while saving energy and avoiding complicated wiring with these solar decorative lights. Brighten your outdoor moments with ease and style—order your set today and enjoy vibrant, eco-friendly illumination all year round!",
+        price: 150.99,
+        images: {
+            "Solar Garden LED Decorative Lights (10m)": "https://localtechza.co.za/images/Lighting-Tech%28A%29/2full-bod2y-362236-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/4.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/1.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/2.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
     {
         id: 107,
         handle: "intelligent-led-string-wire-lights-15m-150leds",

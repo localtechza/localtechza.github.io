@@ -93,7 +93,13 @@ products/10-in-1-jump-starter-with-air-compressor-power-bank-flashlight
 products/4k-4g-sim-card-dual-lens-solar-camera-v380-pro
 products/hd-outdoor-theater-projector
 products/4k-smart-projector
+products/wifi-outdoor-security-camera-v380-pro-app
+products/solar-wifi-2-0mp-bullet-camera
+products/screw-in-wifi-smart-camera
 products/outdoor-dual-lens-waterproof-wi-fi-camera
 products/dual-lens-wifi-security-camera
+products/white-and-blue-double-beam-headlight
+products/sound-activated-led-disco-ball
+products/solar-garden-led-decorative-lights-10m
 products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
