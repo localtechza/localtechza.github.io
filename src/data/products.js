@@ -1905,7 +1905,7 @@ const products = [
             "https://localtechza.co.za/images/DIY-Security%28A%29/sfd56b5448da949bfb68900867b3758a.webp"
         ],
         options: [],
-        category: "DIY Security"
+        category: "Security Tech"
     },
 
 
@@ -1936,6 +1936,10 @@ const products = [
         category: "Visual Tech"
     },
 
+
+    // =====================
+    // Security Tech
+    // =====================
 ];
 
 export default products;
