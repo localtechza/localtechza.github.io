@@ -1539,6 +1539,30 @@ const products = [
     // PC Accessories
     // =====================
     {
+        id: 127,
+        handle: "8in1-connection-hub",
+        title: "8in1 Connection Hub",
+        description: "This 8 in 1 multiport docking station is designed to meet all your connectivity needs. Featuring 5Gbps data transfer and support for SD and TF cards, it connects seamlessly with most devices.\n\n- 8 in 1 Multiport design\n- 5Gbps data transfer\n- SD/TF card can be used simultaneously\n- Compatible with most devices\n- Slim&Compact design\n- Product Type: 8 IN 1 Type-C Docking Station\n- Color: Silver\n- Material: Aluminum Alloy\n- Input Interface: Type-C/USB-A USB3.0x2 USB2.0x2 USB-C Datax1\n- Output Interface: SD Card Slotx1 TF Card Slotx1 3.5mm Audiox1\n- Cable Length: 135mm\n- Size: 138x29x10mm\n- Transmission Rate: 5Gbps",
+        price: 250.99,
+        images: {
+            "8in1 Connection Hub": "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-55.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-56.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-57.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-58-1.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-58.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-59.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-60.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-61.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-63.webp",
+            "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-64.webp"
+        ],
+        options: [],
+        category: "PC Accessories"
+    },
+
+    {
         id: 100,
         handle: "volume-adjusting-wired-keyboard",
         title: "Volume Adjusting Wired Keyboard",
@@ -2024,6 +2048,31 @@ const products = [
     // Visual Tech
     // =====================
     {
+        id: 134,
+        handle: "led-app-controled-panel-display",
+        title: "LED APP Controled Panel Display",
+        description: "Add a splash of colour and creativity to your space with this versatile pixel art display. Perfect for home decor, office environments, or as a unique gift, this smart LED screen offers endless customisation options. Whether you are looking for a decorative piece or a functional alarm clock and score keeper, this display combines style and utility in a compact frame.\n\n- Screen Size: 7.8 inch\n- Resolution: 16 x 16 LED panel\n- Features: pixel art display alarm clock score keeper stopwatch planner/calendar\n- Connectivity: APP control\n- Software: DIY drawing board Galleria Music sync\n\nWhat's in the box?\nPixel art display frame\nPower cable\nUser manual",
+        price: 799.99,
+        images: {
+            "LED APP Controled Panel Display": "https://localtechza.co.za/images/Visual-Tech%28A%29/3x9a0488-d45d39cc-9144-4a12-8159.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/1.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/17-9.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/61-jifg6t4l-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/61df-bv3mgl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/61zzufg-3al-ac-sl1000.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71fdzkvgsrl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/81iay7nvi9l-ac-sx679.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/81zisgrk28l-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/618kqznrzvl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/816pdsiekyl-ac-sl1500.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
+    {
         id: 119,
         handle: "led-display-sign",
         title: "LED Display Sign",
@@ -2194,6 +2243,25 @@ const products = [
     // Lighting Tech
     // =====================
     {
+        id: 140,
+        handle: "night-light-charging-bluetooth-speaker",
+        title: "Night Light Charging Bluetooth Speaker",
+        description: "This night light charging Bluetooth speaker is a versatile addition to any home or office desk. Combining a wireless charger with an alarm clock and FM radio, it offers a practical solution for keeping your devices powered while enjoying high-fidelity sound. The colourful LED lights and multiple playback options make it a great companion for working, studying, or relaxing.\n\n- Type: Bluetooth Speaker\n- Features: Wireless Charger Alarm Clock FM Radio LED Light Memory Card Slot U Disk Playback\n- Connectivity: Bluetooth",
+        price: 299.99,
+        images: {
+            "Night Light Charging Bluetooth Speaker": "https://localtechza.co.za/images/Lighting-Tech%28A%29/619gjwb0vcl-ac-sl1000.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/1-57259e2f-4dbc-4dd4-921f2-097862d732ddd-1-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/5c7735d804-29-large-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/full-body-shot-1584734-1280-1-1.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/619gjwb0vcl-ac-sl1000-1.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
         id: 122,
         handle: "rgb-car-ambient-interior-lighting-strip-with-app-control",
         title: "RGB Car Ambient Interior Lighting Strip with App Control",
@@ -2314,6 +2382,343 @@ const products = [
         ],
         options: [],
         category: "Lifestyle Tech"
+    },
+
+
+    // =====================
+    // Mobile Tech
+    // =====================
+    {
+        id: 142,
+        handle: "power-adapter-c-type-20w-cable-excluded",
+        title: "Power Adapter (C-Type)(20W)(Cable excluded)",
+        description: "This ultra-compact adapter delivers up to 20 watts of power, enabling rapid charging for compatible devices. Its clean white finish and two-prong plug suit most European outlets, while the C-port provides a universal connection for modern gadgets.\n\n- Power Type: Adapter\n- Connector Type: C-Type\n- Port Configuration: 2-prong plug\n- Suitable For: European outlets\n- Cable Inclusion: Cable excluded",
+        price: 99.99,
+        images: {
+            "Power Adapter (C-Type)(20W)(Cable excluded)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/13.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/copilot-20260512-114458.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/screenshot2024-01-03193738.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 141,
+        handle: "portable-power-bank-20-000mah",
+        title: "Portable Power Bank (20,000mAh)",
+        description: "A reliable power bank is the perfect solution for anyone who needs to keep their phone charged throughout the day. Whether you are working remotely, traveling, or simply on the go, this 20,000mAh portable power bank ensures your devices stay powered and ready, so you never have to worry about a dead battery interrupting your plans.\n\n- Capacity: 20,000mAh\n- Output: 3A (max)\n- Features: Calibrated compass Flashlight Solar charging option\n- Portable: Compact and sturdy design for daily use and travel",
+        price: 299.99,
+        images: {
+            "Portable Power Bank (20,000mAh)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/ggggggg.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/rrr.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/ggggggggggr.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/jjj.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 138,
+        handle: "multi-angle-portable-phone-stand",
+        title: "Multi-Angle Portable Phone Stand",
+        description: "Multi-Angle Portable Phone Stand is the perfect solution for anyone who wants to enjoy hands-free viewing of their device. Whether you are working at your desk, watching videos in the kitchen, or video calling from the couch, this stand offers the flexibility you need.\n\nDesigned with a compact and portable form factor, it easily fits into any bag, making it ideal for use at home, in the office, or on the go. Its sleek design ensures it complements any workspace while providing the stability and flexibility your phone deserves.",
+        price: 50.99,
+        images: {
+            "Multi-Angle Portable Phone Stand": "https://localtechza.co.za/images/Mobile-Tech%28A%29/2.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/1.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 137,
+        handle: "multi-adapter-solar-powerbank-8000mah",
+        title: "Multi Adapter Solar Powerbank (8000mAh)",
+        description: "Stay charged no matter where life takes you with our Solar Power Bank — the perfect blend of portability, durability, and sustainable energy. Designed for adventurers, travelers, and everyday use, this powerful device harnesses the sun’s energy to keep your devices running, even when you’re off the grid.\n\n- Power Capacity: 8000mAh\n- Solar Charging: Support\n- Usb Charging: Support\n- Fast Charging: 2.1A\n- Built-In Cables: 4 cables Built-in USB charging cable Integrated Micro USB cable Built-in Type-C cable Integrated cable for Apple\n- Led Display: LED digital display\n- Flashlight: Dual LED flashlight\n- Outputs: Dual USB output\n- Additional Features: With solar panel With strap",
+        price: 299.99,
+        images: {
+            "Multi Adapter Solar Powerbank (8000mAh)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/bathroom-11.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/bathroom-12.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/bathroom-15.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/bathroom-10.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/screenshot2026-03-08171650.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/bathroom-14.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/bathroom-13.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 136,
+        handle: "mini-pocket-wireless-bluetooth-thermal-printer",
+        title: "Mini Pocket Wireless Bluetooth Thermal Printer",
+        description: "The compact Mini Pocket Wireless Bluetooth Thermal Printer, designed for users who need portable printing on the go. Whether you are a student, office worker, or creative enthusiast, this pocket printer offers a seamless solution for printing photos, labels, and documents without the bulk of traditional setups. With instant Bluetooth connectivity and thermal technology, you can enjoy quick, clear prints wherever you are.\n\n- Model: Wireless Bluetooth Thermal Printer\n- Connectivity: Bluetooth 4.0\n- Battery: 1000mAh\n- Printing Technology: Thermal\n- Features: Instant wireless Bluetooth connection High-quality thermal prints even with small fonts Durable battery providing up to 15 hours of continuous use",
+        price: 399.99,
+        images: {
+            "Mini Pocket Wireless Bluetooth Thermal Printer": "https://localtechza.co.za/images/Mobile-Tech%28A%29/362092.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/41ewzoi5cks-sl1054.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/51gkc0rvqks-sl1200.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61diqgoures-sl1200.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61dncysjzys-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61hk5rrtses-sl1200.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61ie48ckkcs-sl1200.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61ojohgc-fs-sl1200.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61rb-9vames-sl1200.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71hjvzwekgs-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71utuax9dts-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71wapcholjs-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/81bhavhswms-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/81c8nnzrscs-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/81zw6nygo7s-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/167.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/1234.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/6126yzvg40s-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/361091.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3610912.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 135,
+        handle: "magnetic-screen-sharing-bluetooth-selfie-screen",
+        title: "Magnetic Screen Sharing Bluetooth Selfie Screen",
+        description: "Enhance your mobile setup with this versatile Magnetic Screen Sharing Bluetooth Selfie Screen. Designed for users who want wireless screen sharing and Bluetooth selfie control, it packs six essential functions into a sleek, built-in battery design. Whether you are streaming video, capturing photos remotely, or enjoying crystal-clear audio, this accessory delivers next-level convenience without the clutter of extra cables or adapters.\n\n- Clips onto any compatible smartphone via a strong magnetic mount\n- Mirror your screen to a larger display\n- Trigger photos or videos remotely via Bluetooth\n- Integrated audio transmission\n- Six essential functions packed into one device\n- Built-in battery design for wireless operation\n- Transform your device with wireless screen sharing, Bluetooth selfie control, and six essential functions packed into a sleek, built-in battery design. Combine hands-free video streaming, crystal-clear audio, and next-level selfies in one magnetic smartphone accessory.",
+        price: 850.99,
+        images: {
+            "Magnetic Screen Sharing Bluetooth Selfie Screen": "https://localtechza.co.za/images/Mobile-Tech%28A%29/addaheading-35.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/17-2.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61eawmzfol-sy355.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71dacwd0p3l-ac-sx569-1.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/addaheading-30.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/addaheading-31.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/addaheading-32.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/addaheading-33.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/addaheading-34.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/addaheading-36.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 133,
+        handle: "lazy-arm-phone-holder",
+        title: "Lazy Arm Phone Holder",
+        description: "For those long hours scrolling through your favourite content, neck strain and poor posture can really put a damper on your relaxation. The Lazy Arm Phone Holder offers a smart solution to keep your device at the perfect angle, supporting your cervical spine and allowing you to enjoy hands-free viewing whether you're lying down or sitting up. Say goodbye to uncomfortable positions and hello to a more comfortable, productive way to use your phone or tablet.\n\n- Model: Phone Holder\n- Device Compatibility: Mobile phones and tablets sized 4 to 10 inches\n- Material: Skin-friendly U-shaped pillow and adjustable bracket\n- Features: Adjustable bracket angle and height Soft, skin-friendly U-shaped pillow Stable and non-slip design\n- Solutions: Experience the freedom to use your phone or tablet comfortably without neck pain, enhance your posture, and protect your cervical spine",
+        price: 399.99,
+        images: {
+            "Lazy Arm Phone Holder": "https://localtechza.co.za/images/Mobile-Tech%28A%29/71qhs7czvbl-ac-sx425.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/711yqzhjdll-ac-sx425.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/61yfwuq3bzl-ac-sx425.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71ggq3hkqwl-ac-sx425.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 132,
+        handle: "kouvolsen-type-c-usb-fast-data-cable-3a-100cm",
+        title: "KOUVOLSEN Type-C USB Fast Data Cable 3A 100cm",
+        description: "This KOUVOLSEN Type-C USB Fast Data Cable is perfect for anyone needing reliable connectivity. Designed for fast charging and quick data transfers, it’s a practical addition to any desktop setup or mobile workstation.",
+        price: 99.99,
+        images: {
+            "KOUVOLSEN Type-C USB Fast Data Cable 3A 100cm": "https://localtechza.co.za/images/Mobile-Tech%28A%29/oyl6wplyjefbuphymhl.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 131,
+        handle: "kouvolsen-quick-acting-20w-fast-travel-charger",
+        title: "Kouvolsen Quick-Acting 20W Fast Travel Charger",
+        description: "The Kouvolsen Quick-Acting 20W Fast Travel Charger, a reliable wall charger built for quick top-ups at home or on the road. This compact charger delivers 20W fast-charging output, making it perfect for keeping your devices powered up wherever you are. Whether you are at your desk or travelling, the Quick-Acting 20W ensures your gadgets charge efficiently and safely.\n\n- Model: Quick-Acting 20W Fast Travel Charger\n- Output Power: 20W\n- Size: Compact\n- Type: Wall Charger\n- Features: Quick top-ups at home or on the road\n\n20W fast-charging output\n\nCompact size for easy packing\n\nBrand new, quality-checked and ready to use",
+        price: 150.99,
+        images: {
+            "Kouvolsen Quick-Acting 20W Fast Travel Charger": "https://localtechza.co.za/images/Mobile-Tech%28A%29/love-led-neon-sign-2.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/priza-antaptoras-fortisths-2-510x510.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/priza-antaptoras-fortisths-1-510x510.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 129,
+        handle: "findergo-smart-anti-loss-tracker-iphone-only",
+        title: "FinderGo Smart Anti‑Loss Tracker (iPhone Only)",
+        description: "The FinderGo Smart Anti‑Loss Tracker is a compact, circular device designed to keep your essentials safe and easy to find. Seamlessly pairing with your iPhone via a dedicated app, it helps you locate misplaced items such as keys, bags, bottles, toys, or bicycles in seconds. Its lightweight and discreet design makes it a versatile addition to everyday belongings, providing peace of mind with reliable tracking technology for any lifestyle.\n\n- Model: Smart Anti‑Loss Tracker\n- Type: Smart tracker\n- Compatibility: iPhone only\n- Features: Smartphone integration Multi‑item versatility Compact design Easy setup Reliable tracking\n\nWhat's in the box?\nFinderGo Smart Anti‑Loss Device",
+        price: 150.99,
+        images: {
+            "FinderGo Smart Anti‑Loss Tracker (iPhone Only)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/71pdrsa0tql-ac-sl1500.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71zvugqplhl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71asuwd6l3l-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71pceyp46vl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71hqygplkql-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/71jkds7qsvl-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/81-2qboetvl-ac-sl1500.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 128,
+        handle: "fast-data-cable-3a-multi-connector-set-lightning-type-c-micro",
+        title: "Fast Data Cable 3A Multi-Connector Set (Lightning/Type-C/Micro)",
+        description: "The Fast Data Cable 3A Multi-Connector Set is a versatile charging solution for modern devices. This multi-connector set supports Lightning, Type-C, and Micro connections, making it perfect for users with multiple gadgets. With 3A fast-charge rating, it ensures quicker top-ups for your phone or tablet.\n\n- Type: Multi-Connector Set\n- Connector Types: Lightning Type-C Micro\n- Fast-Charge Rating: 3A\n- Features: Three connector types cover most phones and devices",
+        price: 150.99,
+        images: {
+            "Fast Data Cable 3A Multi-Connector Set (Lightning/Type-C/Micro)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/0021dd-94f51f8739644842b3501c49378836ef-mv2.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/0021dd-94f51f8739644842b3501c49378836ef-mv2-2.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 126,
+        handle: "65w-pd-qc3-0-fast-travel-charger",
+        title: "65W PD & QC3.0 Fast Travel Charger",
+        description: "Keep your tech powered up on the go with the 65W PD & QC3.0 Fast Travel Charger. This versatile charger delivers fast, reliable charging for laptops, phones and tablets, making it the perfect single adapter for your entire setup. Its compact, foldable design and intelligent power delivery ensure you stay connected wherever your journey takes you.\n\n- Output Power: 65W\n- Charging Protocols: Power Delivery (PD) Quick Charge 3.0 (QC3.0)\n- Device Compatibility: Laptops Phones Tablets\n- Design Features: Compact housing Foldable pins\n- Automatically detects connected device Delivers optimal charging speed\n- Protection: Overheating protection Overcurrent protection Short-circuit protection\n- Connectivity: USB-C USB-A",
+        price: 399.99,
+        images: {
+            "65W PD & QC3.0 Fast Travel Charger": "https://localtechza.co.za/images/Mobile-Tech%28A%29/copilot-20260913-112230.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/download-25.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 125,
+        handle: "40w-dual-usb-c-quick-charger-travel-adapter",
+        title: "40W Dual USB-C Quick Charger Travel Adapter",
+        description: "A compact 40W dual USB-C charger designed to power up phones, tablets, earbuds and other USB-C gadgets on the go. Perfect for home, office or travel, it delivers fast, safe charging without taking up much space.\n\n40W Dual USB-C Quick Charger Travel Adapter\n\nPOWER OUTPUT:\n\n40W total output across two USB-C ports\n\nSMART CHARGING:\n\nSmart power distribution for simultaneous charging\n\nDESIGN:\n\nCompact, travel-friendly design with foldable pins\n\nPROTECTION:\n\nBuilt-in overheating, overcurrent, and short-circuit protection\n\nCOMPATIBILITY:\n\nCompatible with most USB-C phones, tablets, and accessories\n\n- A reliable, fast-charging companion for home, office, and travel.",
+        price: 299.99,
+        images: {
+            "40W Dual USB-C Quick Charger Travel Adapter": "https://localtechza.co.za/images/Mobile-Tech%28A%29/download-12.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/copilot-20260913-112817.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 124,
+        handle: "3in1-zinc-alloy-charging-cable",
+        title: "3in1 Zinc Alloy Charging Cable",
+        description: "For busy individuals and tech enthusiasts alike, managing multiple cables for Micro USB, Type-C, and Lightning devices often results in clutter and wasted time. This 3in1 Zinc Alloy Charging Cable is designed to simplify your charging experience by offering a fast, versatile solution that handles all your charging needs in one sleek device.\n\n- Connector Type: Micro USB, Type-C, Lightning\n- Current: 6A\n- Power: 120W\n- Indicator Light: Yes\n- Material: Zinc Alloy",
+        price: 150.99,
+        images: {
+            "3in1 Zinc Alloy Charging Cable": "https://localtechza.co.za/images/Mobile-Tech%28A%29/3-in-1-zinc-alloy-charging-cable-5.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3-in-1-zinc-alloy-charging-cable-1.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3-in-1-zinc-alloy-charging-cable.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3715sjibwwal-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3-in-1-zinc-alloy-charging-cable-4.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3-in-1-zinc-alloy-charging-cable-3.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/3-in-1-zinc-alloy-charging-cable-2.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+
+    // =====================
+    // Audio Tech
+    // =====================
+    {
+        id: 130,
+        handle: "headphones-with-hanging-earbuds-2-earpieces",
+        title: "Headphones with Hanging Earbuds (2 Earpieces)",
+        description: "These hanging earbuds offer a unique and comfortable listening experience with wireless Bluetooth freedom. Perfect for on-the-go use, they feature a secure hanging design and stable connection for your daily music and calls.\n\nBluetooth\n\nSUPPORTED PROTOCOLS:\nA2DP, AVRCP, HFP\n\nTRANSMISSION DISTANCE:\n10 meters\n\nHEADPHONE BATTERY:\n30 mAh\n\nMACHINE CELL BATTERY:\n200 mAh\n\nSPEAKER SIZE:\nF14.2mm Copper Ring Speaker\n\nMACHINE CELL SIZE:\n57*54*42mm/2.24x2.13x1.65inch\n\nCOLOR BOX SIZE:\n115*92*36mm\n\nGROSS WEIGHT:\n75g\n\nWHAT'S IN THE BOX?\n- 2 Earpieces\n- Charging Case",
+        price: 299.99,
+        images: {
+            "Headphones with Hanging Earbuds (2 Earpieces)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/sfbc99c259937464b800e555137f5451.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/sedc15b3e7ef14d9bb3f499731005d06.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/s1c239debf9784fb6af4a0c4f756e32a.webp"
+        ],
+        options: [],
+        category: "Audio Tech"
+    },
+
+
+    // =====================
+    // Creator Tech
+    // =====================
+    {
+        id: 143,
+        handle: "professional-aluminum-tripod",
+        title: "Professional Aluminum Tripod",
+        description: "Crafted for creators who demand stability and precision, this professional tripod delivers reliable performance for a wide range of shooting setups. Featuring a robust aluminum construction and thoughtful design elements, it offers the flexibility and support needed for both photography and video work. Whether you are setting up a camera for a studio session or an outdoor shoot, this tripod provides a solid foundation that won't let you down.\n\n- Model: 3160S=70CM\n- Quick Release Plate: 1/4'screw\n- Gear Elevator: Geared elevator\n- Leg Configuration: 3 Section aluminum legs with brace\n- Carrying Case: Carrying case included\n\nWhat's in the box?\nCarrying case included\n\n- Quick release plate with 1/4'screw\n- Geared elevator\n- 3 Section aluminum legs with brace\n- Carrying case included",
+        price: 250.99,
+        images: {
+            "Professional Aluminum Tripod": "https://localtechza.co.za/images/Creator-Tech%28A%29/1full-body-shot-236-1-d.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/2full-bod2y-2shot-236-1d.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/2full-body-2shot-236-1d.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/3715sjibwwal-2ac-sl1500d.webp"
+        ],
+        options: [],
+        category: "Creator Tech"
+    },
+
+    {
+        id: 139,
+        handle: "multifunctional-tripod",
+        title: "Multifunctional Tripod",
+        description: "A multifunctional tripod is the perfect companion for photographers and videographers who need stability and flexibility. Whether you are setting up a camera or using your smartphone, this universal stand offers smooth service and reliable performance for years of creative projects.",
+        price: 150.99,
+        images: {
+            "Multifunctional Tripod": "https://localtechza.co.za/images/Creator-Tech%28A%29/3715sjibwwal-ac-sl1500.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/2full-body-shot-236-1.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/p2.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/1full-body-shot-236-1.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/p.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/p1.webp"
+        ],
+        options: [],
+        category: "Creator Tech"
     },
 
 ];

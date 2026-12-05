@@ -10,6 +10,9 @@ products/diy-security
 products/visual-tech
 products/lighting-tech
 products/lifestyle-tech
+products/mobile-tech
+products/audio-tech
+products/creator-tech
 services
 bookings
 contact
@@ -74,6 +77,7 @@ products/dell-p2724deb-27inch-wqhd-led-video-conferencing-computer-monitor-demo
 products/dell-p2425h-24inch-fhd-led-100hz-computer-monitor-new
 products/refurbished-dell-se2416h-24inch-hd-computer-monitor
 products/refurbished-dell-e2418hn-24inch-hd-computer-monitor
+products/8in1-connection-hub
 products/volume-adjusting-wired-keyboard
 products/professional-gamer-gaming-keyboard
 products/retroforge-wired-keyboard-and-mouse-combo
@@ -98,6 +102,7 @@ products/car-dashboard-suction-cup-bracket-phone-holder
 products/automobile-power-supply
 products/10-in-1-jump-starter-with-air-compressor-power-bank-flashlight
 products/4k-4g-sim-card-dual-lens-solar-camera-v380-pro
+products/led-app-controled-panel-display
 products/led-display-sign
 products/hd-outdoor-theater-projector
 products/4k-smart-projector
@@ -106,6 +111,7 @@ products/solar-wifi-2-0mp-bullet-camera
 products/screw-in-wifi-smart-camera
 products/outdoor-dual-lens-waterproof-wi-fi-camera
 products/dual-lens-wifi-security-camera
+products/night-light-charging-bluetooth-speaker
 products/rgb-car-ambient-interior-lighting-strip-with-app-control
 products/white-and-blue-double-beam-headlight
 products/sound-activated-led-disco-ball
@@ -113,4 +119,21 @@ products/solar-garden-led-decorative-lights-10m
 products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
 products/light-chaser-smart-backpack
+products/power-adapter-c-type-20w-cable-excluded
+products/portable-power-bank-20-000mah
+products/multi-angle-portable-phone-stand
+products/multi-adapter-solar-powerbank-8000mah
+products/mini-pocket-wireless-bluetooth-thermal-printer
+products/magnetic-screen-sharing-bluetooth-selfie-screen
+products/lazy-arm-phone-holder
+products/kouvolsen-type-c-usb-fast-data-cable-3a-100cm
+products/kouvolsen-quick-acting-20w-fast-travel-charger
+products/findergo-smart-anti-loss-tracker-iphone-only
+products/fast-data-cable-3a-multi-connector-set-lightning-type-c-micro
+products/65w-pd-qc3-0-fast-travel-charger
+products/40w-dual-usb-c-quick-charger-travel-adapter
+products/3in1-zinc-alloy-charging-cable
+products/headphones-with-hanging-earbuds-2-earpieces
+products/professional-aluminum-tripod
+products/multifunctional-tripod
 cart
