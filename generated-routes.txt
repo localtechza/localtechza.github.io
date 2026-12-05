@@ -103,3 +103,4 @@ products/sound-activated-led-disco-ball
 products/solar-garden-led-decorative-lights-10m
 products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
+cart

@@ -21,6 +21,12 @@ MANIFEST = ROOT / "generated-routes.txt"
 BASE = "https://localtechza.co.za"
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
+# Real app routes that must stay out of Google's index (functional pages such
+# as the cart). They still get a real index.html so GitHub Pages answers with
+# HTTP 200 instead of 404, but they carry a noindex tag and are deliberately
+# absent from sitemap.xml.
+EXTRA_ROUTES = ["cart"]
+
 index_file = BUILD / "index.html"
 if not index_file.exists():
     raise SystemExit("build/index.html not found — run npm run build first")
@@ -53,6 +59,20 @@ for loc in tree.findall(".//" + NS + "loc"):
     page = re.sub(r'<link rel="canonical"[^>]*>', "", shell)
     canonical = f'<link rel="canonical" href="{BASE}/{rel}/" />'
     page = page.replace("</head>", "    " + canonical + "</head>")
+
+    dest = BUILD / rel
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "index.html").write_text(page, encoding="utf-8")
+    written.append(rel)
+
+# Non-indexable app routes (e.g. /cart/): HTTP 200, no sitemap entry, noindex.
+for rel in EXTRA_ROUTES:
+    page = re.sub(r'<link rel="canonical"[^>]*>', "", shell)
+    page = page.replace(
+        "</head>",
+        '    <meta name="robots" content="noindex, follow" />\n'
+        "</head>",
+    )
 
     dest = BUILD / rel
     dest.mkdir(parents=True, exist_ok=True)
