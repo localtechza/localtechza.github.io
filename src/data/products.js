@@ -1893,18 +1893,18 @@ const products = [
     {
         id: 121,
         handle: "ag-22-portable-digital-air-compressor",
-        title: "AG‑22 Portable Digital Air-Compressor",
-        description: "The AG‑22 Portable Digital Air Compressor is a compact and powerful solution designed for convenient inflation on the go. Perfect for car tires, bicycles, and sports equipment, this unit features a clear digital display and real‑time pressure readings for precise control.\n\nSPECIFICATIONS:\nBRAND:\nAG-22\n\nMODEL:\nPortable Digital Air-Compressor\n\nMAXIMUM PRESSURE:\n2.50 Bar\n\nDISPLAY:\nDigital display with real-time pressure readings\n\nCONTROL PANEL:\nIntuitive control panel with dedicated buttons for power, lighting, and pressure adjustment\n\nBUILD:\nDurable build with efficient motor for fast performance\n\nINCLUDED ACCESSORIES:\nHose and nozzle adapters for compatibility with multiple valve types\n\nPOWER SOURCE:\nElectric\n\nPORTABLE DESIGN:\nCompact design for convenience\n\nWhat's in the box?\nAir compressor unit\nHose\nNozzle adapters\nUser manual",
+        title: "Portable Digital Air-Compressor",
+        description: "The Portable Digital Air Compressor is a compact and powerful solution designed for convenient inflation on the go. Perfect for car tires, bicycles, and sports equipment, this unit features a clear digital display and real‑time pressure readings for precise control.\n\nSPECIFICATIONS:\nBRAND:\nAG-22\n\nMODEL:\nPortable Digital Air-Compressor\n\nMAXIMUM PRESSURE:\n2.50 Bar\n\nDISPLAY:\nDigital display with real-time pressure readings\n\nCONTROL PANEL:\nIntuitive control panel with dedicated buttons for power, lighting, and pressure adjustment\n\nBUILD:\nDurable build with efficient motor for fast performance\n\nINCLUDED ACCESSORIES:\nHose and nozzle adapters for compatibility with multiple valve types\n\nPOWER SOURCE:\nElectric\n\nPORTABLE DESIGN:\nCompact design for convenience\n\nWhat's in the box?\nAir compressor unit\nHose\nNozzle adapters\nUser manual",
         price: 799.99,
         images: {
             "AG‑22 Portable Digital Air-Compressor": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/1.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/screenshot2026-05-28111221.webp",
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/3.webp",
             "https://localtechza.co.za/images/Vehicle-Tech%28A%29/2.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/3.webp",
             "https://localtechza.co.za/images/Vehicle-Tech%28A%29/21lrj6i-4ul-ac.webp",
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/316d-m4gvyl-ac.webp"
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/316d-m4gvyl-ac.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/screenshot2026-05-28111221.webp"
         ],
         options: [],
         category: "Vehicle Tech"
@@ -1917,11 +1917,11 @@ const products = [
         description: "The Electric Liquid Transfer Pump, the essential tool for anyone needing to move fuel or other liquids quickly and safely. Whether you are refueling a vehicle, maintaining a lawn mower, or changing generator fluids, this portable pump streamlines your tasks and saves you valuable time. Designed for efficiency, it handles non-corrosive liquids with ease, making it ideal for home workshops and professional workshops alike. Say goodbye to messy siphoning and manual pouring, and enjoy a cleaner, faster, and more reliable transfer process every time.\n\n- Type: Liquid Transfer Pump\n- Capacity: 6-7 quarts per minute\n- Power Source: Two D batteries (not included)\n- Liquids Suitable For: Light oils Diesel Gasoline Water\n- Features: Long service life motor Low noise operation\n\nWhat's in the box?\nElectric Liquid Transfer Pump",
         price: 399.99,
         images: {
-            "Electric Liquid Transfer Pump": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/3.webp"
+            "Electric Liquid Transfer Pump": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/hhhhh.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/2.webp",
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/1.webp"
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/hhh.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/hhhhhh.webp"
         ],
         options: [],
         category: "Vehicle Tech"
@@ -1955,7 +1955,7 @@ const products = [
         description: "Looking for a reliable way to keep your phone within easy view while driving? This car dashboard suction cup bracket phone holder is designed to provide a secure and stable mount for your device. Made from durable materials, it offers strong absorption and a sturdy grip to keep your phone in place, whether you're navigating through city streets or cruising on the highway.\n\n- Model: Car Dashboard Suction Cup Bracket\n- Type: Dashboard mount\n- Features: Suction cup Strong absorption",
         price: 100.00,
         images: {
-            "Car Dashboard Suction Cup Bracket Phone Holder": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/6.webp"
+            "Car Dashboard Suction Cup Bracket Phone Holder": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/fffff.webp"
         },
         allImages: [
             "https://localtechza.co.za/images/Vehicle-Tech%28A%29/8.webp",
@@ -2203,10 +2203,10 @@ const products = [
         description: "Give your car's interior a stylish glow with this RGB ambient lighting strip. Designed for car enthusiasts who want to upgrade their vehicle's interior, these flexible strips fit neatly along trims and panels. With full RGB colour range and brightness control, you can create the perfect atmosphere for night driving, road trips or as a gift for car lovers.\n\n- App Control: Control from your phone via app\n- Colour Range: Full RGB colour range\n- Brightness: Brightness control\n- Flexibility: Flexible strips fit neatly along trims and panels\n- Music Sync: Music sync and dynamic lighting modes\n- Installation: Easy installation\n- Perfect For: Car enthusiasts, night driving, road trips and gifts for car lovers",
         price: 299.99,
         images: {
-            "RGB Car Ambient Interior Lighting Strip with App Control": "https://localtechza.co.za/images/Lighting-Tech%28A%29/designer-23.webp"
+            "RGB Car Ambient Interior Lighting Strip with App Control": "https://localtechza.co.za/images/Lighting-Tech%28A%29/designer-24.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Lighting-Tech%28A%29/designer-24.webp"
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/designer-23.webp"
         ],
         options: [],
         category: "Lighting Tech"
@@ -2236,8 +2236,8 @@ const products = [
             "Sound Activated LED Disco Ball": "https://localtechza.co.za/images/Lighting-Tech%28A%29/db3.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Lighting-Tech%28A%29/abb5f44625c8d3954fd771f761c66202.webp",
             "https://localtechza.co.za/images/Lighting-Tech%28A%29/db1.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/abb5f44625c8d3954fd771f761c66202.webp",
             "https://localtechza.co.za/images/Lighting-Tech%28A%29/db2.webp",
             "https://localtechza.co.za/images/Lighting-Tech%28A%29/db.webp"
         ],
