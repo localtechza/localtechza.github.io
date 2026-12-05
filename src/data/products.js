@@ -1897,14 +1897,11 @@ const products = [
         description: "The Portable Digital Air Compressor is a compact and powerful solution designed for convenient inflation on the go. Perfect for car tires, bicycles, and sports equipment, this unit features a clear digital display and real‑time pressure readings for precise control.\n\nSPECIFICATIONS:\nBRAND:\nAG-22\n\nMODEL:\nPortable Digital Air-Compressor\n\nMAXIMUM PRESSURE:\n2.50 Bar\n\nDISPLAY:\nDigital display with real-time pressure readings\n\nCONTROL PANEL:\nIntuitive control panel with dedicated buttons for power, lighting, and pressure adjustment\n\nBUILD:\nDurable build with efficient motor for fast performance\n\nINCLUDED ACCESSORIES:\nHose and nozzle adapters for compatibility with multiple valve types\n\nPOWER SOURCE:\nElectric\n\nPORTABLE DESIGN:\nCompact design for convenience\n\nWhat's in the box?\nAir compressor unit\nHose\nNozzle adapters\nUser manual",
         price: 799.99,
         images: {
-            "AG‑22 Portable Digital Air-Compressor": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/1.webp"
+            "AG‑22 Portable Digital Air-Compressor": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/screenshot2026-05-28111221.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/2.webp",
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/3.webp",
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/21lrj6i-4ul-ac.webp",
             "https://localtechza.co.za/images/Vehicle-Tech%28A%29/316d-m4gvyl-ac.webp",
-            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/screenshot2026-05-28111221.webp"
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/21lrj6i-4ul-ac.webp",
         ],
         options: [],
         category: "Vehicle Tech"
@@ -2233,11 +2230,11 @@ const products = [
         description: "Whether you're hosting a birthday, a family gathering, or a festive celebration, the Sound Activated LED Disco Ball is the perfect way to bring your party to life. This compact yet powerful lighting solution transforms any space with vibrant, swirling effects that sync with the rhythm of your music, creating an exciting atmosphere that keeps guests entertained and energized throughout the night. Its sound-activated design and remote control make it easy to customize the mood, ensuring your events are truly unforgettable.\n\n- Sound activated design captures nearby beats and changes colors and rotation speed in sync with the music\n- Remote control for complete mood customization with solid colors or multicolored modes\n- Durable high-toughness plastic construction with a firm bracket allows simple installation on tables, walls, tents, or even car roofs",
         price: 189.99,
         images: {
-            "Sound Activated LED Disco Ball": "https://localtechza.co.za/images/Lighting-Tech%28A%29/db3.webp"
+            "Sound Activated LED Disco Ball": "https://localtechza.co.za/images/Lighting-Tech%28A%29/abb5f44625c8d3954fd771f761c66202.webp"
         },
         allImages: [
             "https://localtechza.co.za/images/Lighting-Tech%28A%29/db1.webp",
-            "https://localtechza.co.za/images/Lighting-Tech%28A%29/abb5f44625c8d3954fd771f761c66202.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/db3.webp",
             "https://localtechza.co.za/images/Lighting-Tech%28A%29/db2.webp",
             "https://localtechza.co.za/images/Lighting-Tech%28A%29/db.webp"
         ],
