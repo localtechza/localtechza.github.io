@@ -1870,6 +1870,120 @@ const products = [
     // Vehicle Tech
     // =====================
     {
+        id: 123,
+        handle: "2in1-wireless-carplay-and-android-auto-adapter",
+        title: "2in1 Wireless CarPlay And Android Auto Adapter",
+        description: "Upgrade your daily commute with a 2in1 Wireless CarPlay And Android Auto Adapter that brings modern convenience to your vehicle. This sleek, pocket-sized adapter instantly converts your car’s wired Apple CarPlay and Android Auto system into a wireless experience, eliminating the hassle of cables. Perfect for drivers who want seamless smartphone integration, it supports Siri and Google Assistant voice commands, steering wheel controls, and touchscreen or knob operation for safe, hands-free use. Enjoy reliable auto-connect every drive without ever plugging in a cable.\n\n- Features: Instant conversion of wired CarPlay and Android Auto to wireless Premium metal edge casing for superior heat dissipation\n- Sleek Design: Pocket-sized form factor that integrates perfectly with car interiors\n- Supports Siri & Google Assistant voice commands Steering wheel buttons, touchscreen, and knob operation\n- Connectivity: USB-A/USB-C wired connection for initial pairing Auto-connects every drive after initial setup",
+        price: 499.99,
+        images: {
+            "2in1 Wireless CarPlay And Android Auto Adapter": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/s-zoom-file-4.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/s-zoom-file-1.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/s-zoom-file.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/4kprojectorwithscreenmirroringr1-1.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/abb5f44625c8d3954fd771f761c66202.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/colorifyai-5345866c16897cc9b9014f074070a469-6.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/s-zoom-file-2.webp"
+        ],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+    {
+        id: 121,
+        handle: "ag-22-portable-digital-air-compressor",
+        title: "AG‑22 Portable Digital Air-Compressor",
+        description: "The AG‑22 Portable Digital Air Compressor is a compact and powerful solution designed for convenient inflation on the go. Perfect for car tires, bicycles, and sports equipment, this unit features a clear digital display and real‑time pressure readings for precise control.\n\nSPECIFICATIONS:\nBRAND:\nAG-22\n\nMODEL:\nPortable Digital Air-Compressor\n\nMAXIMUM PRESSURE:\n2.50 Bar\n\nDISPLAY:\nDigital display with real-time pressure readings\n\nCONTROL PANEL:\nIntuitive control panel with dedicated buttons for power, lighting, and pressure adjustment\n\nBUILD:\nDurable build with efficient motor for fast performance\n\nINCLUDED ACCESSORIES:\nHose and nozzle adapters for compatibility with multiple valve types\n\nPOWER SOURCE:\nElectric\n\nPORTABLE DESIGN:\nCompact design for convenience\n\nWhat's in the box?\nAir compressor unit\nHose\nNozzle adapters\nUser manual",
+        price: 799.99,
+        images: {
+            "AG‑22 Portable Digital Air-Compressor": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/screenshot2026-05-28111221.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/3.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/2.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/21lrj6i-4ul-ac.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/316d-m4gvyl-ac.webp"
+        ],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+    {
+        id: 118,
+        handle: "electric-liquid-transfer-pump",
+        title: "Electric Liquid Transfer Pump",
+        description: "The Electric Liquid Transfer Pump, the essential tool for anyone needing to move fuel or other liquids quickly and safely. Whether you are refueling a vehicle, maintaining a lawn mower, or changing generator fluids, this portable pump streamlines your tasks and saves you valuable time. Designed for efficiency, it handles non-corrosive liquids with ease, making it ideal for home workshops and professional workshops alike. Say goodbye to messy siphoning and manual pouring, and enjoy a cleaner, faster, and more reliable transfer process every time.\n\n- Type: Liquid Transfer Pump\n- Capacity: 6-7 quarts per minute\n- Power Source: Two D batteries (not included)\n- Liquids Suitable For: Light oils Diesel Gasoline Water\n- Features: Long service life motor Low noise operation\n\nWhat's in the box?\nElectric Liquid Transfer Pump",
+        price: 399.99,
+        images: {
+            "Electric Liquid Transfer Pump": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/3.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/2.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/1.webp"
+        ],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+    {
+        id: 117,
+        handle: "digital-air-compressor-dc-12v",
+        title: "Digital Air Compressor (DC 12V)",
+        description: "A compact and portable air compressor designed to keep your vehicle tires properly inflated and ready for the road. Whether you are commuting to work or heading out on a weekend trip, maintaining correct tire pressure is essential for safety, fuel efficiency, and tyre longevity.\n\nThis digital air pump plugs directly into your car’s 12V power outlet, making it easy to use wherever you are. The built-in digital pressure gauge and automatic shut-off function take the guesswork out of inflation, ensuring your tyres are set to the exact recommended pressure every time. With a maximum pressure of 150 PSI and an airflow rate of 35L/min, it handles everything from car tyres to sports balls and inflatables with speed and reliability.\n\nThe unit features a bright digital display for easy monitoring, long-lasting LED lights for safe use in low-light conditions, and comes with multiple adaptors for cars, bikes, and balls. A 10ft power cord gives you plenty of reach around the vehicle, while the compact design means it stores neatly in your boot or glove compartment when not in use.\n\n- Built-in digital tire pressure gauge with automatic shut-off\n- Maximum pressure of 150 PSI and airflow rate of 35L/min\n- Long-lasting LED lights for night-time use\n- 10ft power cord with multiple adaptors for vehicles, sports gear, and inflatables\n\nKeep your tyres at the right pressure and enjoy a safer, more efficient drive. Order the Digital Air Compressor today and say goodbye to the hassle of underinflated wheels.",
+        price: 599.99,
+        images: {
+            "Digital Air Compressor (DC 12V)": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/618cp4g959l-ac-sl1500.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/61n8wqv-xes-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/71avhcfoe5s-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/61v7y3irays-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/81pcsf6ihks-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/71ai0wdatys-ac-sl1500.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/71h4rlelpes-ac-sl1500.webp"
+        ],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+    {
+        id: 116,
+        handle: "car-dashboard-suction-cup-bracket-phone-holder",
+        title: "Car Dashboard Suction Cup Bracket Phone Holder",
+        description: "Looking for a reliable way to keep your phone within easy view while driving? This car dashboard suction cup bracket phone holder is designed to provide a secure and stable mount for your device. Made from durable materials, it offers strong absorption and a sturdy grip to keep your phone in place, whether you're navigating through city streets or cruising on the highway.\n\n- Model: Car Dashboard Suction Cup Bracket\n- Type: Dashboard mount\n- Features: Suction cup Strong absorption",
+        price: 100.00,
+        images: {
+            "Car Dashboard Suction Cup Bracket Phone Holder": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/6.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/8.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/7.webp"
+        ],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+    {
+        id: 115,
+        handle: "automobile-power-supply",
+        title: "Automobile Power Supply",
+        description: "The Automobile Power Supply is an essential emergency device designed to keep you safe and powered on the road. Whether you are starting a petrol car up to 3.5L or a diesel up to 2.5L, this compact jump starter ensures you are never stranded due to a dead battery. With reliable performance and quick charging for smartphones and tablets, it is the perfect solution for daily commutes and long-haul travels alike.\n\n- Peak Current: 600A\n- Cycle Boot Life: exceeding 3000 times\n- Output Voltage: 5V-2A, 12V-2A, 16V-3.5A, 19V-3.5A\n- Emergency Tools: safety hammer and seat belt cutter\n- Safe Jump Start: designed for petrol cars up to 3.5L and diesel cars up to 2.5L\n\nWhat's in the box?\nAutomobile Power Supply",
+        price: 999.99,
+        images: {
+            "Automobile Power Supply": "https://localtechza.co.za/images/Vehicle-Tech%28A%29/2.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/1.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/3.webp",
+            "https://localtechza.co.za/images/Vehicle-Tech%28A%29/6.webp"
+        ],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+    {
         id: 101,
         handle: "10-in-1-jump-starter-with-air-compressor-power-bank-flashlight",
         title: "10-in-1 Jump Starter with Air Compressor, Power Bank & Flashlight",
@@ -1912,6 +2026,26 @@ const products = [
     // =====================
     // Visual Tech
     // =====================
+    {
+        id: 119,
+        handle: "led-display-sign",
+        title: "LED Display Sign",
+        description: "Our latest LED display sign, perfect for adding a dynamic touch to your vehicle or business. This flexible sign integrates seamlessly and offers vibrant GIF animations for eye-catching messages. With easy brightness and speed controls, you can customise text, patterns, and animations to suit any setting or occasion.\n\n- Connectivity: Wireless\n- Features: IP65 waterproof durability\n\nWhat's in the box?\nLED display board\n4.5m USB cable\nDouble-sided adhesive tape",
+        price: 599.99,
+        images: {
+            "LED Display Sign": "https://localtechza.co.za/images/Visual-Tech%28A%29/71vg0sj8-ll-ac-sl1500.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71dxh3sxqll-ac-sx522.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71ukp-pat9l-ac-sx522.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71knwwqysal-ac-sx522.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71bbg2b6nkl-ac-sx522.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/71wxvk9jqxl-ac-sl1500.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
     {
         id: 106,
         handle: "hd-outdoor-theater-projector",
@@ -2063,6 +2197,22 @@ const products = [
     // Lighting Tech
     // =====================
     {
+        id: 122,
+        handle: "rgb-car-ambient-interior-lighting-strip-with-app-control",
+        title: "RGB Car Ambient Interior Lighting Strip with App Control",
+        description: "Give your car's interior a stylish glow with this RGB ambient lighting strip. Designed for car enthusiasts who want to upgrade their vehicle's interior, these flexible strips fit neatly along trims and panels. With full RGB colour range and brightness control, you can create the perfect atmosphere for night driving, road trips or as a gift for car lovers.\n\n- App Control: Control from your phone via app\n- Colour Range: Full RGB colour range\n- Brightness: Brightness control\n- Flexibility: Flexible strips fit neatly along trims and panels\n- Music Sync: Music sync and dynamic lighting modes\n- Installation: Easy installation\n- Perfect For: Car enthusiasts, night driving, road trips and gifts for car lovers",
+        price: 299.99,
+        images: {
+            "RGB Car Ambient Interior Lighting Strip with App Control": "https://localtechza.co.za/images/Lighting-Tech%28A%29/designer-23.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/designer-24.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
         id: 113,
         handle: "white-and-blue-double-beam-headlight",
         title: "White and Blue Double Beam Headlight",
@@ -2144,6 +2294,29 @@ const products = [
         ],
         options: [],
         category: "Lighting Tech"
+    },
+
+
+    // =====================
+    // Lifestyle Tech
+    // =====================
+    {
+        id: 120,
+        handle: "light-chaser-smart-backpack",
+        title: "Light Chaser Smart Backpack",
+        description: "The Light Chaser Smart Backpack is a versatile and practical choice for daily commutes and weekend adventures. Designed with a 40-litre capacity and durable nylon construction, this backpack offers ample space for your essentials while keeping you protected with its included rain cover. Its smart design features a single main compartment and thoughtful dimensions, making it an ideal companion for anyone seeking reliability and style on the go.\n\n- Capacity: 40 l\n- Dimensions: W x H: 18 x 48 cm\n- Depth: 36 cm\n- Material: Nylon\n- With Rain Cover: Yes\n- Type: Backpack",
+        price: 1799.99,
+        images: {
+            "Light Chaser Smart Backpack": "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/36-light-chaser-smart-backpack-s.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/45-led-motorcycle-backpack-box-5.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/45-led-motorcycle-backpack-box-5-1.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/45-led-motorcycle-backpack-box-5-2.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/45-led-motorcycle-backpack-box-5-3.webp"
+        ],
+        options: [],
+        category: "Lifestyle Tech"
     },
 
 ];
