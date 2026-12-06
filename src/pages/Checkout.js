@@ -6,20 +6,26 @@ import { useAuth } from "../context/AuthContext";
 import { useBackendWake, wakeBackend, WAKE_MESSAGE } from "../utils/backendWake";
 import products from "../data/products";
 import { productStatus } from "../utils/productStatus";
+import {
+    COURIER_FALLBACK as COURIER_FEE,
+    FREE_SHIPPING_MIN,
+    estimateCartParcel,
+    fetchShippingRate,
+    isPostalCode,
+} from "../utils/shippingRate";
 import "../styles/Checkout.css";
 
 // Where CheckoutResult picks the payment reference up after Paystack
 const PENDING_KEY = "lt_pending_payment";
 
-// Courier pricing: free on orders of R1500 or more, R219 below that.
-// Product orders are courier-only (no pickup option at checkout).
-// Repair bookings already pay for their courier trips (R240), so booking
-// carts are never charged here — and repairs can still be dropped off at
-// the workshop in person.
-// Must match COURIER_FEE / FREE_SHIPPING_MIN in backend/server.js or the
-// invoice will disagree with what the customer was shown at checkout.
-const COURIER_FEE = 219;
-const FREE_SHIPPING_MIN = 1500;
+// Courier pricing: free on orders of R1500 or more, and the real courier
+// rate below that, falling back to a flat R219 whenever the live quote
+// cannot be obtained. Product orders are courier-only (no pickup option
+// at checkout). Repair bookings already pay for their courier trips
+// (R240), so booking carts are never charged here.
+// COURIER_FEE and FREE_SHIPPING_MIN live in utils/shippingRate.js and
+// must match backend/server.js or the invoice will disagree with what
+// the customer was shown at checkout.
 
 // Stitch reviewers need to reach the card checkout while the site is still
 // EFT-only for everyone else. Adding this token to the checkout URL turns the
@@ -49,7 +55,13 @@ const Checkout = () => {
         email: "",
         phone: "",
         address: "",
+        postalCode: "",
     });
+
+    // Live courier quote. null until a valid postal code is typed, and
+    // stays null if the quote request fails, so shippingFee falls back
+    // to the flat rate rather than ever showing a broken checkout.
+    const [liveRate, setLiveRate] = useState(null);
 
     const [shippingOption, setShippingOption] = useState("courier");
     const [paymentMethod, setPaymentMethod] = useState(
@@ -73,6 +85,7 @@ const Checkout = () => {
                 email: booking.email || "",
                 phone: booking.phone || "",
                 address: booking.address || "",
+                postalCode: booking.postalCode || "",
             });
             setShippingOption("courier");
             return;
@@ -85,6 +98,7 @@ const Checkout = () => {
                 email: storedUserData.email || "",
                 phone: storedUserData.phone || "",
                 address: storedUserData.address || "",
+                postalCode: storedUserData.postalCode || "",
             });
         }
     }, [location.state]);
@@ -93,13 +107,58 @@ const Checkout = () => {
         setFormData({ ...formData, [e.target.name]: e.target.value });
     };
 
+    // Ask the backend for the real courier price whenever the postal code
+    // or the contents of the cart change. Debounced so typing a code does
+    // not fire a request per keystroke, and stale replies are dropped.
+    const parcel = estimateCartParcel(cart, products);
+    const postalCode = String(formData.postalCode || "").trim();
+    const street = String(formData.address || "").trim();
+
+    // estimateCartParcel hands back a new object every render, so the
+    // effect is keyed on what actually changes the price: the numbers.
+    const parcelKey = parcel
+        ? `${parcel.weightKg}|${parcel.lengthCm}|${parcel.widthCm}|${parcel.heightCm}`
+        : "";
+
+    useEffect(() => {
+        if (!isPostalCode(postalCode) || !parcelKey) {
+            setLiveRate(null);
+            return;
+        }
+
+        const [weightKg, lengthCm, widthCm, heightCm] = parcelKey
+            .split("|")
+            .map(Number);
+
+        let cancelled = false;
+        const timer = setTimeout(async () => {
+            const quote = await fetchShippingRate({
+                postalCode,
+                street,
+                suburb: "",
+                city: "",
+                parcel: { weightKg, lengthCm, widthCm, heightCm },
+            });
+            if (!cancelled) setLiveRate(quote);
+        }, 400);
+
+        return () => {
+            cancelled = true;
+            clearTimeout(timer);
+        };
+    }, [postalCode, street, parcelKey]);
+
     const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
     // Booking carts (repair courier trips already paid for separately at
-    // R240) never pick up the R219. Product orders are courier-only.
+    // R240) never pick up the delivery fee. Product orders are
+    // courier-only. Below the free-shipping threshold the real courier
+    // quote is used when we have one, otherwise the flat fallback.
     const isBookingCart = cart.some((item) => item && item.booking);
     const shippingFee =
         shippingOption === "courier" && !isBookingCart && total < FREE_SHIPPING_MIN
-            ? COURIER_FEE
+            ? (liveRate && typeof liveRate.rate === "number"
+                ? liveRate.rate
+                : COURIER_FEE)
             : 0;
     const grandTotal = total + shippingFee;
 
@@ -122,6 +181,11 @@ const Checkout = () => {
             return "Enter a valid email address — we use it to link this order to your account and email your invoice.";
         }
         if (!formData.address.trim()) return "Enter your delivery address.";
+        // Product orders are priced from the postal code, so it has to be
+        // there before we can charge the right courier fee.
+        if (!isBookingCart && !isPostalCode(formData.postalCode)) {
+            return "Enter your 4 digit postal code so we can price the delivery.";
+        }
         if (cart.length === 0) return "Your cart is empty.";
         if (hasBlockedItems) {
             return "Your cart has items that are out of stock or no longer " +
@@ -198,6 +262,7 @@ const Checkout = () => {
                     cart,
                     total: grandTotal,
                     address: formData.address,
+                    postalCode: String(formData.postalCode || "").trim(),
                     shippingOption,
                     paymentMethod: "paystack",
                     transactionId,
@@ -288,6 +353,7 @@ const Checkout = () => {
                     cart,
                     total: grandTotal,
                     address: formData.address,
+                    postalCode: String(formData.postalCode || "").trim(),
                     shippingOption,
                     paymentMethod: "stitch",
                     transactionId,
@@ -363,6 +429,7 @@ const Checkout = () => {
                         cart,
                         total: grandTotal,
                         address: formData.address,
+                        postalCode: String(formData.postalCode || "").trim(),
                         shippingOption,
                         paymentMethod: "EFT",
                         transactionId: `TXN-${Date.now()}`,
@@ -423,6 +490,15 @@ const Checkout = () => {
                     <input name="email" value={formData.email} onChange={handleChange} placeholder="Email" />
                     <input name="phone" value={formData.phone} onChange={handleChange} placeholder="Phone" />
                     <input name="address" value={formData.address} onChange={handleChange} placeholder="Address" />
+                    <input
+                        name="postalCode"
+                        value={formData.postalCode}
+                        onChange={handleChange}
+                        placeholder="Postal code (4 digits)"
+                        inputMode="numeric"
+                        maxLength={4}
+                        autoComplete="postal-code"
+                    />
 
                     {/* Product orders are courier-only — no pickup choice. */}
                     <p className="checkout-delivery-line">🚚 Courier delivery to your address</p>
@@ -430,7 +506,9 @@ const Checkout = () => {
                     {shippingOption === "courier" && (
                         <p className={`checkout-free-shipping${shippingFee > 0 ? " checkout-shipping-charge" : ""}`}>
                             {shippingFee > 0
-                                ? `🚚 Courier delivery: R${COURIER_FEE} — free on orders of R${FREE_SHIPPING_MIN} or more.`
+                                ? (liveRate && liveRate.source === "live"
+                                    ? `🚚 Courier delivery: R${shippingFee.toFixed(0)} — priced live for postal code ${postalCode}.`
+                                    : `🚚 Courier delivery: R${shippingFee} — free on orders of R${FREE_SHIPPING_MIN} or more.`)
                                 : isBookingCart
                                     ? "🚚 Courier collection & return for your repair is already included."
                                     : `🚚 Free courier delivery — your order is R${FREE_SHIPPING_MIN} or more.`}
