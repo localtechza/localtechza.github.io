@@ -525,7 +525,7 @@ const Checkout = () => {
                         <p className={`checkout-free-shipping${shippingFee > 0 ? " checkout-shipping-charge" : ""}`}>
                             {shippingFee > 0
                                 ? (liveRate && liveRate.source === "live"
-                                    ? `🚚 Courier delivery: R${shippingFee.toFixed(0)} — priced live for postal code ${postalCode}.`
+                                    ? `🚚 Courier delivery: R${shippingFee.toFixed(2)} — priced live for postal code ${postalCode}.`
                                     : `🚚 Courier delivery: R${shippingFee.toFixed(2)} — courier fee shown on checkout. Please fill the address to get the courier fee.`)
                                 : isBookingCart
                                     ? "🚚 Courier collection & return for your repair is already included."
