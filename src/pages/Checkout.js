@@ -120,6 +120,63 @@ const Checkout = () => {
         ? `${parcel.weightKg}|${parcel.lengthCm}|${parcel.widthCm}|${parcel.heightCm}`
         : "";
 
+    // Address autocomplete: debounced search through the backend proxy,
+    // then fill the chosen address (street + town) into the quote flow.
+    const [addressSuggestions, setAddressSuggestions] = useState([]);
+    const [addressOpen, setAddressOpen] = useState(false);
+    const [addressBusy, setAddressBusy] = useState(false);
+    const addressTimer = useRef(null);
+
+    const searchAddress = (raw) => {
+        const query = String(raw || "").trim();
+        if (addressTimer.current) clearTimeout(addressTimer.current);
+        if (query.length < 3) {
+            setAddressSuggestions([]);
+            setAddressOpen(false);
+            return;
+        }
+        setAddressBusy(true);
+        addressTimer.current = setTimeout(async () => {
+            try {
+                const res = await fetch(`${BACKEND_URL}/api/address-search`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ q: query }),
+                });
+                const data = await res.json().catch(() => ({}));
+                const results = Array.isArray(data?.results) ? data.results : [];
+                setAddressSuggestions(results);
+                setAddressOpen(true);
+            } catch {
+                setAddressSuggestions([]);
+                setAddressOpen(false);
+            } finally {
+                setAddressBusy(false);
+            }
+        }, 350);
+    };
+
+    useEffect(() => {
+        return () => {
+            if (addressTimer.current) clearTimeout(addressTimer.current);
+        };
+    }, []);
+
+    const handleAddressChange = (e) => {
+        setFormData({ ...formData, address: e.target.value });
+        setAddressOpen(true);
+        searchAddress(e.target.value);
+    };
+
+    const chooseAddress = (s) => {
+        const street = s && s.street ? String(s.street) : "";
+        const town = s && s.town ? String(s.town) : "";
+        setFormData({ ...formData, address: [street, town].filter(Boolean).join(", ") });
+        setAddressOpen(false);
+        setAddressSuggestions([]);
+        setAddressBusy(false);
+    };
+
     useEffect(() => {
         if (!isPostalCode(postalCode) || !parcelKey) {
             setLiveRate(null);
@@ -492,7 +549,23 @@ const Checkout = () => {
                     <input name="name" value={formData.name} onChange={handleChange} placeholder="Name" />
                     <input name="email" value={formData.email} onChange={handleChange} placeholder="Email" />
                     <input name="phone" value={formData.phone} onChange={handleChange} placeholder="Phone" />
-                    <input name="address" value={formData.address} onChange={handleChange} placeholder="Address" />
+                    <input name="address" value={formData.address} onChange={handleAddressChange} placeholder="Address" />
+
+                    {addressOpen && addressSuggestions.length > 0 && (
+                        <ul className="address-suggestions">
+                            {addressSuggestions.map((s) => (
+                                <li key={s.id}>
+                                    <button
+                                        type="button"
+                                        className="address-suggestion"
+                                        onClick={() => chooseAddress(s)}
+                                    >
+                                        {s.label}
+                                    </button>
+                                </li>
+                            ))}
+                        </ul>
+                    )}
                     <input
                         name="postalCode"
                         value={formData.postalCode}

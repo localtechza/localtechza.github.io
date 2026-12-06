@@ -112,6 +112,35 @@
     color: #6b7280;
 }
 
+/* Address autocomplete dropdown */
+.address-suggestions {
+    list-style: none;
+    margin: 0 0 8px;
+    padding: 4px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #fff;
+    max-height: 240px;
+    overflow-y: auto;
+}
+
+.address-suggestion {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 8px 10px;
+    background: transparent;
+    border: 0;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: #111827;
+    cursor: pointer;
+}
+
+.address-suggestion:hover {
+    background: #f3f4f6;
+}
+
 /* Amber version when the R219 courier fee does apply */
 .checkout-shipping-charge {
     background-color: #fffbeb;
