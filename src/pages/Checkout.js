@@ -590,7 +590,7 @@ const Checkout = () => {
                             {shippingFee > 0
                                 ? (liveRate && liveRate.source === "live"
                                     ? `🚚 Courier delivery: R${shippingFee.toFixed(0)} — priced live for postal code ${postalCode}.`
-                                    : `🚚 Courier delivery: R${shippingFee} — free on orders of R${FREE_SHIPPING_MIN} or more.`)
+                                    : `🚚 Courier delivery: R${shippingFee} — live courier rate unavailable, showing the flat rate.`)
                                 : isBookingCart
                                     ? "🚚 Courier collection & return for your repair is already included."
                                     : `🚚 Free courier delivery — your order is R${FREE_SHIPPING_MIN} or more.`}
