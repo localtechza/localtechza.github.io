@@ -578,12 +578,6 @@ const Checkout = () => {
 
                     {/* Product orders are courier-only — no pickup choice. */}
                     <p className="checkout-delivery-line">🚚 Courier delivery to your address</p>
-                    {/* The courier geocoder resolves a town for rural routes, so a delivery
-                        outside a metro area needs it in the address. */}
-                    <p className="checkout-delivery-hint">
-                        Street address plus 4-digit postal code. For delivery outside a metro
-                        area, include your town — e.g. <strong>"14 Church Street, Kokstad"</strong>.
-                    </p>
 
                     {shippingOption === "courier" && (
                         <p className={`checkout-free-shipping${shippingFee > 0 ? " checkout-shipping-charge" : ""}`}>
