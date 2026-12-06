@@ -171,7 +171,12 @@ const Checkout = () => {
     const chooseAddress = (s) => {
         const street = s && s.street ? String(s.street) : "";
         const town = s && s.town ? String(s.town) : "";
-        setFormData({ ...formData, address: [street, town].filter(Boolean).join(", ") });
+        const postcode = s && s.postcode ? String(s.postcode) : "";
+        setFormData({
+            ...formData,
+            address: [street, town].filter(Boolean).join(", "),
+            postalCode: postcode || formData.postalCode,
+        });
         setAddressOpen(false);
         setAddressSuggestions([]);
         setAddressBusy(false);
