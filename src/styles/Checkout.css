@@ -105,6 +105,13 @@
     color: #374151;
 }
 
+/* Town hint under the delivery line — rural routes need a town to geocode */
+.checkout-delivery-hint {
+    margin: -2px 0 6px;
+    font-size: 0.82rem;
+    color: #6b7280;
+}
+
 /* Amber version when the R219 courier fee does apply */
 .checkout-shipping-charge {
     background-color: #fffbeb;
