@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.3a3faf14.css",
+    "main.js": "/static/js/main.a3e0eccd.js",
+    "static/js/453.9da0e825.chunk.js": "/static/js/453.9da0e825.chunk.js",
+    "static/media/cleaner.webp": "/static/media/cleaner.e6a9cb169dcb085dd4c2.webp",
+    "static/media/banner.webp": "/static/media/banner.da9fa5bcf31931aacbf3.webp",
+    "static/media/palette.webp": "/static/media/palette.e539e38b3c9338f8be01.webp",
+    "static/media/banner-mobile.webp": "/static/media/banner-mobile.400ceca84a8e163525b3.webp",
+    "static/media/palette-mobile.webp": "/static/media/palette-mobile.f9781345c4d016e13663.webp",
+    "static/media/middle.webp": "/static/media/middle.5b7fa5efd611a20fc1d2.webp",
+    "static/media/left.webp": "/static/media/left.70b2ee3b00561fdcd33c.webp",
+    "static/media/right.webp": "/static/media/right.a49460066dc4eb191533.webp",
+    "static/media/logo.webp": "/static/media/logo.a84cf634e9aa0bb8d8c0.webp",
+    "index.html": "/index.html",
+    "main.3a3faf14.css.map": "/static/css/main.3a3faf14.css.map",
+    "main.a3e0eccd.js.map": "/static/js/main.a3e0eccd.js.map",
+    "453.9da0e825.chunk.js.map": "/static/js/453.9da0e825.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3a3faf14.css",
+    "static/js/main.a3e0eccd.js"
+  ]
+}
