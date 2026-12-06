@@ -55,6 +55,7 @@ const Checkout = () => {
         email: "",
         phone: "",
         address: "",
+        suburb: "",
         postalCode: "",
     });
 
@@ -85,6 +86,7 @@ const Checkout = () => {
                 email: booking.email || "",
                 phone: booking.phone || "",
                 address: booking.address || "",
+                suburb: booking.suburb || "",
                 postalCode: booking.postalCode || "",
             });
             setShippingOption("courier");
@@ -98,6 +100,7 @@ const Checkout = () => {
                 email: storedUserData.email || "",
                 phone: storedUserData.phone || "",
                 address: storedUserData.address || "",
+                suburb: storedUserData.suburb || "",
                 postalCode: storedUserData.postalCode || "",
             });
         }
@@ -120,66 +123,10 @@ const Checkout = () => {
         ? `${parcel.weightKg}|${parcel.lengthCm}|${parcel.widthCm}|${parcel.heightCm}`
         : "";
 
-    // Address autocomplete: debounced search through the backend proxy,
-    // then fill the chosen address (street + town) into the quote flow.
-    const [addressSuggestions, setAddressSuggestions] = useState([]);
-    const [addressOpen, setAddressOpen] = useState(false);
-    const [addressBusy, setAddressBusy] = useState(false);
-    const addressTimer = useRef(null);
-
-    const searchAddress = (raw) => {
-        const query = String(raw || "").trim();
-        if (addressTimer.current) clearTimeout(addressTimer.current);
-        if (query.length < 3) {
-            setAddressSuggestions([]);
-            setAddressOpen(false);
-            return;
-        }
-        setAddressBusy(true);
-        addressTimer.current = setTimeout(async () => {
-            try {
-                const res = await fetch(`${BACKEND_URL}/api/address-search`, {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify({ q: query }),
-                });
-                const data = await res.json().catch(() => ({}));
-                const results = Array.isArray(data?.results) ? data.results : [];
-                setAddressSuggestions(results);
-                setAddressOpen(true);
-            } catch {
-                setAddressSuggestions([]);
-                setAddressOpen(false);
-            } finally {
-                setAddressBusy(false);
-            }
-        }, 350);
-    };
-
-    useEffect(() => {
-        return () => {
-            if (addressTimer.current) clearTimeout(addressTimer.current);
-        };
-    }, []);
-
+    // Delivery address: street (address) plus town / suburb, and the postal
+    // code that drives the courier rate. Kept as separate text fields.
     const handleAddressChange = (e) => {
         setFormData({ ...formData, address: e.target.value });
-        setAddressOpen(true);
-        searchAddress(e.target.value);
-    };
-
-    const chooseAddress = (s) => {
-        const street = s && s.street ? String(s.street) : "";
-        const town = s && s.town ? String(s.town) : "";
-        const postcode = s && s.postcode ? String(s.postcode) : "";
-        setFormData({
-            ...formData,
-            address: [street, town].filter(Boolean).join(", "),
-            postalCode: postcode || formData.postalCode,
-        });
-        setAddressOpen(false);
-        setAddressSuggestions([]);
-        setAddressBusy(false);
     };
 
     useEffect(() => {
@@ -197,8 +144,8 @@ const Checkout = () => {
             const quote = await fetchShippingRate({
                 postalCode,
                 street,
-                suburb: "",
-                city: "",
+                suburb: String(formData.suburb || "").trim(),
+                city: String(formData.suburb || "").trim(),
                 parcel: { weightKg, lengthCm, widthCm, heightCm },
             });
             if (!cancelled) setLiveRate(quote);
@@ -208,7 +155,7 @@ const Checkout = () => {
             cancelled = true;
             clearTimeout(timer);
         };
-    }, [postalCode, street, parcelKey]);
+    }, [postalCode, street, formData.suburb, parcelKey]);
 
     const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
     // Booking carts (repair courier trips already paid for separately at
@@ -555,22 +502,12 @@ const Checkout = () => {
                     <input name="email" value={formData.email} onChange={handleChange} placeholder="Email" />
                     <input name="phone" value={formData.phone} onChange={handleChange} placeholder="Phone" />
                     <input name="address" value={formData.address} onChange={handleAddressChange} placeholder="Address" />
-
-                    {addressOpen && addressSuggestions.length > 0 && (
-                        <ul className="address-suggestions">
-                            {addressSuggestions.map((s) => (
-                                <li key={s.id}>
-                                    <button
-                                        type="button"
-                                        className="address-suggestion"
-                                        onClick={() => chooseAddress(s)}
-                                    >
-                                        {s.label}
-                                    </button>
-                                </li>
-                            ))}
-                        </ul>
-                    )}
+                    <input
+                        name="suburb"
+                        value={formData.suburb || ""}
+                        onChange={handleChange}
+                        placeholder="Town / suburb (optional)"
+                    />
                     <input
                         name="postalCode"
                         value={formData.postalCode}
