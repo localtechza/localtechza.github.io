@@ -63,6 +63,10 @@ const Checkout = () => {
     // stays null if the quote request fails, so shippingFee falls back
     // to the flat rate rather than ever showing a broken checkout.
     const [liveRate, setLiveRate] = useState(null);
+    // True once a quote has been requested for a valid postal code. The
+    // flat R219 fallback only applies after that attempt comes back empty —
+    // until then no courier fee is displayed or added to the total.
+    const [quoteAttempted, setQuoteAttempted] = useState(false);
 
     const [shippingOption, setShippingOption] = useState("courier");
     const [paymentMethod, setPaymentMethod] = useState(
@@ -132,8 +136,11 @@ const Checkout = () => {
     useEffect(() => {
         if (!isPostalCode(postalCode) || !parcelKey) {
             setLiveRate(null);
+            setQuoteAttempted(false);
             return;
         }
+
+        setQuoteAttempted(true);
 
         const [weightKg, lengthCm, widthCm, heightCm] = parcelKey
             .split("|")
@@ -165,9 +172,11 @@ const Checkout = () => {
     const isBookingCart = cart.some((item) => item && item.booking);
     const shippingFee =
         shippingOption === "courier" && !isBookingCart && total < FREE_SHIPPING_MIN
-            ? (liveRate && typeof liveRate.rate === "number"
+            ? liveRate && typeof liveRate.rate === "number"
                 ? liveRate.rate
-                : COURIER_FEE)
+                : quoteAttempted
+                    ? COURIER_FEE
+                    : 0
             : 0;
     const grandTotal = total + shippingFee;
 
@@ -523,13 +532,17 @@ const Checkout = () => {
 
                     {shippingOption === "courier" && (
                         <p className={`checkout-free-shipping${shippingFee > 0 ? " checkout-shipping-charge" : ""}`}>
-                            {shippingFee > 0
-                                ? (liveRate && liveRate.source === "live"
-                                    ? `🚚 Courier delivery: R${shippingFee.toFixed(2)} — priced live for postal code ${postalCode}.`
-                                    : `🚚 Courier delivery: R${shippingFee.toFixed(2)} — courier fee shown on checkout. Please fill the address to get the courier fee.`)
-                                : isBookingCart
-                                    ? "🚚 Courier collection & return for your repair is already included."
-                                    : `🚚 Free courier delivery — your order is R${FREE_SHIPPING_MIN} or more.`}
+                            {shippingFee > 0 && liveRate && liveRate.source === "live" ? (
+                                <span>🚚 Courier delivery: R{shippingFee.toFixed(2)} — priced live for postal code {postalCode}.</span>
+                            ) : shippingFee > 0 ? (
+                                <span>🚚 Courier delivery: R{shippingFee.toFixed(2)} — courier fee shown on checkout. Please fill the address to get the courier fee.</span>
+                            ) : isBookingCart ? (
+                                <span>🚚 Courier collection & return for your repair is already included.</span>
+                            ) : total < FREE_SHIPPING_MIN ? (
+                                <span>courier fee shown on checkout. Please fill the address to get the courier fee.</span>
+                            ) : (
+                                <span>🚚 Free courier delivery — your order is R{FREE_SHIPPING_MIN} or more.</span>
+                            )}
                         </p>
                     )}
 
