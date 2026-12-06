@@ -105,6 +105,10 @@ const About = () => {
                             courier straight to your door. Smaller orders are R219 to courier.
                         </li>
                         <li>
+                            We courier to addresses <strong>across South Africa</strong>,
+                            including rural areas.
+                        </li>
+                        <li>
                             Pay by EFT or card. EFT details are in our{" "}
                             <Link to="/terms">Terms of Service</Link>; card payments are
                             processed securely by Stitch.

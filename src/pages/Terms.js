@@ -88,6 +88,10 @@ const Terms = () => {
                             in Waterfall, KZN.
                         </li>
                         <li>
+                            We courier to addresses <strong>across South Africa</strong>,
+                            including rural areas.
+                        </li>
+                        <li>
                             Courier delivery times are estimates, not guarantees. You are
                             responsible for giving us a correct delivery address and contact
                             number.
