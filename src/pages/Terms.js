@@ -83,9 +83,9 @@ const Terms = () => {
                     <ul>
                         <li>
                             Product orders are <strong>couriered to your door</strong> —{" "}
-                            <strong>free on orders of R1500 or more</strong>, and R219 on smaller
-                            orders. Repairs can still be dropped off or collected at our workshop
-                            in Waterfall, KZN.
+                            <strong>free on orders of R1500 or more</strong>; smaller orders are
+                            couriered at the live rate we quote at checkout. Repairs can still be
+                            dropped off or collected at our workshop in Waterfall, KZN.
                         </li>
                         <li>
                             We courier to addresses <strong>across South Africa</strong>,

@@ -102,7 +102,8 @@ const About = () => {
                     <ul>
                         <li>
                             <strong>Delivery is free on orders of R1500 or more</strong> —
-                            courier straight to your door. Smaller orders are R219 to courier.
+                            courier straight to your door. Smaller orders are couriered at the live
+                            rate shown at checkout.
                         </li>
                         <li>
                             We courier to addresses <strong>across South Africa</strong>,
