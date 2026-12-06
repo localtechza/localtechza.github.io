@@ -140,7 +140,10 @@ const Checkout = () => {
             return;
         }
 
-        setQuoteAttempted(true);
+        // Clear the previous result while a new quote is being fetched so we
+        // never flash the flat fallback (R219) before the live rate arrives.
+        setLiveRate(null);
+        setQuoteAttempted(false);
 
         const [weightKg, lengthCm, widthCm, heightCm] = parcelKey
             .split("|")
@@ -155,7 +158,14 @@ const Checkout = () => {
                 city: String(formData.suburb || "").trim(),
                 parcel: { weightKg, lengthCm, widthCm, heightCm },
             });
-            if (!cancelled) setLiveRate(quote);
+            if (cancelled) return;
+            if (quote && typeof quote.rate === "number") {
+                setLiveRate(quote);
+                setQuoteAttempted(false);
+            } else {
+                setLiveRate(null);
+                setQuoteAttempted(true);
+            }
         }, 400);
 
         return () => {
@@ -535,11 +545,11 @@ const Checkout = () => {
                             {shippingFee > 0 && liveRate && liveRate.source === "live" ? (
                                 <span>🚚 Courier delivery: R{shippingFee.toFixed(2)} — priced live for postal code {postalCode}.</span>
                             ) : shippingFee > 0 ? (
-                                <span>🚚 Courier delivery: R{shippingFee.toFixed(2)} — courier fee shown on checkout. Please fill the address to get the courier fee.</span>
+                                <span>🚚 Courier delivery: R{shippingFee.toFixed(2)}</span>
                             ) : isBookingCart ? (
                                 <span>🚚 Courier collection & return for your repair is already included.</span>
                             ) : total < FREE_SHIPPING_MIN ? (
-                                <span>courier fee shown on checkout. Please fill the address to get the courier fee.</span>
+                                <span>Please fill the address to get the courier fee.</span>
                             ) : (
                                 <span>🚚 Free courier delivery — your order is R{FREE_SHIPPING_MIN} or more.</span>
                             )}
