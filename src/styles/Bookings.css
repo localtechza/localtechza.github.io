@@ -169,6 +169,13 @@ button:hover {
     font-weight: normal;
 }
 
+.booking-postal-hint {
+    margin: -6px 0 12px;
+    color: #6b7280;
+    font-size: 0.85em;
+    text-align: left;
+}
+
 @media (max-width: 768px) {
     .delivery-option {
         flex-wrap: wrap;

@@ -80,9 +80,9 @@ const Checkout = () => {
 
     useEffect(() => {
         // Arriving from the booking page? Prefill with the booking details.
-        // The R240 service charge already covers the courier trips, and
-        // booking carts are exempt from the R219, so courier costs nothing
-        // extra here.
+        // The booking price already covers the courier trips (live API
+        // rate x 2 on the bookings page), and booking carts are exempt
+        // from the R219, so courier costs nothing extra here.
         const booking = location.state;
         if (booking && booking.fromBooking) {
             setFormData({
@@ -175,10 +175,10 @@ const Checkout = () => {
     }, [postalCode, street, formData.suburb, parcelKey]);
 
     const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
-    // Booking carts (repair courier trips already paid for separately at
-    // R240) never pick up the delivery fee. Product orders are
-    // courier-only. Below the free-shipping threshold the real courier
-    // quote is used when we have one, otherwise the flat fallback.
+    // Booking carts (repair courier trips already paid for on the bookings
+    // page, priced live x 2) never pick up the delivery fee. Product
+    // orders are courier-only. Below the free-shipping threshold the real
+    // courier quote is used when we have one, otherwise the flat fallback.
     const isBookingCart = cart.some((item) => item && item.booking);
     const shippingFee =
         shippingOption === "courier" && !isBookingCart && total < FREE_SHIPPING_MIN
