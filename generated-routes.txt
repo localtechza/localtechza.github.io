@@ -3,7 +3,6 @@ products/desktop-pcs
 products/laptops
 products/mini-pcs
 products/monitors
-products/gaming-pcs
 products/pc-accessories
 products/vehicle-tech
 products/diy-security
