@@ -3,6 +3,7 @@ products/desktop-pcs
 products/laptops
 products/mini-pcs
 products/monitors
+products/gaming-pcs
 products/pc-accessories
 products/vehicle-tech
 products/diy-security
@@ -56,8 +57,6 @@ products/refurbished-hp-elitedesk-800-g3-mini-pc-i5-7th-gen-8gb-ddr4-500gb-hdd-c
 products/refurbished-hp-elitedesk-800-g4-mini-pc-i5-8th-gen-8gb-ddr4-256gb-nvme-computer
 products/refurbished-dell-optiplex-7010-mini-pc-i5-13th-gen-16gb-ddr4-512gb-nvme-computer
 products/lenovo-thinkcentre-neo-50q-gen-5-mini-pc-core-7-240h-16gb-ddr5-512gb-nvme-computer-demo
-products/refurbished-hp-elitedesk-800-g4-mini-pc-i5-8th-gen-8gb-ddr4-256gb-nvme-hp-le2202-lcd-computer-set-2
-products/refurbished-lenovo-thinkcentre-tio22d-m720q-i5-9th-gen-16gb-ddr4-256gb-nvme-22inch-all-in-one
 products/refurbished-dell-optiplex-5000-sff-i5-12th-gen-16gb-ddr4-256gb-nvme-computer
 products/dell-optiplex-3090-mini-tower-refurbished-grade-good-condition-used
 products/refurbished-hp-elitedesk-800-g6-sff-i5-10th-gen-8gb-ddr4-256gb-nvme-computer
@@ -131,8 +130,6 @@ products/findergo-smart-anti-loss-tracker-iphone-only
 products/fast-data-cable-3a-multi-connector-set-lightning-type-c-micro
 products/65w-pd-qc3-0-fast-travel-charger
 products/40w-dual-usb-c-quick-charger-travel-adapter
-products/3in1-zinc-alloy-charging-cable
 products/headphones-with-hanging-earbuds-2-earpieces
-products/professional-aluminum-tripod
 products/multifunctional-tripod
 cart

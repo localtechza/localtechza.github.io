@@ -1062,7 +1062,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g3minipcrefurbished2.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "draft"
     },
 
     {
@@ -1082,7 +1083,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/lenovom720q.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "draft"
     },
 
     {
@@ -2655,7 +2657,8 @@ const products = [
             "https://localtechza.co.za/images/Mobile-Tech%28A%29/3-in-1-zinc-alloy-charging-cable-2.webp"
         ],
         options: [],
-        category: "Mobile Tech"
+        category: "Mobile Tech",
+        status: "draft"
     },
 
 
@@ -2698,7 +2701,8 @@ const products = [
             "https://localtechza.co.za/images/Creator-Tech%28A%29/3715sjibwwal-2ac-sl1500d.webp"
         ],
         options: [],
-        category: "Creator Tech"
+        category: "Creator Tech",
+        status: "draft"
     },
 
     {
