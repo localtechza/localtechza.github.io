@@ -38,7 +38,7 @@ const Footer = () => {
                         </div>
                         <div className="icon-content">
                             <a
-                                href="https://www.facebook.com/localtechza"
+                                href="https://www.facebook.com/localtechzacomputers"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 data-social="facebook"
