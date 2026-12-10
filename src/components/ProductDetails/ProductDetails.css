@@ -10,6 +10,10 @@
 
 .product-images {
     flex: 1;
+    /* Lets this column shrink to its half of the row. Without it, a wide
+       thumbnail row or a large photo could push the description column
+       off to the right. */
+    min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -26,21 +30,29 @@
     align-items: center;
 }
 
+/* Every product photo is capped at the same height, so the main image looks
+   the same size on every product page no matter how the source photo is
+   shaped. Nothing is cropped or stretched. */
 .main-image {
     max-width: 100%;
+    max-height: 520px;
+    width: auto;
     height: auto;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 8px;
 }
 
+/* Extra photos sit in a tidy centred grid instead of one endless row —
+   they wrap onto new lines, so a product with 20 photos no longer forces
+   the page hundreds of pixels wide. */
 .thumbnail-gallery {
     display: flex;
+    flex-wrap: wrap;
     gap: 16px;
     margin-top: 20px;
     padding: 10px 0;
-    overflow-x: auto;
     width: 100%;
-    justify-content: flex-start;
+    justify-content: center;
     scrollbar-width: thin;
 }
 
@@ -78,6 +90,9 @@
 
 .product-info {
     flex: 1;
+    /* Keeps the description column at its half of the row even when the
+       title or description contains a very long word */
+    min-width: 0;
     padding-left: 32px;
     display: flex;
     flex-direction: column;
@@ -288,6 +303,7 @@ button.add-to-cart:focus {
 
     .main-image {
         max-width: 100%;
+        max-height: 420px;
     }
 
     .thumbnail {
@@ -296,7 +312,7 @@ button.add-to-cart:focus {
     }
 
     .thumbnail-gallery {
-        justify-content: flex-start;
+        justify-content: center;
         gap: 12px;
     }
 
