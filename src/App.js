@@ -19,6 +19,9 @@ import CheckoutResult from "./pages/CheckoutResult";
 import Login from "./pages/Login";
 import Profile from "./pages/Profile";
 import Admin from "./pages/Admin";
+// Blog index + article pages, generated from src/data/posts.js
+import Blog from "./pages/Blog";
+import BlogPost from "./pages/BlogPost";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import Returns from "./pages/Returns";
@@ -49,6 +52,8 @@ function AppWrapper() {
             element={<CategoryPage title={category.title} category={category.title} />}
           />
         ))}
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="/products/all" element={<ShopAll />} />
         <Route path="/products/:handle" element={<ProductPage />} />
         <Route path="/cart" element={<Cart />} />

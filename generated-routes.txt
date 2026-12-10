@@ -1,4 +1,5 @@
 products/all
+blog
 products/desktop-pcs
 products/laptops
 products/mini-pcs
