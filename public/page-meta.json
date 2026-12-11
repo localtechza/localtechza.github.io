@@ -3,5 +3,12 @@
     "title": "Blog | LocalTech",
     "description": "Buying advice, repairs and maintenance tips from the LocalTech workshop in Waterfall, KwaZulu-Natal.",
     "url": "https://localtechza.co.za/blog/"
+  },
+  "blog/refurbished-computers-good-as-new-warranty-south-africa": {
+    "title": "Refurbished Computers That Are as Good as New, With a Warranty and a Lower Price | LocalTech",
+    "description": "A refurbished computer can handle the same everyday work as a new one when it has been properly tested, sold with a clear warranty, and matched to the job you need it to do.",
+    "url": "https://localtechza.co.za/blog/refurbished-computers-good-as-new-warranty-south-africa/",
+    "type": "article",
+    "image": "https://localtechza.co.za/images/blog/refurbished-computers-good-as-new-warranty-south-africa.webp"
   }
 }

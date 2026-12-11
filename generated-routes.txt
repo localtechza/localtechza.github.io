@@ -133,4 +133,5 @@ products/65w-pd-qc3-0-fast-travel-charger
 products/40w-dual-usb-c-quick-charger-travel-adapter
 products/headphones-with-hanging-earbuds-2-earpieces
 products/multifunctional-tripod
+blog/refurbished-computers-good-as-new-warranty-south-africa
 cart
