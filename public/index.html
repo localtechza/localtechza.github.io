@@ -6,13 +6,13 @@
       Google Analytics. GA only MEASURES visitors; it has no effect on whether
       Google can find the site (that is the router + sitemap.xml).
 
-      To switch it on: put your real G-XXXXXXXXXX id in BOTH places below
-      (there is a matching GA_ID in src/config.js). While it still contains
-      "XXXX" nothing is loaded and no hits are sent.
+      The id is set in BOTH places below (there is a matching GA_ID in
+      src/config.js). If either still contains "XXXX" nothing is loaded and
+      no hits are sent.
     -->
     <script>
       (function () {
-        var GA_ID = "G-XXXXXXXXXX";
+        var GA_ID = "G-097864T5DY";
         if (!GA_ID || GA_ID.indexOf("XXXX") !== -1) return; // not configured yet
 
         window.dataLayer = window.dataLayer || [];

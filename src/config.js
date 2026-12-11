@@ -13,8 +13,7 @@ export const SITE_DOMAIN = "https://localtechza.co.za";
 export const CARD_PAYMENTS_ENABLED = true;
 export const CARD_PROVIDER = "stitch";
 
-// Google Analytics — parked until a real measurement ID is supplied.
-// Replace both occurrences here and in public/index.html with the real
-// G-XXXXXXXXXX id, or delete the gtag block and usePageTracking.js to switch
-// it off. GA does not affect search visibility.
-export const GA_ID = "G-XXXXXXXXXX";
+// Google Analytics is live. The id lives here and in public/index.html;
+// both must match. GA only measures visitors, it does not affect whether
+// Google finds the site. GA does not affect search visibility.
+export const GA_ID = "G-097864T5DY";
