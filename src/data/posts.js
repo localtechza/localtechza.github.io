@@ -63,7 +63,7 @@ const posts = [
             },
             {
                 type: "p",
-                text: "That is different from buying a second hand computer from a stranger with no testing and no comeback if something is wrong. A proper refurbisher tells you the condition, the specs, and what support comes with it. (For a plain definition of refurbishment in electronics, see [Wikipedia's overview of electronics refurbishment](https://en.wikipedia.org/wiki/Refurbishment_(electronics)).)"
+                text: "That is different from buying a second hand computer from a stranger with no testing and no comeback if something is wrong. A proper refurbisher tells you the condition, the specs, and what support comes with it. (For a plain definition of refurbishment in electronics, see [Wikipedia's overview of electronics refurbishment](https://en.wikipedia.org/wiki/Refurbishment_%28electronics%29).)"
             },
             {
                 type: "h2",
