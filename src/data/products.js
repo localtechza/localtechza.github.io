@@ -85,11 +85,12 @@ const products = [
         description: "The compact powerhouse that brings desktop performance to any space. The Mecer Jupiter H610 mini PC delivers reliable productivity for home offices and professional workstations alike. Powered by a 12th generation Intel Core processor, it handles everyday tasks with ease, while the fast SSD ensures quick boot times and responsive multitasking.\n\n\nREFURBISHED GRADE: Good condition used\n\n\nSPECIFICATIONS:\nBRAND:\nMecer\n\nMODEL:\nJupiter H610\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nIntel® Core™ i3-12100\n\nPROCESSOR SPEED:\n3.30GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 8 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n128GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 730\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\n2 x Type-C\n1 x Headphone/Microphone\n1 x LAN Port\n2 x Display Port\n1 x HDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\n\nWhat's in the box?\nMecer Jupiter H610\nCharger & Power Cable\n\n\nWARRANTY:\n12 Months",
         price: 4950.00,
         images: {
-            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/mercerh610minipc1-12.webp"
+            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/mercerh610-2.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/mercerh610minipc.webp"
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128g3.webp"
         ],
         options: [],
         category: "Mini PCs"
@@ -102,12 +103,12 @@ const products = [
         description: "The Dell Pro 16 Plus PB16250 with Intel Core Ultra 5 236V is a powerful mainstream commercial 16-inch laptop designed for modern professionals and hybrid workers. It delivers AI-ready performance and robust features to support productivity and collaboration in business environments.\n\nREFURBISHED GRADE: NEW BOXED\n\nSPECIFICATIONS:\nMAKE:\nDell Pro Plus 16 PC16250\n\nCPU:\nIntel® Core™ Ultra 5 236V\nBase clock ~2.1 GHz\nMax boost frequency up to 4.7 GHz\n8 MB Smart Cache\nAI: OpenVINO™, WindowsML, ONNX RT\n\nCores and Threads:\nTotal Cores: 8\nTotal Threads: 8\n\nRAM:\n16GB LPDDR5x\nSpeed: 8533MHz\n\nSSD:\n512GB NVMe Solid State Drive\n\nGPU:\nIntel® Arc™ 130V GPU\n\nDisplay:\n16inch Full HD+ (1920 × 1200)\nIPS LCD\nAnti-Glare\n300nits Brightness\n45% NTSC\n\nCamera:\nIntegrated webcam\n1920 x 1080 pixels\nFull HD\n30 fps\nPrivacy shutter\n\nConnectivity:\nWireless & Bluetooth\nWi-Fi\nBluetooth\n\nPorts / Expansion:\n2 × Thunderbolt™ 4 (USB-C, DisplayPort Alt Mode + Power Delivery)\n2 × USB-A 3.2 Gen 1\n1 × HDMI 2.1\n1 × combo audio jack\n\nSecurity:\nTPM 2.0 security chip\n\nBattery & Power:\n3-cell, ~55 Wh battery\n65 W USB-C power adapter (ExpressCharge™ capable)\nA 3-cell, 55 Wh battery paired with Dell’s USB-C ExpressCharge™ technology balances all-day productivity with rapid top-ups\n\nOperating System:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDELL PRO PLUS 16 PB16250\nCharger & Power Cable\n\nWARRANTY:\nDell Pro Support (Until April 4, 2029)",
         price: 20500.00,
         images: {
-            "DELL PRO 16 PLUS PB16250 - ULTRA 5 236V - 16GB DDR5 - 512GB NVME - 16INCH - LAPTOP - NEW BOXED": "https://localtechza.co.za/images/Laptops/dellpro16pc16250hh22.webp"
+            "DELL PRO 16 PLUS PB16250 - ULTRA 5 236V - 16GB DDR5 - 512GB NVME - 16INCH - LAPTOP - NEW BOXED": "https://localtechza.co.za/images/Laptops/dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-laptop.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Laptops/dellpro16pluspc162501ai3.webp",
-            "https://localtechza.co.za/images/Laptops/dellpro16pluspc162501ai1.webp",
-            "https://localtechza.co.za/images/Laptops/dellpro16pluspc162501ai2.webp"
+            "https://localtechza.co.za/images/Laptops/dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-lapto2.webp",
+            "https://localtechza.co.za/images/Laptops/dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-lapto3.webp",
+            "https://localtechza.co.za/images/Laptops/dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-lapto4.webp"
         ],
         options: [],
         category: "Laptops"
@@ -176,11 +177,11 @@ const products = [
         description: "The Lenovo V520 is a reliable desktop PC built for business productivity. Powered by an Intel Core i5 processor and equipped with 8GB of DDR4 memory and a 256GB SSD, it offers smooth performance for everyday tasks, office work, and multitasking. This refurbished unit provides dependable computing at an accessible price point.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS: \nBRAND: \nLenovo\n\nMODEL: \nV520\n\nFORM FACTOR: \nDesktop Tower\n\nPROCESSOR: \nIntel® Core™ i5-7400\n\nPROCESSOR SPEED: \n3.0GHz\n\nPROCESSOR CORES – THREADS: \n4 Cores – 4 Threads\n\nMEMORY: \n8GB DDR4\n\nSTORAGE: \n256GB Solid-State Drive\n\nGRAPHICS: \nIntel® UHD Graphics 630\n\nOPTICAL DRIVE: \nNone\n\nEXPANSION SLOTS: \n1 x PCIe 2.0\n\nDRIVE BAYS: \n1 x 3.5’’ SATA\n\nNETWORKING: \nEthernet LAN\n\nPORTS: \n4 x USB 3.0\n4 x USB 2.0\n1 x HDMI\n1 x VGA\nHeadphone & mic combo\n1 x RJ45\n\nOPERATING SYSTEM: \nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo V520\nPower cable\n\nWARRANTY:\n12 Months",
         price: 4250.00,
         images: {
-            "REFURBISHED - LENOVO V520 - I5 7TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/lenovov520desktoprefurbished-1.webp"
+            "REFURBISHED - LENOVO V520 - I5 7TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-v520-i5-7th-gen-8gb-ddr4-256gb-ssd-computer-1.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovov520desktoprefurbished2.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovov520desktoprefurbished1.webp"
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-v520-i5-7th-gen-8gb-ddr4-256gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-v520-i5-7th-gen-8gb-ddr4-256gb-ssd-computer-3.webp"
         ],
         options: [],
         category: "Desktop PCs"
@@ -314,13 +315,12 @@ const products = [
         description: "The HP EliteDesk 705 G4 Mini PC is a compact business-class desktop perfect for office productivity, home administration, and everyday computing. With its AMD PRO processor and space-saving Mini form factor, it delivers reliable performance without taking up much desk space.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nHP\n\nMODEL:\nEliteDesk 705 G4\n\nFORM FACTOR:\nMini PC\n\nCPU:\nAMD Ryzen 5 Pro 2400G\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nRadeon Vega 11 Graphics\n\nCONNECTIVITY:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Type-C\n1 x Headphone/Microphone combo port\n1 x LAN Port\n2 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nSCREEN SIZE:\n20\"\n\nRESOLUTION:\n1600 x 900\n\nBRIGHTNESS:\n250 cd/m²\n\nCOLOR SUPPORT:\n16.7 Million Colors\n\nINPUTS:\n1 x VGA\n\nWhat's in the box?\n\nHP EliteDesk 705 G4 Mini PC\nDual Power Cable OR 2 X Single Power Cables\n20 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
         price: 4950.00,
         images: {
-            "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - HP PRODISPLAY P202 - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/hp705amd5.webp"
+            "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - HP PRODISPLAY P202 - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-1.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g4refurbishedminipc.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g42.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g41.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/411061-44411.webp"
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-4.webp",
         ],
         options: [],
         category: "Mini PCs"
@@ -333,13 +333,13 @@ const products = [
         description: "The Mecer Jupiter H610 Mini PC delivers reliable performance and space-saving design for home and office use. This compact desktop features an Intel Core i3 12th generation processor, 8GB of DDR4 memory, and a 128GB SSD for responsive multitasking. With multiple connectivity options and a compact footprint, it is an excellent choice for users seeking a dependable computer setup.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nMecer\n\nMODEL:\nJupiter H610\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nIntel® Core™ i3-12100\n\nPROCESSOR SPEED:\n3.30GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 8 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n128GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 730\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\n2 x Type-C\n1 x Headphone/Microphone\n1 x LAN Port\n2 x Display Port\n1 x HDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\nPhilips Monitor\n\nSpecifications:\nScreen Size: 20\"\nResolution: 1600 x 900\nImage Brightness: 250 cd/m²\nColor Support: 16.7 Million Colors\n1 x VGA\n\nWhat's in the box?\nMecer Jupiter H610\nDual Power Cable OR 2 X Single Power Cables\n20 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
         price: 4950.00,
         images: {
-            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - PHILIPS - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/philips203v5lhsb273-3-set-1.webp"
+            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - PHILIPS - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb1.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/mercerh610-2.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/mercerh610minipc1-12.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/mercerh610minipc.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/philipsscreen-1.webp"
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h410-mini-pc-i3-10th-gen-8gb3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb2.webp"
         ],
         options: [],
         category: "Mini PCs"
