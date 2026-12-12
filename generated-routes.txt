@@ -27,15 +27,11 @@ products/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-c
 products/dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-laptop-new-boxed
 products/refurbished-dell-optiplex-3060-mini-tower-i5-8th-gen-8gb-ddr4-256gb-ssd-computer
 products/refurbished-lenovo-v520-i5-7th-gen-8gb-ddr4-256gb-ssd-computer
-products/refurbished-dell-precision-3420-i5-6th-gen-8gb-ddr4-256gb-ssd-computer-autocad-workstation
 products/refurbished-dell-optiplex-3080-sff-i5-10th-gen-16gb-ddr4-512gb-nvme-dell-p2319h-23inch-computer-set
-products/refurbished-lenovo-thinkcentre-m80s-sff-i5-10th-gen-16gb-ddr4-256gb-ssd-lenovo-thinkvision-s24-4e-23-8inch-computer-se
 products/refurbished-hp-elitedesk-800-g6-sff-i5-10th-gen-16gb-ddr4-256gb-nvme-hp-p24-g5-24inch-computer-set
 products/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set
 products/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set
 products/refurbished-hp-dragonfly-g4-i7-13th-gen-16gb-ddr5-256gb-nvme-13-5-inch-laptop
-products/dell-pro-14-plus-pb14250-ultra-7-265u-16gb-ddr5-512gb-nvme-14inch-laptop-new
-products/refurbished-dell-precision-7750-i7-10th-gen-32gb-ddr4-1tb-nvme-nvidia-rtx-3000-17-3-inch-laptop-autocad-workstation
 products/demo-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-512gb-nvme-14inch-laptop-demo
 products/refurbsihed-dell-latitude-7440-i7-13th-gen-16gb-lpddr5-512gb-nvme-14-inch-laptop
 products/refurbished-hp-elitebook-840-g10-i5-13th-gen-16gb-ddr5-265gb-nvme-14inch-laptop
@@ -49,9 +45,7 @@ products/refurbished-lenovo-thinkcentre-neo-50q-gen-4-mini-pc-i5-13th-gen-16gb-d
 products/refurbished-dell-optiplex-7010-plus-sff-i7-13th-gen-16gb-ddr5-512gb-nvme-4gb-amd-radeon-rx-6500-computer
 products/dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo
 products/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-3-pro-8gb-ddr4-256gb-ssd-computer
-products/refurbished-hp-elitedesk-705-g5-mini-pc-amd-ryzen-3-pro-8gb-ddr4-256gb-ssd-computer
 products/refurbished-hp-elitedesk-705-g5-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-computer
-products/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-computer
 products/refurbished-lenovo-thinkcentre-m900-mini-pc-i5-6th-gen-8gb-ddr4-256gb-ssd-computer
 products/refurbished-mecer-jupiter-h410-mini-pc-i3-10th-gen-8gb-ddr4-128gb-ssd-computer
 products/refurbished-hp-elitedesk-800-g3-mini-pc-i5-7th-gen-8gb-ddr4-500gb-hdd-computer
@@ -59,7 +53,6 @@ products/refurbished-hp-elitedesk-800-g4-mini-pc-i5-8th-gen-8gb-ddr4-256gb-nvme-
 products/refurbished-dell-optiplex-7010-mini-pc-i5-13th-gen-16gb-ddr4-512gb-nvme-computer
 products/lenovo-thinkcentre-neo-50q-gen-5-mini-pc-core-7-240h-16gb-ddr5-512gb-nvme-computer-demo
 products/refurbished-dell-optiplex-5000-sff-i5-12th-gen-16gb-ddr4-256gb-nvme-computer
-products/dell-optiplex-3090-mini-tower-refurbished-grade-good-condition-used
 products/refurbished-hp-elitedesk-800-g6-sff-i5-10th-gen-8gb-ddr4-256gb-nvme-computer
 products/refurbished-lenovo-thinkcentre-m920s-sff-i7-9th-gen-8gb-ddr4-256gb-ssd-computer
 products/refurbished-dell-vostro-3888-i5-10th-gen-8gb-ddr4-256gb-ssd-computer
@@ -77,7 +70,6 @@ products/dell-p2425h-24inch-fhd-led-100hz-computer-monitor-new
 products/refurbished-dell-se2416h-24inch-hd-computer-monitor
 products/refurbished-dell-e2418hn-24inch-hd-computer-monitor
 products/8in1-connection-hub
-products/volume-adjusting-wired-keyboard
 products/professional-gamer-gaming-keyboard
 products/retroforge-wired-keyboard-and-mouse-combo
 products/tech-essentials-combo
@@ -107,7 +99,6 @@ products/hd-outdoor-theater-projector
 products/4k-smart-projector
 products/wifi-outdoor-security-camera-v380-pro-app
 products/solar-wifi-2-0mp-bullet-camera
-products/screw-in-wifi-smart-camera
 products/outdoor-dual-lens-waterproof-wi-fi-camera
 products/dual-lens-wifi-security-camera
 products/night-light-charging-bluetooth-speaker
@@ -119,7 +110,6 @@ products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
 products/light-chaser-smart-backpack
 products/power-adapter-c-type-20w-cable-excluded
-products/portable-power-bank-20-000mah
 products/multi-angle-portable-phone-stand
 products/multi-adapter-solar-powerbank-8000mah
 products/mini-pocket-wireless-bluetooth-thermal-printer

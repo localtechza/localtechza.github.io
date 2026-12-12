@@ -202,7 +202,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/dellprecision3420rear.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "draft"
     },
 
     {
@@ -261,7 +262,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkvisions24-4ecomputermonitor3.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "draft"
     },
 
     {
@@ -413,7 +415,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/432.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "draft"
     },
 
     {
@@ -430,7 +433,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/dellprecision7750side.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "draft"
     },
 
     {
@@ -877,7 +881,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/ssss.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "draft"
     },
 
     {
@@ -916,7 +921,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/ssss.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "draft"
     },
 
     {
@@ -1137,7 +1143,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/delloptiplex3090mt2.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "draft"
     },
 
     {
@@ -1579,7 +1586,8 @@ const products = [
             "https://localtechza.co.za/images/PC%20Accessories/screenshot2025-06-24142823.webp"
         ],
         options: [],
-        category: "PC Accessories"
+        category: "PC Accessories",
+        status: "draft"
     },
 
     {
@@ -2203,7 +2211,8 @@ const products = [
             "https://localtechza.co.za/images/DIY-Security%28A%29/cam1.webp"
         ],
         options: [],
-        category: "Security Tech"
+        category: "Security Tech",
+        status: "draft"
     },
 
     {
@@ -2422,7 +2431,8 @@ const products = [
             "https://localtechza.co.za/images/Mobile-Tech%28A%29/jjj.webp"
         ],
         options: [],
-        category: "Mobile Tech"
+        category: "Mobile Tech",
+        status: "draft"
     },
 
     {
