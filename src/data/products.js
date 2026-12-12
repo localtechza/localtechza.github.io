@@ -48,12 +48,11 @@ const products = [
         description: "The Dell Pro Slim QCS1250, a compact and efficient desktop perfect for modern office environments. This refurbished unit features the latest 14th generation Intel Core i5 processor and speedy DDR5 memory, delivering smooth multitasking and reliable performance for everyday business tasks. With fast NVMe storage, it ensures quick boot times and responsive application launches, making it an ideal choice for those seeking a space-saving yet powerful computing solution.\n\nCONDITION/GRADE\nREFURBISHED GRADE: Demo no box\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nPro Slim QCS1250\n\nFORM FACTOR:\nSlim PC\n\nCPU:\nIntel® Core™ i5 processor 14500\n\nRAM:\n16GB DDR5\n\nSSD:\n512GB NVMe Solid State Drive\n\nGPU:\nIntel® UHD Graphics 770\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS & CONNECTIVITY:\nFront Ports\n2 × USB 2.0\n1 × USB 3.2 Gen 1\n1 × USB-C (Gen 1)\n1 × headset jack\nRear Ports\n2 × USB 2.0\n2 × USB 3.2 Gen 1\n1 x DisplayPort\n1 x HDMI\n1 x RJ-45 Ethernet (1GbE)\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Pro Slim QCS1250\nPower cable\n\nWARRANTY:\nDell ProSupport Warranty: Ending on March 11, 2031",
         price: 14950.00,
         images: {
-            "DELL PRO SLIM QCS1250 - I5 14TH GEN - 16GB DDR5 - 512GB NVME - COMPUTER - DEMO": "https://localtechza.co.za/images/Desktop%20PCs/dellproslimgg.webp"
+            "DELL PRO SLIM QCS1250 - I5 14TH GEN - 16GB DDR5 - 512GB NVME - COMPUTER - DEMO": "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo-3.webp"
         },
         allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/dellproslim3.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/dellproslim2.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/dellproslim1.webp"
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo-1.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo-2.webp",
         ],
         options: [],
         category: "Desktop PCs"
