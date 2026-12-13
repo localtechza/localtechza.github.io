@@ -230,24 +230,7 @@ const products = [
     },
 
     
-    {
-        id: 62,
-        handle: "refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer",
-        title: "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - COMPUTER",
-        description: "The compact powerhouse that brings desktop performance to any space. The Mecer Jupiter H610 mini PC delivers reliable productivity for home offices and professional workstations alike. Powered by a 12th generation Intel Core processor, it handles everyday tasks with ease, while the fast SSD ensures quick boot times and responsive multitasking.\n\n\nREFURBISHED GRADE: Good condition used\n\n\nSPECIFICATIONS:\nBRAND:\nMecer\n\nMODEL:\nJupiter H610\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nIntel® Core™ i3-12100\n\nPROCESSOR SPEED:\n3.30GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 8 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n128GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 730\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\n2 x Type-C\n1 x Headphone/Microphone\n1 x LAN Port\n2 x Display Port\n1 x HDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\n\nWhat's in the box?\nMecer Jupiter H610\nCharger & Power Cable\n\n\nWARRANTY:\n12 Months",
-        price: 4950.00,
-        images: {
-            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer-2.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128g3.webp"
-        ],
-        options: [],
-        category: "Mini PCs"
-    },
-
+    
     {
         id: 57,
         handle: "dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-laptop-new-boxed",
@@ -584,6 +567,23 @@ const products = [
     // =====================
     // Mini PCs
     // =====================
+    {
+        id: 181,
+        handle: "refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer",
+        title: "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - COMPUTER",
+        description: "The Mecer Jupiter H610 Mini PC delivers reliable performance and space-saving design for home and office use. This refurbished desktop PC features an Intel Core i3-12100 processor, 8GB DDR4 memory, and a 128GB SSD, providing a responsive computing experience in a compact form factor.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nMecer\n\nMODEL:\nJupiter H610\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nIntel® Core™ i3-12100\n\nPROCESSOR SPEED:\n3.30GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 8 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n128GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 730\n\nOPTICAL DRIVE:\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\nUSB 3.0 x 4\nUSB 2.0 x 2\nType-C x 2\nHeadphone/Microphone\nLAN Port\nDisplay Port x 2\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nMecer Jupiter H610\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 4950.00,
+        images: {
+            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer-3.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
     {
         id: 180,
         handle: "refurbished-hp-prodesk-400-g7-sff-i7-10th-gen-16gb-ddr4-256gb-ssd-computer",
