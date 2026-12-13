@@ -21,6 +21,9 @@ about
 returns
 terms
 privacy
+products/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set
+products/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation
+products/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation
 products/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2
 products/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one
 products/refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one
@@ -33,9 +36,17 @@ products/dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-lapto
 products/refurbished-lenovo-v520-i5-7th-gen-8gb-ddr4-256gb-ssd-computer
 products/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set
 products/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set
+products/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation
+products/refurbished-hp-zbook-firefly-14-g9-i7-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop
+products/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation
+products/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2
+products/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade
+products/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation
+products/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation
 products/refurbished-hp-dragonfly-g4-i7-13th-gen-16gb-ddr5-256gb-nvme-13-5-inch-laptop
 products/demo-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-512gb-nvme-14inch-laptop-demo
 products/refurbished-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-256gb-nvme-14inch-laptop
+products/refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set
 products/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer
 products/refurbished-lenovo-thinkcentre-neo-50q-gen-4-mini-pc-i5-13th-gen-16gb-ddr4-512gb-nvme-mini-pc
 products/refurbished-dell-optiplex-7010-plus-sff-i7-13th-gen-16gb-ddr5-512gb-nvme-4gb-amd-radeon-rx-6500-computer

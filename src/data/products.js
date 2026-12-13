@@ -22,6 +22,64 @@ const products = [
     // Desktop PCs
     // =====================
     {
+        id: 169,
+        handle: "refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set",
+        title: "REFURBISHED - HP PRO TOWER 290 G9 - I5 12TH GEN - 16GB DDR4 - 512GB NVME - HP P24 G5 - 24INCH - COMPUTER SET",
+        description: "This refurbished HP Pro Tower 290 G9 desktop computer delivers reliable performance for everyday office tasks and general computing. Powered by an Intel Core i5-12th generation processor with 16GB of DDR4 memory and a 512GB NVMe solid state drive, it provides smooth multitasking and responsive performance. The inclusion of a new 24-inch HP P24 G5 monitor completes the setup, making it an ideal choice for home offices or small business environments that require a complete and capable computing solution.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nHP\n\nMODEL:\nPro Tower 290 G9\n\nFORM FACTOR:\nTower\n\nCPU:\nIntel® Core™ i5-12400\n\nRAM:\n16GB DDR4\n\nSSD:\n512GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 730\n\nDISPLAY:\nNEW HP P24 G5 - 24INCH\n\n- Screen Size: 23.8-inch\n- Panel Type: IPS LCD\n- Resolution: Full HD (1920 x 1080)\n- Aspect Ratio: 16:9\n- Refresh Rate: Up to 75Hz\n- Brightness: 250 nits\n- Contrast Ratio: 1000:1\n- Response Time: 5ms GtG (with overdrive)\n- Viewing Angles: 178° horizontal / 178° vertical\n- Anti-Glare Screen\n- 3-Sided Micro-Edge Bezel\n\nConnectivity\n- 1 x HDMI 1.4\n- 1 x DisplayPort 1.2\n- 1 x VGA\n- HDCP Support\n- VESA Mount Compatible (100 x 100mm)\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n- HP PRO TOWER 290 G9\n- Dual Power Cable OR 2 X Single Power Cables\n- 24 Inch Screen\n- 1 x Display cable\n- 1 x FREE Wired Keyboard\n- 1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 12950.00,
+        images: {
+            "REFURBISHED - HP PRO TOWER 290 G9 - I5 12TH GEN - 16GB DDR4 - 512GB NVME - HP P24 G5 - 24INCH - COMPUTER SET": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set-4.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set-5.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set-6.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set-7.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
+        id: 167,
+        handle: "refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation",
+        title: "REFURBISHED - HP Z4 G4 TOWER - XEON W-2145 - 64GB DDR4 - 2 X 1TB NVME & 8TB HDD - NVIDIA QUADRO P4000 - AUTOCAD WORKSTATION",
+        description: "This refurbished HP Z4 G4 workstation delivers the heavy-duty performance professionals need for CAD design, engineering tasks, and intense content creation. Powered by a Xeon W-2145 processor and paired with 64GB of DDR4 memory, it handles multitasking and demanding software with ease. The combination of fast NVMe storage and a large HDD provides ample space for large project files, while the NVIDIA Quadro P4000 graphics card ensures smooth visualisation and rendering. It is an ideal choice for architects, engineers, and creatives looking for a reliable, high-performance desktop solution.\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nZ4 G4\n\nFORM FACTOR:\nTower Workstation\n\nCPU:\nIntel Xeon W-2145\n\nBase Frequency:\n3.70Ghz\n\nMax Turbo Frequency:\n4.50GHz\n\nCores:\n8\n\nThreads:\n16\n\nRAM:\n64GB DDR4\n\nSSD:\n2 x 1TB NVMe Solid-State Drive\n\nHDD:\n1 x 8TB Hard Drive\n\nGPU:\nNvidia Quadro P4000\n\nGPU Memory:\n8GB GDDR5\n\nMemory Interface:\n256-bit\n\nCUDA Cores:\n1792\n\nOPTICAL DRIVE:\nNo Drive\n\nNETWORKING:\nEthernet LAN\n\nFRONT PORTS:\n4 x USB 3.0\nAudio combo jack\n\nREAR PORTS:\n6 x USB 3.0\n1 x Ethernet\n2 x PS/2 ports\nAudio line-in/out\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP Z4 G4 Tower Workstation\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 14950.00,
+        images: {
+            "REFURBISHED - HP Z4 G4 TOWER - XEON W-2145 - 64GB DDR4 - 2 X 1TB NVME & 8TB HDD - NVIDIA QUADRO P4000 - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation-4.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation-5.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
+        id: 166,
+        handle: "refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation",
+        title: "REFURBISHED - DELL PRECISION 3640 TOWER - I7 10TH GEN - 16GB DDR4 - 512GB SSD - NVIDIA QUADRO P620 - COMPUTER - AUTOCAD WORKSTATION",
+        description: "The Dell Precision 3640 Tower stands out as a powerful refurbished workstation built for professionals who need serious computing muscle. Featuring an Intel Core i7 10th generation processor, 16GB of DDR4 memory and a fast 512GB SSD, this machine handles demanding multitasking and large datasets with ease. The NVIDIA Quadro P620 graphics card provides reliable performance for design, CAD and creative workloads, making it an ideal choice for AutoCAD and other professional software.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nDell\n\nMODEL:\nPrecision 3640\n\nFORM FACTOR:\nTower Workstation\n\nCPU:\nIntel® Core™ I7 10700\n\nRAM:\n16GB DDR4\n\nSSD:\n512GB Solid-State Drive\n\nGPU:\nNVIDIA Quadro P620 2GB\n\n- 2GB GDDR5\n- 128-bt\n- CUDA Cores: 512\n- Intel® UHD Graphics 630\n\nNETWORKING:\n- Ethernet LAN\n- Cabling technology - 10/100/1000Base-T(X)\n\nPORTS:\n- USB 2.0: 2\n- USB 3.0: 7\n- PS/2 ports: 2\n- Type-C: 1\n- RJ-45\n- Headphone & Microphone jacks\n- Stereo Line-in, Speakers Line-out\n- Display Ports: 2\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n- Dell Precision 3640\n- Power Cable\n\nWARRANTY:\n12 Months",
+        price: 12950.00,
+        images: {
+            "REFURBISHED - DELL PRECISION 3640 TOWER - I7 10TH GEN - 16GB DDR4 - 512GB SSD - NVIDIA QUADRO P620 - COMPUTER - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation-4.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
         id: 150,
         handle: "refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2",
         title: "REFURBISHED - LENOVO THINKCENTRE M920Z - I7 - 16GB DDR4 - 256GB SSD - 23.8 INCH - ALL IN ONE",
@@ -261,6 +319,146 @@ const products = [
     // Laptops
     // =====================
     {
+        id: 165,
+        handle: "refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation",
+        title: "REFURBISHED - 2 X DELL PRECISION 7760 - I7 11TH GEN - 64GB DDR4 - 1TB NVME - NVIDIA RTX A4000 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION",
+        description: "The Dell Precision 7760 stands out as a powerful 17.3-inch workstation designed for demanding engineering and design workloads. With its Intel i7 processor and professional NVIDIA RTX graphics, this refurbished laptop delivers the sustained performance needed for AutoCAD, 3D rendering, and complex simulation tasks. It is an ideal choice for professionals seeking a capable mobile workstation that balances performance and reliability.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nPrecision 7760\n\nPROCESSOR:\nIntel Core i7-11850H\n\nPROCESSOR SPEED:\n2.50GHz Base Frequency\n4.80GHz Max Turbo Frequency\n\nPROCESSOR CORES - THREADS:\n8 Cores\n16 Threads\n\nMEMORY:\n64GB DDR4\n\nSTORAGE:\n1TB SSD\n\nGRAPHICS:\nNvidia RTX A4000\n\nMemory Size:\n8GB\n\nMemory Type:\nGDDR6\n\nMemory Bus:\n256 bit\n\nBandwidth:\n384.06 GB/s\n\nCUDA Cores:\n5120\n\nIntel UHD Graphics for 11th Gen Processors\n\nDISPLAY:\n17.3 inch FHD\n\nLED-backlit\n\n16:9 Aspect Ratio\n\nResolution 1920 x 1080\n\nOPTICAL DRIVE:\n\nAUDIO:\nRealtek ALC3204\n\nWaves\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth 5.2\n\nWi-Fi 6\n\nPORTS:\n3 x USB 3.2\n\n2 x Type-C\n\n1 x HDMI 2.1\n\n1 x Headphone/Microphone combo port\n\nDC-in jack\n\n1 x LAN Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n2 x Dell Precision 7760\n\n2 x Charger & Power Cable\n\nWARRANTY:\n12 Month",
+        price: 38900.00,
+        images: {
+            "REFURBISHED - 2 X DELL PRECISION 7760 - I7 11TH GEN - 64GB DDR4 - 1TB NVME - NVIDIA RTX A4000 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Laptops/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-4.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-5.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-6.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-7.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
+        id: 164,
+        handle: "refurbished-hp-zbook-firefly-14-g9-i7-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop",
+        title: "REFURBISHED - HP ZBOOK FIREFLY 14 G9 - i7 - 16GB DDR5 - 512GB NVME - NVIDIA T550 - 14 INCH - TOUCH SCREEN - AUTOCAD WORKSTATION - LAPTOP",
+        description: "The HP ZBook Firefly 14 G9 delivers professional-grade power in a sleek, portable chassis, making it the ideal refurbished laptop for architects, engineers and creative professionals who need reliable performance on the go. With a fast Intel i7 processor, 16GB of DDR5 memory and a speedy 512GB NVMe SSD, this workstation handles demanding CAD tasks and multitasking with ease, while the dedicated NVIDIA T550 graphics ensure smooth visuals on its vibrant 14-inch touch screen display.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nHP\n\nMODEL:\nZbook Firefly 14 G9\n\nCPU:\nIntel® Core™ I7 1255U\n\nRAM:\n16GB DDR5\n\nSSD:\n512GB NVME Solid-State Drive\n\nGPU:\nNVIDIA T550\n\n- 4 GB GDDR6 on a 64-bit memory bus\n- CUDA / Shading Cores: 1,024\n\nIntel® Iris® Xe Graphics eligible\n\nDISPLAY:\n14\" FHD\n\nTouch Screen\n\nLED-backlit\n\n16:9 Aspect Ratio\n\nOPTICAL DRIVE:\n\nAUDIO:\nBang & Olufsen\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\n\nWi-Fi\n\nPORTS:\n2 x USB 3.2\n\n1 x HDMI\n\n2 x Type-C\n\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ZBOOK FIREFLY 14 G9\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 15950.00,
+        images: {
+            "REFURBISHED - HP ZBOOK FIREFLY 14 G9 - i7 - 16GB DDR5 - 512GB NVME - NVIDIA T550 - 14 INCH - TOUCH SCREEN - AUTOCAD WORKSTATION - LAPTOP": "https://localtechza.co.za/images/Laptops/refurbished-hp-zbook-firefly-14-g9-i7-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-hp-zbook-firefly-14-g9-i7-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-hp-zbook-firefly-14-g9-i7-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-hp-zbook-firefly-14-g9-i7-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop-4.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-hp-zbook-firefly-14-g9-i7-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop-5.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
+        id: 163,
+        handle: "refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation",
+        title: "REFURBISHED - DELL PRECISION 5560 - I7 11TH GEN - 64GB DDR4 - 1TB NVME - NVIDIA RTX A2000 - 15.6INCH - LAPTOP - AUTOCAD WORKSTATION",
+        description: "The Dell Precision 5560 is a high-performance mobile workstation built for professionals who need serious computing power in a portable design. With a powerful Intel Core i7 processor, 64GB of fast DDR4 memory and a spacious 1TB NVMe SSD, this refurbished laptop handles demanding tasks like CAD design and 3D rendering with ease. The dedicated NVIDIA RTX A2000 graphics card ensures smooth visual performance for design and engineering workloads.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nPrecision 5560\n\nPROCESSOR:\nIntel® Core™ I7-11850H\n\nPROCESSOR SPEED:\n2.50GHz\n\nPROCESSOR CORES - THREADS:\n8 Cores - 16 Threads\n\nMEMORY:\n64GB DDR4\n\nSTORAGE:\n1TB NVMe Solid-State Drive\n\nGRAPHICS:\nNVIDIA RTX A2000\n\nGPU Memory - 4GB\nGPU Type – GDDR6\nCUDA Cores - 2560\nMemory interface – 128-bit\n\nIntel® UHD Graphics\n\nDISPLAY:\n15.6\" Full HD\nLED-backlit\n16:10 Aspect Ratio\n\nOPTICAL DRIVE:\n\nAUDIO:\nHD Audio\nWaves\n\nWEBCAM: HD\n\nNETWORKING:\nBluetooth\nWi-Fi 5 (802.11ac)\n\nPORTS:\n2 x Type-C\n1 x Type-C Charging port\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Precision 5560\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 16950.00,
+        images: {
+            "REFURBISHED - DELL PRECISION 5560 - I7 11TH GEN - 64GB DDR4 - 1TB NVME - NVIDIA RTX A2000 - 15.6INCH - LAPTOP - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation-4.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation-5.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation-6.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
+        id: 162,
+        handle: "refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2",
+        title: "REFURBISHED - DELL PRECISION 5570 - I7 12TH GEN - 64GB DDR5 - 1TB NVME - NVIDIA RTX A1000 - 15.6INCH - LAPTOP - AUTOCAD WORKSTATION - C-GRADE",
+        description: "The Dell Precision 5570 is a refurbished workstation laptop built for professionals who need serious processing power on the go. With an Intel Core i7 12th generation CPU, 64GB of DDR5 memory and a 1TB NVMe SSD, this machine handles heavy multitasking and large datasets with ease. The dedicated NVIDIA RTX A1000 graphics make it capable of running demanding design software like AutoCAD smoothly in a portable 15.6 inch chassis.\n\nREFURBISHED GRADE: C-Grade - With slight cosmetic damage, in full working order (Please see attached picture)\n\nSPECIFICATIONS:\nMAKE:\nDell\nMODEL:\nPrecision 5570\nCPU:\nIntel® Core™ I7-12800H\nRAM:\n64GB DDR5\nSSD:\n1TB NVMe Solid-State Drive\nGPU:\nNVIDIA RTX A1000\nGPU Memory:\n4GB\nGPU Type:\nGDDR6\nCUDA Cores:\n2048\nMemory interface:\n128-bit\nIntel® Iris® Xe Graphics\nDISPLAY:\n15.6\" Full HD\nLED-backlit\n16:10 Aspect Ratio\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nBOX CONTENTS:\nWhat's in the box?\nDell Precision 5570\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 15950.00,
+        images: {
+            "REFURBISHED - DELL PRECISION 5570 - I7 12TH GEN - 64GB DDR5 - 1TB NVME - NVIDIA RTX A1000 - 15.6INCH - LAPTOP - AUTOCAD WORKSTATION - C-GRADE": "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-4.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-5.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-6.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-7.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-8.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
+        id: 161,
+        handle: "refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade",
+        title: "REFURBISHED - DELL PRECISION 7770 - I7 12TH GEN - 64GB DDR5 - 1TB NVME - NVIDIA RTX A4500 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION - B-GRADE",
+        description: "The Dell Precision 7770 mobile workstation delivers professional-grade performance in a portable 17.3-inch chassis. Powered by an Intel Core i7 12th generation processor and 64GB of DDR5 memory, this refurbished laptop is built for demanding workloads such as AutoCAD, 3D rendering, and AI tasks. The NVIDIA RTX A4500 graphics card ensures smooth handling of complex visual projects, while the 1TB NVMe solid-state drive provides fast data access and boot times.\n\nREFURBISHED GRADE: B-GRADE Battery health good (Battery wear 50%)\n\nSPECIFICATIONS:\nMAKE:\nDell\n\nPROCESSOR:\nIntel Core i7-12850HX\n\nPROCESSOR SPEED:\n2.10GHz Base Frequency\n4.80GHz Max Turbo Frequency\n\nPROCESSOR CORES - THREADS:\n16 Cores\n24 Threads\n\nMEMORY:\n64GB DDR5\n\nSTORAGE:\n1TB NVMe Solid-State Drive\n\nGRAPHICS:\nNVIDIA RTX A4500\n\n- Memory Size: 16GB\n- Memory Type: GDDR6\n- Memory Bus: 256 bit\n- Bandwidth: 512.0 GB/s\n- Base Clock: 930 MHz\n- Boost Clock: 1500 MHz\n- Memory Clock: 2000 MHz 16 Gbps effective\n- CUDA: 5888\n\nIntel UHD Graphics for 12th Gen Intel Processors\n\nDISPLAY:\n17.3 Inch FHD\nLED-backlit\n16:9 Aspect Ratio\n\nOPTICAL DRIVE:\n\nAUDIO:\nRealtek ALC3204\nWaves\n\nWEBCAM:\nFull HD (30 fps Video)\n\nNETWORKING:\nBluetooth\nWi-Fi\n\nPORTS:\n2 x USB 3.2\n2 x Type-C\n1 x HDMI\n1 x Headphone/Microphone combo port\nDC-in jack\nLAN Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Precision 7770\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 22950.00,
+        images: {
+            "REFURBISHED - DELL PRECISION 7770 - I7 12TH GEN - 64GB DDR5 - 1TB NVME - NVIDIA RTX A4500 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION - B-GRADE": "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade-4.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade-5.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
+        id: 160,
+        handle: "refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation",
+        title: "REFURBISHED - DELL PRECISION 7760 - I7 11TH GEN - 64GB DDR4 - 1TB NVME - NVIDIA RTX A4000 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION",
+        description: "The Dell Precision 7760 is a powerful refurbished workstation laptop built for demanding professional workloads. Featuring an Intel Core i7 11th generation processor and 64GB of DDR4 memory, this machine delivers the sustained performance needed for CAD, 3D rendering, and simulation tasks. The dedicated NVIDIA RTX A4000 graphics with 8GB of GDDR6 memory ensures smooth visualisation and computation, while the 1TB NVMe solid-state drive provides fast storage access. Its 17.3-inch FHD display makes it an ideal autocad workstation for engineers and designers who require a large, high-resolution canvas.\n\nSPECIFICATIONS:\nMAKE:\nDell\n\nMODEL:\nPrecision 7760\n\nCPU:\nIntel Core i7-11850H\n\nRAM:\n64GB DDR4\n\nSSD:\n1TB NVMe\n\nGPU:\nNvidia RTX A4000\n\nGPU Memory:\n8GB GDDR6\n\nDisplay:\n17.3 inch FHD\n\nResolution:\n1920 x 1080\n\nAspect Ratio:\n16:9\n\nBase Frequency:\n2.50GHz\n\nMax Turbo Frequency:\n4.80GHz\n\nCores:\n8\n\nThreads:\n16\n\nSmart Cache:\n24 MB\n\nOptical Drive:\n\nAudio:\nRealtek ALC3204\n\nWaves\n\nWebcam:\nYes\n\nNetworking:\nBluetooth 5.2\n\nWi-Fi 6\n\nPorts:\nUSB 3.2 (3x)\nType-C (2x)\nHDMI 2.1\nHeadphone/Microphone combo port\nDC-in jack\nLAN Port\n\nOperating System:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Precision 7760\nCharger & Power Cable\n\nWARRANTY:\n12 Month",
+        price: 20950.00,
+        images: {
+            "REFURBISHED - DELL PRECISION 7760 - I7 11TH GEN - 64GB DDR4 - 1TB NVME - NVIDIA RTX A4000 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-4.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-5.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation-6.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
+        id: 159,
+        handle: "refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation",
+        title: "REFURBISHED - DELL PRECISION 3561 - i7 - 16GB DDR4 - 512GB NVME - NVIDIA T1200 - 15.6 INCH - LAPTOP - AUTOCAD WORKSTATION",
+        description: "Elevate your professional workflow with the refurbished Dell Precision 3561 laptop workstation. This powerful mobile workstation combines workstation-class performance with the portability needed for on-the-go computing. Perfect for engineers, architects, designers, and content creators, it delivers reliable processing power for demanding applications and complex workloads. Featuring an Intel Core i7 processor, 16GB of DDR4 memory, and a 512GB NVMe SSD, this machine is ready to handle intensive tasks with ease.\n\n- Memory Interface: 128-bit\n- Memory Bandwidth: 160.03GB/s\n- Dedicated video Memory: 4GB GDDR6\n- CUDA Cores: 1024\n\nIntel® UHD Graphics for 11th Gen\n\nDISPLAY:\n- 15.6\" HD\n- LED-backlit\n- 16:9 Aspect Ratio\n\nOPTICAL DRIVE:\n\nAUDIO:\nYes\n\nWEBCAM:\nYes\n\nNETWORKING:\n- Bluetooth\n- Wi-Fi\n\nPORTS:\n- 2 x USB 3.1\n- 1 x HDMI\n- 1 x Headphone/Microphone combo port\n- 2 x Type-C\n- LAN Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n- Dell Precision 3561\n- Charger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 13950.00,
+        images: {
+            "REFURBISHED - DELL PRECISION 3561 - i7 - 16GB DDR4 - 512GB NVME - NVIDIA T1200 - 15.6 INCH - LAPTOP - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation-4.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation-5.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
         id: 83,
         handle: "refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade",
         title: "REFURBISHED - DELL PRECISION 5570 - I7 12TH GEN - 64GB DDR5 - 1TB NVME - NVIDIA RTX A1000 - 15.6INCH - LAPTOP - AUTOCAD WORKSTATION - C-GRADE",
@@ -365,6 +563,24 @@ const products = [
     // =====================
     // Mini PCs
     // =====================
+    {
+        id: 168,
+        handle: "refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set",
+        title: "REFURBISHED - LENOVO THINKCENTRE M710S SFF - i5 - 8GB DDR4 - 256GB SSD - SAMSUNG - 19INCH - LCD - COMPUTER SET",
+        description: "The Lenovo ThinkCentre M710s Small Form Factor desktop delivers reliable business performance in a compact design, perfect for offices, home workstations, and educational settings. Powered by an Intel Core i5 processor and equipped with 8GB of DDR4 memory and a 256GB solid state drive, this system offers responsive multitasking and quick boot times. Complete with a Samsung 19-inch LCD monitor and essential accessories, it is ready to use straight out of the box.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M710s\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel Core i5-7400\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel HD Graphics\n\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\n1 x DisplayPort\n1 x LAN Port\n1 x Headphone/Microphone combo port\n1 x VGA\n\nOPERATING SYSTEM:\nWindows 10 Pro 64 Bit\n\nDISPLAY:\nScreen Size: 19\"\nImage Contrast Ratio: 1000: 1\nImage Brightness: 250 cd/m²\nColor Support: 16.7 Million Colors\nVGA Connector: 1\n\nWhat's in the box?\nLenovo ThinkCentre M710s\nPower Cable\n19 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 3750.00,
+        images: {
+            "REFURBISHED - LENOVO THINKCENTRE M710S SFF - i5 - 8GB DDR4 - 256GB SSD - SAMSUNG - 19INCH - LCD - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set-4.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
     {
         id: 144,
         handle: "refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer",
