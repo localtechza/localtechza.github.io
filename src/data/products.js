@@ -1739,6 +1739,59 @@ const products = [
     // Visual Tech
     // =====================
     {
+        id: 185,
+        handle: "4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g",
+        title: "4K Ultra HD TV Stick Wifi For Android (2.4/5G)",
+        description: "Plug into your TV and transform any screen into a smart entertainment hub. This compact streaming device runs on Android 13.0 and brings the latest apps, games and 4K content directly to your living room. With dual-band WiFi and solid performance, it’s the perfect upgrade for any non-smart TV.\n\nSPECIFICATIONS:\nBRAND:\nAllwinner\n\nPROCESSOR:\nAllwinner H313\n\nMEMORY:\n1GB DDR3\n\nSTORAGE:\n8GB\n\nCONNECTIVITY:\nIEEE 802.11 b/g/n\n\nPORTS:\nUSB 5Vdc / 1A\n\nVIDEO OUTPUT:\n1080P MPEG1/2/4 / RealVideo8/9/10 / AVC/VC-1 / RM / RMVB / Xvid/DivX3/4/5/6\n\nSUPPORTED MUSIC:\nMP3 / WMA / AAC / WAV / OGG / AC-3 / APE / FLAC\n\nSUPPORTED PHOTO:\nJPEG / BMP / GIF / PNG / TIF\n\nInput Voltage: USB 5Vdc / 1A (Kindly plug this stick into the USB port only and not into any charger blocks)\n\nRemote control power supply: 2 x AAA batteries (not included)\n\nItem Dimensions: 3 x 10 x 1cm\nItem weight: 180g\n\nPackage size: 10 x 17 x 6cm\nPackage weight: 400g\n\nWhat's in the box?\nTV Stick\nRemote control",
+        price: 599.99,
+        images: {
+            "4K Ultra HD TV Stick Wifi For Android (2.4/5G)": "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g-2.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g-3.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g-4.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g-5.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g-6.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g-7.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
+    {
+        id: 184,
+        handle: "4k-android-tv-stick-with-voice-remote",
+        title: "4K Android TV Stick with Voice Remote",
+        description: "Transform your viewing experience with this 4K Android TV Stick, designed to turn any HDMI-equipped TV into a smart entertainment hub. Featuring 4K video decoding for crisp, detailed picture quality and a handy voice remote, it gives you instant access to popular streaming apps and YouTube. Its compact stick design hides neatly behind your TV, making it perfect for upgrading older sets, bedrooms, or holiday homes.\n\n- Plugs straight into your TV's HDMI port\n- 4K video decoding for sharp, detailed picture quality\n- Voice remote – search and control hands-free\n- Android TV system with access to popular streaming apps\n- Wi-Fi connectivity\n- Compact stick design hides neatly behind the TV\n- Perfect For\n- Upgrading older TVs, holiday homes, bedrooms, and travel.",
+        price: 799.00,
+        images: {
+            "4K Android TV Stick with Voice Remote": "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-android-tv-stick-with-voice-remote-2-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-android-tv-stick-with-voice-remote-2-2.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-android-tv-stick-with-voice-remote-2-3.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-android-tv-stick-with-voice-remote-2-4.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
+    {
+        id: 183,
+        handle: "4k-android-tv-stick-with-voice-remote-smart-streaming-media-player",
+        title: "4K Android TV Stick with Voice Remote - Smart Streaming Media Player",
+        description: "Transform your viewing experience with this 4K Android TV Stick, designed to turn any HDMI-equipped television into a smart streaming hub. Enjoy crisp Ultra HD content and seamless access to a full range of apps, making it perfect for upgrading older sets or adding a second screen to your home entertainment setup.\n\nSPECIFICATIONS:\nBRAND:\nAndroid\n\nMODEL:\n4K Android TV Stick\n\nOPERATING SYSTEM:\nAndroid TV\n\nVIDEO RESOLUTION:\n4K Ultra HD\n\nCONNECTIVITY:\nHDMI\n\nREMOTE:\nVoice Remote\n\nAPPS:\nNetflix, YouTube, HBO Now, Sling, Spotify, ESPN\n\n- Google Assistant support\n\nPOWER:\nUSB charging cable included\n\nHDMI EXTENSION:\nIncluded\n\nBOX CONTENTS:\nWhat's in the box?\nAndroid TV Stick\nUSB charging/power cable\nHDMI extension cable\nUser manual",
+        price: 699.00,
+        images: {
+            "4K Android TV Stick with Voice Remote - Smart Streaming Media Player": "https://localtechza.co.za/images/Visual-Tech%28A%29/4k-android-tv-stick-with-voice-remote-smart-streaming-media-player-1.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Visual Tech"
+    },
+
+    {
         id: 134,
         handle: "led-app-controled-panel-display",
         title: "LED APP Controled Panel Display",
@@ -1834,6 +1887,40 @@ const products = [
     // =====================
     // Security Tech
     // =====================
+    {
+        id: 186,
+        handle: "4k-solar-security-cameras-outdoor-wifi",
+        title: "4K Solar Security Cameras Outdoor (Wifi)",
+        description: "Upgrade your home security with this advanced outdoor Wi-Fi camera featuring 8MP ultra-clear 4K HD resolution. Designed for seamless monitoring, it offers pan-and-tilt functionality with 355-degree horizontal and 90-degree vertical rotation, ensuring comprehensive coverage of your property. Equipped with efficient H.265 technology and dual strong signal antennas, this camera provides stable connectivity and reliable performance for all your surveillance needs.\n\nSPECIFICATIONS:\nMAKE:\n4K Solar Security Cameras Outdoor\n\nPROCESSOR:\nH.265 technology\n\nMEMORY:\nInternal 8000mAh rechargeable battery\n\nSTORAGE:\nCloud storage\n\nGRAPHICS:\n\nCONNECTIVITY:\nWi-Fi\n\nPORTS:\n\nSOFTWARE:\nAI human tracking real time alerts",
+        price: 1299.00,
+        images: {
+            "4K Solar Security Cameras Outdoor (Wifi)": "https://localtechza.co.za/images/DIY-Security%28A%29/4k-solar-security-cameras-outdoor-wifi-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4k-solar-security-cameras-outdoor-wifi-2.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4k-solar-security-cameras-outdoor-wifi-3.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4k-solar-security-cameras-outdoor-wifi-4.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4k-solar-security-cameras-outdoor-wifi-5.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4k-solar-security-cameras-outdoor-wifi-6.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
+        id: 182,
+        handle: "4-lens-solar-security-camera-with-always-on-video-aov",
+        title: "4-Lens Solar Security Camera with Always-On Video (AOV)",
+        description: "A reliable 4-lens solar security camera is an excellent choice for homeowners and smallholders who need constant surveillance without the hassle of wiring. With Always-On Video technology, this camera keeps recording around the clock using minimal power, while the built-in solar panel ensures it stays charged even during load shedding. The device features colour night vision and infrared LEDs for clear footage after dark, and it sends instant alerts to your phone whenever motion or a human is detected. Two-way audio also lets you speak to visitors or warn off intruders from anywhere.\n\nSPECIFICATIONS:\nBRAND:\n\nMODEL:\n\nFORM FACTOR:\nOutdoor security camera\n\nNIGHT VISION:\nColour night vision and infrared\n\nMOTION DETECTION:\nMotion and human detection\n\nAUDIO:\nTwo-way audio\n\nCONNECTIVITY:\nMobile app remote live view and playback\n\nPOWER SOURCE:\nSolar panel with built-in rechargeable battery\n\nWEATHERPROOF:\nWeatherproof housing\n\nPOWER MANAGEMENT:\nAlways-On Video low-power continuous recording\n\nSOLAR PANEL:\nBuilt-in solar panel\n\n- Four lenses for wide, multi-angle coverage\n\nREMOTE ACCESS:\nRemote live view and playback through the mobile app",
+        price: 1679.00,
+        images: {
+            "4-Lens Solar Security Camera with Always-On Video (AOV)": "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-solar-security-camera-with-always-on-video-aov-1.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Security Tech"
+    },
+
     {
         id: 158,
         handle: "4-lens-wifi-surveillance-security-tracking-cam",
