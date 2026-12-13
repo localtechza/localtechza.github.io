@@ -98,8 +98,6 @@ products/solar-garden-led-decorative-lights-10m
 products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
 products/light-chaser-smart-backpack
-products/video-making-kit-with-microphone-led-light-and-tripod-2
-products/video-making-kit-with-microphone-led-light-and-tripod
 products/usb-travel-charger-2-port-1m-c-type
 products/universal-tablet-and-phone-holder
 products/power-adapter-c-type-20w-cable-excluded
@@ -115,7 +113,6 @@ products/fast-data-cable-3a-multi-connector-set-lightning-type-c-micro
 products/65w-pd-qc3-0-fast-travel-charger
 products/40w-dual-usb-c-quick-charger-travel-adapter
 products/headphones-with-hanging-earbuds-2-earpieces
-products/video-making-kit-with-microphone-led-light-and-tripod-3
 products/multifunctional-tripod
 blog/refurbished-computers-good-as-new-warranty-south-africa
 cart

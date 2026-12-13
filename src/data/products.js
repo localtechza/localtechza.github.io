@@ -1650,40 +1650,8 @@ const products = [
     // =====================
     // Mobile Tech
     // =====================
-    {
-        id: 154,
-        handle: "video-making-kit-with-microphone-led-light-and-tripod-2",
-        title: "Video-Making Kit with Microphone, LED Light and Tripod",
-        description: "Perfect for creators who want to shoot professional-looking video straight out of the box, this complete mobile content-creation kit pairs a stable tripod with a smartphone clamp, a clip-on microphone for clearer audio, and an adjustable LED fill light. Designed for vloggers, live streamers, TikTok and Instagram Reels creators, and anyone recording interviews or tutorials, it sets up in minutes and folds down compactly for travel. The stable tripod keeps footage steady and shake-free, while the LED light offers adjustable brightness to suit different rooms and times of day.\n\n- Type: Video-Making Kit\n- Features: - Adjustable tripod with universal smartphone clamp - Clip-on microphone for clearer, richer audio pickup - Dimmable LED light for flattering, even illumination - Compact, foldable design for easy transport",
-        price: 350.99,
-        images: {
-            "Video-Making Kit with Microphone, LED Light and Tripod": "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-2.webp",
-            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-3.webp"
-        ],
-        options: [],
-        category: "Mobile Tech"
-    },
-
-    {
-        id: 153,
-        handle: "video-making-kit-with-microphone-led-light-and-tripod",
-        title: "Video-Making Kit with Microphone, LED Light and Tripod",
-        description: "Perfect for creators who want to shoot professional-looking video straight out of the box, this complete mobile content-creation kit pairs a stable tripod with a smartphone clamp, a clip-on microphone for clearer audio, and an adjustable LED fill light. Designed for vloggers, live streamers, TikTok and Instagram Reels creators, and anyone recording interviews or tutorials, it sets up in minutes and folds down compactly for travel. The stable tripod keeps footage steady and shake-free, while the LED light offers adjustable brightness to suit different rooms and times of day.\n\n- Type: Video-Making Kit\n- Features: - Adjustable tripod with universal smartphone clamp - Clip-on microphone for clearer, richer audio pickup - Dimmable LED light for flattering, even illumination - Compact, foldable design for easy transport",
-        price: 350.99,
-        images: {
-            "Video-Making Kit with Microphone, LED Light and Tripod": "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-2.webp",
-            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-3.webp"
-        ],
-        options: [],
-        category: "Mobile Tech"
-    },
-
+    
+    
     {
         id: 152,
         handle: "usb-travel-charger-2-port-1m-c-type",
@@ -2016,23 +1984,7 @@ const products = [
     // =====================
     // Creator Tech
     // =====================
-    {
-        id: 155,
-        handle: "video-making-kit-with-microphone-led-light-and-tripod-3",
-        title: "Video-Making Kit with Microphone, LED Light and Tripod",
-        description: "Perfect for creators who want to shoot professional-looking video straight out of the box, this complete mobile content-creation kit pairs a stable tripod with a smartphone clamp, a clip-on microphone for clearer audio, and an adjustable LED fill light. Designed for vloggers, live streamers, TikTok and Instagram Reels creators, and anyone recording interviews or tutorials, it sets up in minutes and folds down compactly for travel. The stable tripod keeps footage steady and shake-free, while the LED light offers adjustable brightness to suit different rooms and times of day.\n\n- Type: Video-Making Kit\n- Features: - Adjustable tripod with universal smartphone clamp - Clip-on microphone for clearer, richer audio pickup - Dimmable LED light for flattering, even illumination - Compact, foldable design for easy transport",
-        price: 350.99,
-        images: {
-            "Video-Making Kit with Microphone, LED Light and Tripod": "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-2.webp",
-            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-3.webp"
-        ],
-        options: [],
-        category: "Creator Tech"
-    },
-
+    
     {
         id: 143,
         handle: "professional-aluminum-tripod",
