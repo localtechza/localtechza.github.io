@@ -21,26 +21,7 @@ const products = [
     // =====================
     // Desktop PCs
     // =====================
-    {
-        id: 79,
-        handle: "refurbished-dell-xps-8930-tower-i7-9th-gen-16gb-ddr4-512gb-nvme-nvidia-geforce-rtx-2060-computer",
-        title: "REFURBISHED - DELL XPS 8930 TOWER - I7 9TH GEN - 16GB DDR4 - 512GB NVME - NVIDIA GEFORCE RTX 2060 - COMPUTER",
-        description: "The Dell XPS 8930 Tower delivers reliable performance for work and play. This refurbished desktop PC features a powerful Intel Core i7 processor, 16GB of DDR4 memory and a fast 512GB NVMe SSD. It also includes an NVIDIA GeForce RTX 2060 graphics card, making it a solid choice for users needing extra power.\n\nCONDITION/GRADE:\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nDell\n\nMODEL:\nXPS 8930\n\nFORM FACTOR:\nTower\n\nCPU:\nIntel® Core™ i7-9700\n\nGPU:\nNvidia GeForce RTX 2060\n\nRAM:\n16GB DDR4\n\nSSD:\n512GB NVMe Solid-State Drive\n\nGPU Memory:\n6GB GDDR6\n\nMemory Interface:\n192-bit\n\nMemory Bandwidth:\nUp to 336GB/s\n\nNVIDIA CUDA® Cores:\n1920\n\nSystem Interface:\nPCI Express 3.0 x16\n\nIntel® UHD Graphics 630\n\nDisplay:\nNo Monitor\n\nOptical Drive:\nNone\n\nPorts:\n2 x USB 2.0\n6 x USB 3.0\nHeadphone/Microphone combo port\n1 x Display port\n1 x HDMI\n1 x RJ-45\n1 x Type-C\n\nOperating System:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n\nDELL XPS 8930 TOWER\nPower Cable\n\nWARRANTY:\n\n12 Months",
-        price: 10950.00,
-        images: {
-            "REFURBISHED - DELL XPS 8930 TOWER - I7 9TH GEN - 16GB DDR4 - 512GB NVME - NVIDIA GEFORCE RTX 2060 - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/61025338-5641972329-3.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/59957229-5224999687.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/61025338-3069742777.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/61025338-7551954605.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/s-l1600-1.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "draft"
-    },
-
+    
     {
         id: 78,
         handle: "dell-pro-slim-qcs1250-i5-14th-gen-16gb-ddr5-512gb-nvme-computer-demo",
@@ -58,26 +39,7 @@ const products = [
         category: "Desktop PCs"
     },
 
-    {
-        id: 63,
-        handle: "refurbished-hp-elitedesk-800-g5-mini-pc-i5-9th-gen-16gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - HP ELITEDESK 800 G5 MINI PC - I5 9TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The HP EliteDesk 800 G5 Mini PC is a compact, business-class desktop computer designed for professional environments, home offices and everyday computing. Its space-saving design makes it ideal for offices with limited desk space while delivering reliable performance for everyday business applications.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 800 G5\n\nFORM FACTOR:\nMini PC\n\nCPU:\nIntel® Core™ i5-9400T\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nCONNECTIVITY:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Headphone/Microphone combo port\n2 x Display Port\n1 x Type-C\n1 x LAN Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP EliteDesk 800 G5\nPower Unit & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 5950.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 800 G5 MINI PC - I5 9TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g4minipcrefurbished2.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hp-elitedesk-800-g4-mini-43259.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hp-800-g3-mini.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g4minipcrefurbished.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g4minipcrefurbished1.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "out"
-    },
-
+    
     {
         id: 62,
         handle: "refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer",
@@ -114,62 +76,9 @@ const products = [
         category: "Laptops"
     },
 
-    {
-        id: 23,
-        handle: "refurbished-dell-optiplex-3060-mini-tower-i5-8th-gen-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - DELL OPTIPLEX 3060 MINI TOWER - I5 8TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The Dell OptiPlex 3060 Mini Tower is a reliable and efficient desktop computer designed for everyday office work and productivity. Powered by an Intel Core i5 processor and equipped with 8GB of DDR4 memory and a 256GB SSD, it offers dependable performance for web browsing, spreadsheets, and general multitasking. Its compact tower design makes it a practical choice for home and business setups.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 3060\n\nFORM FACTOR:\nMini Tower\n\nCPU:\nIntel® Core™ i5-8400\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid-State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nNETWORKING:\nEthernet LAN\n\nCabling technology - 10/100/1000Base-T(X)\n\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\nHeadphone/Microphone combo port\n1 x LAN Port\nHDMI 1.4\nDisplay Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell OptiPlex 3060\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 4950.00,
-        images: {
-            "REFURBISHED - DELL OPTIPLEX 3060 MINI TOWER - I5 8TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex3060minitowerrefurbished1-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex3060minitowerrefurbished2.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex3060minitowerrefurbished3.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "out"
-    },
-
-    {
-        id: 21,
-        handle: "refurbished-lenovo-thinkcentre-m720s-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - LENOVO THINKCENTRE M720S SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "Introducing a reliable and efficient desktop PC perfect for home or office use. This refurbished Lenovo ThinkCentre delivers solid performance for everyday computing tasks, making it an excellent choice for users seeking value and dependability. With its compact design and powerful internals, it’s ready to handle your productivity needs right out of the box.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nLenovo\n\nMODEL:\nThinkCentre M720s\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-9400\n\nCPU SPEED:\n2.90GHz\n\nCORES – THREADS:\n6 Cores – 6 Threads\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid-State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nEXPANSION SLOTS:\n1 x PCIe x1\n1 x PCIe x16\n\nDRIVE BAYS:\n1 x 3.5''\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\n1 x DisplayPort\n1 x LAN Port\n1 x Headphone/Microphone combo port\n1 x VGA\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M720s\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 4950.00,
-        images: {
-            "REFURBISHED - LENOVO THINKCENTRE M720S SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem720s.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem720s-70281e.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem720srear.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem720sside.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "draft"
-    },
-
-    {
-        id: 20,
-        handle: "refurbished-hp-prodesk-400-g5-sff-i5-8th-gen-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - HP PRODESK 400 G5 SFF - I5 8TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The HP ProDesk 400 G5 SFF is a reliable compact desktop perfect for home offices and small businesses. Powered by an Intel Core i5 processor and equipped with 8GB of RAM and a 256GB SSD, it delivers smooth everyday performance for browsing, documents, and light multitasking. This refurbished unit offers great value for anyone needing a dependable computer without the premium price.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND: HP\n\nMODEL: ProDesk 400 G5\n\nFORM FACTOR: Small Form Factor\n\nCPU: Intel® Core™ i5-8400T\n\nPROCESSOR SPEED: 1.70GHz\n\nCORES – THREADS: 6 Cores – 6 Threads\n\nRAM: 8GB DDR4\n\nSSD: 256GB Solid State Drive\n\nGPU: Intel® UHD Graphics 630\n\nDISPLAY: No Monitor\n\nOPTICAL DRIVE: None\n\nEXPANSION SLOTS:\n1 x PCI Express x16\n\nDRIVE BAYS:\n1 x 3.5\"\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\n1 x Headphone/Microphone combo port\n1 x VGA\n1 x LAN Port\n1 x DisplayPorts\n\nOPERATING SYSTEM: Windows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ProDesk 400 G5\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 4950.00,
-        images: {
-            "REFURBISHED - HP PRODESK 400 G5 SFF - I5 8TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/hpprodesk400g5sffrefurbisheddesktop.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hp-prodesk-400-g4-sff-ohne-opt-laufwerk-2.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/76732177-7561750855.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/76732176-4017448670.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
+    
+    
+    
     {
         id: 18,
         handle: "refurbished-lenovo-v520-i5-7th-gen-8gb-ddr4-256gb-ssd-computer",
@@ -187,127 +96,12 @@ const products = [
         category: "Desktop PCs"
     },
 
-    {
-        id: 16,
-        handle: "refurbished-dell-precision-3420-i5-6th-gen-8gb-ddr4-256gb-ssd-computer-autocad-workstation",
-        title: "REFURBISHED - DELL PRECISION 3420 - I5 6TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER - AUTOCAD WORKSTATION",
-        description: "Elevate your professional productivity with the reliable Dell Precision 3420 workstation. This compact Small Form Factor tower is engineered to deliver consistent performance for demanding tasks, making it an ideal choice for AutoCAD and other professional workloads. Featuring a powerful Intel Core i5 processor and speedy SSD storage, this refurbished desktop PC offers the reliability and power you need for your workspace.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nPrecision 3420\n\nFORM FACTOR:\nTower Workstation\n\nPROCESSOR:\nIntel® Core™ i5-6500\n\nPROCESSOR SPEED:\n3.30GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 4 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n256GB SSD\n\nGRAPHICS:\nIntel® HD Graphics 530\n\nOPTICAL DRIVE:\nNONE\n\nEXPANSION SLOTS:\n1 x PCI Express x1 (Gen 2.x) slots\n1 x PCI Express x16 (Gen 3.x) slots\n\nDRIVE BAYS:\n1 x 3.5''\n\nNETWORKING:\nEthernet LAN\nCabling technology - 10/100/1000Base-T(X)\n\nPORTS:\nUSB 3.0: 6\nUSB 2.0: 2\nSerial: 1\nHDMI: 1\nDisplay Port: 2\n2 x PS2\nRJ-45\nHeadphone jack\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Precision 3420\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 3950.00,
-        images: {
-            "REFURBISHED - DELL PRECISION 3420 - I5 6TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Desktop%20PCs/dellprecision3420i56thgenautocadworkstationcomputerrefurbished.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/dellprecision3420.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/30371876-2299.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/dellprecision3420rear.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "draft"
-    },
-
-    {
-        id: 15,
-        handle: "refurbished-lenovo-thinkcentre-m720s-sff-i3-8th-gen-8gb-ddr4-500gb-hdd-computer",
-        title: "REFURBISHED - LENOVO THINKCENTRE M720S - SFF - I3 8TH GEN - 8GB DDR4 - 500GB HDD - COMPUTER",
-        description: "The reliable Lenovo ThinkCentre M720s Small Form Factor desktop, perfect for everyday computing tasks and office productivity. This refurbished system offers a compact design with solid performance, making it an ideal choice for home offices or small business setups. With a focus on dependability and efficiency, it delivers the essential features users search for in a compact PC.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M720s\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i3-8100\n\nGPU:\nIntel® HD Graphics\n\nRAM:\n8GB DDR4\n\nSSD:\n500GB Hard Drive\n\nCONNECTIVITY:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\n1 x DisplayPorts\n1 x LAN Port\n1 x Headphone/Microphone combo port\n1 x VGA\n\nOPERATING SYSTEM:\nWindows 10 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M720s\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 2250.00,
-        images: {
-            "REFURBISHED - LENOVO THINKCENTRE M720S - SFF - I3 8TH GEN - 8GB DDR4 - 500GB HDD - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovothinkcentrem910s-sff-2.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/46150620-5801834264.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/46150620-5721091954.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "draft"
-    },
-
-    {
-        id: 14,
-        handle: "refurbished-dell-optiplex-3080-sff-i5-10th-gen-16gb-ddr4-512gb-nvme-dell-p2319h-23inch-computer-set",
-        title: "REFURBISHED - DELL OPTIPLEX 3080 SFF - I5 10TH GEN - 16GB DDR4 - 512GB NVME - DELL P2319H - 23INCH - COMPUTER SET",
-        description: "The Dell OptiPlex 3080 Small Form Factor desktop delivers reliable performance for everyday office tasks, remote work, and home computing. Powered by a 10th generation Intel Core i5 processor with 16GB of fast DDR4 memory and a 512GB NVMe SSD, this system offers smooth multitasking and quick boot times. Perfect for students, professionals, or anyone needing a compact, capable desktop setup.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 3080\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-10500\n\nRAM:\n16GB DDR4\n\nSSD:\n512GB NVMe Solid State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\nHeadphone/Microphone combo port\n1 x LAN Port\n1 x DisplayPort\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY:\n58.4 cm (23\")\n1920 x 1080 pixels\nFull HD LCD\n\nWhat's in the box?\nDell OptiPlex 3080\nDual Power Cable OR 2 X Single Power Cables\n23 Inch Screen\n1 x Display cable\n1 x FREE Wired Keyboard \n1 x FREE Wired Mouse \n\nWARRANTY:\n12 Months",
-        price: 9960.00,
-        images: {
-            "REFURBISHED - DELL OPTIPLEX 3080 SFF - I5 10TH GEN - 16GB DDR4 - 512GB NVME - DELL P2319H - 23INCH - COMPUTER SET": "https://localtechza.co.za/images/Desktop%20PCs/delloptiplex3080computersetrefurbished-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/frontview3resize.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/dellp2319h-2.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/rearview.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/dell-p2419h.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "out"
-    },
-
-    {
-        id: 13,
-        handle: "refurbished-lenovo-thinkcentre-m80s-sff-i5-10th-gen-16gb-ddr4-256gb-ssd-lenovo-thinkvision-s24-4e-23-8inch-computer-se",
-        title: "REFURBISHED - LENOVO THINKCENTRE M80S SFF - I5 10TH GEN - 16GB DDR4 - 256GB SSD - LENOVO THINKVISION S24-4E - 23.8INCH - COMPUTER SE",
-        description: "This refurbished Lenovo ThinkCentre M80s SFF desktop computer packs a 10th generation Intel Core i5 processor and 16GB of DDR4 memory, perfect for everyday productivity and multitasking. Paired with a 256GB solid state drive for fast boot times and application loading, it also includes a brand-new 23.8-inch ThinkVision S24-4e monitor, making it an ideal compact workstation for home or office use. Enjoy reliable performance and modern connectivity in a space-saving design.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M80s\n\nFORM FACTOR:\nSmall Form Factor\n\nPROCESSOR:\nIntel® Core™ i5-10400\n\nPROCESSOR SPEED:\nBase Frequency: 2.50GHz\nMax Turbo Frequency: 4.40GHz\n\nPROCESSOR CORES – THREADS:\n6 Cores\n12 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 630\n\nNETWORKING:\nEthernet LAN\n\nCabling technology - 10/100/1000Base-T(X)\n\nPORTS:\n2 x USB 2.0\n6 x USB 3.0\n1 x LAN Port\n1 x Headphone/Microphone combo port\n2 x Display Port\n1 x HDMI\n1 x Type-C\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\nLenovo ThinkVision S24-4e 23.8\" FHD IPS Monitor (NEW)\n\nThe Lenovo ThinkVision S24-4e is a sleek and reliable 23.8-inch Full HD monitor designed for comfortable everyday productivity, business use and entertainment. Featuring an IPS panel, 100Hz refresh rate and 4ms response time, it delivers smooth visuals, vibrant colours and responsive performance.\n\nKey Features\n\nScreen Size: 23.8 inches\nResolution: 1920 × 1080 Full HD\nPanel Type: IPS\nAspect Ratio: 16:9\nRefresh Rate: 100Hz\nResponse Time: 4ms\nBacklight: WLED\nDisplay: Clear, vibrant images with wide viewing angles\nDesign: Slim, modern and professional\n\nPorts\n\n1x HDMI 1.4\n1x VGA\n\nWhat's in the box?\nLenovo ThinkCentre M80s\nLenovo ThinkVision S24-4e 23.8\"\nPower Cable\n1 x Display cable\n1 x FREE Wired Keyboard \n1 x FREE Wired Mouse \n\nWARRANTY:\n12 Month",
-        price: 9950.00,
-        images: {
-            "REFURBISHED - LENOVO THINKCENTRE M80S SFF - I5 10TH GEN - 16GB DDR4 - 256GB SSD - LENOVO THINKVISION S24-4E - 23.8INCH - COMPUTER SE": "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem80i510th-setupdate.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem801.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem80i510th.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem80sgen3.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkvisions24-4ecomputermonitor1.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkvisions24-4ecomputermonitor2.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkvisions24-4ecomputermonitor3.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "draft"
-    },
-
-    {
-        id: 12,
-        handle: "refurbished-hp-elitedesk-800-g6-sff-i5-10th-gen-16gb-ddr4-256gb-nvme-hp-p24-g5-24inch-computer-set",
-        title: "REFURBISHED - HP ELITEDESK 800 G6 SFF - I5 10TH GEN - 16GB DDR4 - 256GB NVME - HP P24 G5 - 24INCH - COMPUTER SET",
-        description: "The refurbished HP EliteDesk 800 G6 SFF delivers reliable business performance in a compact Small Form Factor design. Perfect for home offices or professional workspaces, this system offers excellent multitasking capability with its Intel processor and generous memory configuration. It includes a matching 24-inch display, making it a complete computer set ready to use.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nHP\nMODEL:\nEliteDesk 800 G6\nFORM FACTOR:\nSmall Form Factor\nCPU:\nIntel® Core™ i5-10500T\n12 MB Intel® Smart Cache\nCPU SPEED:\n2.30GHz\nCORES – THREADS:\n6 Cores\n12 Threads\nRAM:\n16GB DDR4\nSSD:\n256GB NVMe Solid-State Drive\nGPU:\nIntel® UHD Graphics 630\nOPTICAL DRIVE:\nNone\nDRIVE BAYS:\n1 x 3.5\"\nNETWORKING:\nEthernet LAN\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\n1 x Headphone/Microphone combo port\n1 x LAN Port\n2 x DisplayPorts\nDISPLAY SPECIFICATIONS:\nDisplay: NEW HP P24 G5 - 24INCH\nScreen Size: 23.8-inch\nPanel Type: IPS LCD\nResolution: Full HD (1920 x 1080)\nAspect Ratio: 16:9\nRefresh Rate: Up to 75Hz\nBrightness: 250 nits\nContrast Ratio: 1000:1\nResponse Time: 5ms GtG (with overdrive)\nViewing Angles: 178° horizontal / 178° vertical\nAnti-Glare Screen\n3-Sided Micro-Edge Bezel\nConnectivity\n1 x HDMI 1.4\n1 x DisplayPort 1.2\n1 x VGA\nHDCP Support\nVESA Mount Compatible (100 x 100mm)\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP EliteDesk 800 G6\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 8950.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 800 G6 SFF - I5 10TH GEN - 16GB DDR4 - 256GB NVME - HP P24 G5 - 24INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk805g6sffrefurbished3set.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk805g6sffrefurbished3.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk805g6sffrefurbished.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk805g6sffrefurbished33.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpp24g5fhdmonitor1.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpp24g5fhdmonitor5.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "out"
-    },
-
-    {
-        id: 11,
-        handle: "refurbished-lenovo-v530s-sff-i7-8th-gen-16gb-ddr4-256gb-ssd-aoc-g2460vq6-24inch-computer-set",
-        title: "REFURBISHED - LENOVO V530S SFF - I7 8TH GEN - 16GB DDR4 - 256GB SSD - AOC G2460VQ6 - 24INCH - COMPUTER SET",
-        description: "This refurbished Lenovo V530S Small Form Factor desktop PC delivers solid performance for office and home use. Powered by an Intel Core i7 8th generation processor with 16GB of DDR4 memory and a 256GB solid-state drive, it offers responsive multitasking and fast boot times. Paired with the AOC G2460VQ6 24-inch Full HD monitor, this computer set is ready for work or play.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nV530S\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i7-8700\n\nGPU:\nIntel® UHD Graphics 630\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB Solid-State Drive\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 3.0\n4 x USB 2.0\n1 x HDMI\n1 x VGA\nHeadphone & mic combo\n1 x LAN Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY:\nAOC G2460VQ6\n\n24 Inch\n1920 × 1080 resolution\n75Hz refresh rate\nAMD FreeSync technology\n16:9 widescreen aspect ratio\nDisplayPort connectivity\nHDMI connectivity\nVGA connectivity\n\nBOX CONTENTS:\nLenovo V530s SSF\nDual Power Cable OR 2 X Single Power Cables\n24 Inch Screen\n1 x Display cable\n1 x FREE Wired Keyboard \n1 x FREE Wired Mouse \n\nWARRANTY:\n12 Months",
-        price: 7950.00,
-        images: {
-            "REFURBISHED - LENOVO V530S SFF - I7 8TH GEN - 16GB DDR4 - 256GB SSD - AOC G2460VQ6 - 24INCH - COMPUTER SET": "https://localtechza.co.za/images/Desktop%20PCs/lenovov530sdesktoprefurbished1set-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovov530sdesktoprefurbished3.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/aocg2460vq6-monitor.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovov530sdesktoprefurbished2.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovov530sdesktoprefurbished.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/aocg2460vq6-1l.webp"
-        ],
-        options: [],
-        category: "Desktop PCs",
-        status: "draft"
-    },
-
+    
+    
+    
+    
+    
+    
     {
         id: 9,
         handle: "refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set",
@@ -397,83 +191,10 @@ const products = [
 
     
     
-    {
-        id: 55,
-        handle: "dell-pro-14-plus-pb14250-ultra-7-265u-16gb-ddr5-512gb-nvme-14inch-laptop-new",
-        title: "DELL PRO 14 PLUS PB14250 - ULTRA 7 265U - 16GB DDR5 - 512GB NVME - 14INCH - LAPTOP - NEW",
-        description: "The Dell Pro 14 Plus PB14250 is a smart choice for professionals who need reliable performance on the go. This 14-inch laptop packs a modern Intel Core Ultra 7 processor and fast DDR5 memory, making it ideal for everyday tasks, video calls, and light creative work. With a compact design and solid-state storage, it’s built to keep you productive whether you're at your desk or working from a coffee shop.\n\nCONDITION/GRADE:\nREFURBISHED GRADE: New No Box\n\nSPECIFICATIONS:\n\nBRAND:\nDell\n\nMODEL:\nPro 14 Plus PB14250\n\nPROCESSOR:\nIntel Core Ultra 7 265U\nBase clock: ~2.10 GHz\nMax boost frequency: up to 5.3 GHz\nSmart Cache: 12 MB\nCores & Threads: 12 cores, 14 threads\n\nMEMORY:\n16GB DDR5\nSpeed: 5600MHz\n\nSTORAGE:\n512GB NVMe Solid State Drive\n\nDISPLAY:\n14inch Full HD+ (1920 x 1200)\nIPS LCD\nAnti-Glare\n300nits Brightness\n45% NTSC\nGRAPHICS CARD:\nIntel Graphics\n\nCAMERA:\nYes\n\nCONNECTIVITY:\nWireless & Bluetooth\nWi-Fi 7\nBluetooth\nPorts / Expansion\n2 x Thunderbolt 4 (USB-C, DisplayPort Alt Mode + Power Delivery)\n2 x USB-A 3.2 Gen 1\n1 x HDMI 2.1\n1 x combo audio jack\n\nSECURITY & MANAGEMENT:\nTPM 2.0 security chip\n\nBATTERY & POWER:\n3-cell, ~45 Wh battery\n65 W USB-C power adapter (ExpressCharge capable)\nA 3-cell, 45 Wh battery paired with Dell’s USB-C ExpressCharge technology balances all-day productivity with rapid top-ups\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nBOX CONTENTS:\nWhat's in the box?\nDELL PRO 14 Plus PB14250\nCharger & Power Cable\nFREE Laptop Bag\n\nWARRANTY:\nDell ProSupport (Until February 28, 2030)",
-        price: 19950.00,
-        images: {
-            "DELL PRO 14 PLUS PB14250 - ULTRA 7 265U - 16GB DDR5 - 512GB NVME - 14INCH - LAPTOP - NEW": "https://localtechza.co.za/images/Laptops/123.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/345.webp",
-            "https://localtechza.co.za/images/Laptops/567.webp",
-            "https://localtechza.co.za/images/Laptops/789.webp",
-            "https://localtechza.co.za/images/Laptops/765.webp",
-            "https://localtechza.co.za/images/Laptops/432.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
-    {
-        id: 54,
-        handle: "refurbished-dell-precision-7750-i7-10th-gen-32gb-ddr4-1tb-nvme-nvidia-rtx-3000-17-3-inch-laptop-autocad-workstation",
-        title: "REFURBISHED - DELL PRECISION 7750 - I7 10TH GEN - 32GB DDR4 - 1TB NVME - NVIDIA RTX 3000 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION",
-        description: "The Dell Precision 7750 is a powerful refurbished workstation laptop designed for professionals who need reliable performance for demanding tasks like AutoCAD, engineering, and content creation. With a 10th generation Intel Core i7 processor and 32GB of DDR4 memory, this machine handles multitasking and large workloads with ease. The dedicated NVIDIA RTX 3000 graphics and spacious 1TB NVMe SSD provide the speed and graphical power required for professional applications, all within a portable 17.3-inch form factor.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nPrecision 7750\n\nPROCESSOR:\nIntel® Core™ i7-10850H\n\n12 MB Intel® Smart Cache\n\nPROCESSOR SPEED:\n2.70GHz Processor Base Frequency\n5.10GHz Max Turbo Frequency\n\nPROCESSOR CORES - THREADS:\n6 Cores\n12 Threads\n\nMEMORY:\n32GB DDR4\n\nSTORAGE:\n1TB Solid-State Drive (NVMe)\n\nGRAPHICS:\nNvidia Quadro RTX 3000\n\n6GB GDDR6\n192-bit\nCUDA Cores: 1920\nIntel® UHD Graphics for 10th Gen Intel® Processors\n\nDISPLAY:\n17.3\" HD\nLED-backlit\n16:9 Aspect Ratio\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nRealtek ALC3281-CG\nWaves\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\nWi-Fi\n\nPORTS:\n3 x USB 3.2\n2 x Type-C\n1 x HDMI 2.0\n1 x LAN Port\n1 x Headphone/Microphone combo port\nDC-in jack\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Precision 7750\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 18950.00,
-        images: {
-            "REFURBISHED - DELL PRECISION 7750 - I7 10TH GEN - 32GB DDR4 - 1TB NVME - NVIDIA RTX 3000 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Laptops/dellprecision7760cg22-3000.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/dell-precision7760autocad-laptop-refurbished.webp",
-            "https://localtechza.co.za/images/Laptops/dellprecision7750side.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
-    {
-        id: 53,
-        handle: "refurbished-dell-precision-7560-i7-11th-gen-32gb-ddr4-512gb-nvme-nvidia-rtx-a4000-15-6inch-touch-screen-autocad-workstation-laptop",
-        title: "REFURBISHED - DELL PRECISION 7560 - I7 11TH GEN - 32GB DDR4 - 512GB NVME - NVIDIA RTX A4000 - 15.6INCH - TOUCH SCREEN - AUTOCAD WORKSTATION - LAPTOP",
-        description: "The Dell Precision 7560 is a refurbished laptop designed for professionals who need high-performance computing and reliable graphics. This powerful mobile workstation is perfect for CAD applications, 3D modelling, and video editing, featuring an Intel Core i7 processor and NVIDIA RTX graphics.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS: \nBRAND: Dell\nMODEL: Precision 7560\nCPU: Intel® Core™ i7 -11850H\nRAM: 32GB DDR4\nSSD: 512GB NVMe Solid-State Drive\nGPU: NVIDIA RTX A4000\nVideo Memory: 8 GB GDDR6\nMemory Bus Width: 256-bit\nMemory Bandwidth: Up to 384 GB/s\nCUDA Cores: 5120\nIntel® Iris® Xe Graphics\nDisplay: 15.6\" FHD\nTouch Screen\nLED-backlit\n16:9 Aspect Ratio\nKeyboard Layout: Numeric keypad\nOptical Drive: None\nAudio: Yes\nWebcam: Yes\nNetworking: Bluetooth\nEthernet\nWiFi\nPorts: 2 x USB 3.0\n2 x Type-C\n1 x HDMI\n1 x Headphone/Microphone combo port\n1 x DC-in jack\n1 x LAN Port\nOperating System: Windows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Precision 7560\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 18950.00,
-        images: {
-            "REFURBISHED - DELL PRECISION 7560 - I7 11TH GEN - 32GB DDR4 - 512GB NVME - NVIDIA RTX A4000 - 15.6INCH - TOUCH SCREEN - AUTOCAD WORKSTATION - LAPTOP": "https://localtechza.co.za/images/Laptops/dell-precision-7560-32gb.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/dellprecision7550refurbishedlaptop1.webp",
-            "https://localtechza.co.za/images/Laptops/dellprecision7550refurbishedlaptop3.webp",
-            "https://localtechza.co.za/images/Laptops/dellprecision7550refurbishedlaptop2.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
-    {
-        id: 52,
-        handle: "dell-latitude-5550-ultra-7-165h-16gb-ddr5-256gb-nvme-15-6-inch-touch-screen-laptop-demo",
-        title: "DELL LATITUDE 5550 - ULTRA 7 165H - 16GB DDR5 - 256GB NVME - 15.6 INCH - TOUCH SCREEN - LAPTOP - DEMO",
-        description: "The Dell Latitude 5550, a reliable refurbished laptop designed for productivity and everyday business use. This model features an Intel Core Ultra processor and ample memory, making it ideal for office tasks, multitasking and running business applications smoothly.\n\n\nREFURBISHED GRADE: DEMO Boxed\n\nSPECIFICATIONS:\n\nBRAND:\nDell\n\nMODEL:\nLatitude 5550\n\nPROCESSOR:\nIntel® Core™ Ultra 7 165H\n\nPROCESSOR SPEED:\n1.40GHz\n\nPROCESSOR CORES - THREADS:\n16 X Cores\n22 X Threads\n\nMEMORY:\n16GB DDR5\n\nSTORAGE:\n256GB NVMe Solid State Drive\n\nGRAPHICS:\nIntel® Arc™ graphics\n\nDISPLAY:\n15.6\" FHD\nTouch Screen\nLED-backlit\n16:9 Aspect Ratio\n\nKEYBOARD LAYOUT:\nUK Keyboard layout\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nMaxxAudio\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\nWi-Fi\n\nPORTS:\n2 x USB 3.2\n2 x Type-C\n1 x HDMI\n1 x LAN Port\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Latitude 5550\nCharger & Power Cable\n\nWARRANTY:\nDell ProSupport: Ending on April 26, 2028",
-        price: 18500.00,
-        images: {
-            "DELL LATITUDE 5550 - ULTRA 7 165H - 16GB DDR5 - 256GB NVME - 15.6 INCH - TOUCH SCREEN - LAPTOP - DEMO": "https://localtechza.co.za/images/Laptops/delllatitude55504.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/delllatitude55502.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude55501.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude55503.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
+    
+    
+    
+    
     {
         id: 51,
         handle: "demo-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-512gb-nvme-14inch-laptop-demo",
@@ -493,106 +214,12 @@ const products = [
         category: "Laptops"
     },
 
-    {
-        id: 50,
-        handle: "refurbsihed-dell-latitude-7440-i7-13th-gen-16gb-lpddr5-512gb-nvme-14-inch-laptop",
-        title: "REFURBSIHED - DELL LATITUDE 7440 - I7 13TH GEN - 16GB LPDDR5 - 512GB NVME - 14 INCH - LAPTOP",
-        description: "The Dell Latitude 7440, a premium business-class laptop built for professionals who demand reliability and portability. This model features a 14-inch display and modern connectivity, making it ideal for office productivity, remote work, and everyday multitasking.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nBRAND:\nDell\n\nMODEL:\nLatitude 7440\n\nPROCESSOR:\nIntel® Core™ i7-1365U\n\nPROCESSOR SPEED:\n1.80GHz\n\nPROCESSOR CORES - THREADS:\n10 Cores - 12 Threads\n\nMEMORY:\n16GB LPDDR5\n\nSTORAGE:\n512GB NVME Solid-State Drive\n\nGRAPHICS:\nIntel Iris Xe Graphics\n\nDISPLAY:\n14\" Full HD\nLED-backlit\n16:9 Aspect Ratio\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nMaxxAudio Pro\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\nWi-Fi 6\n\nPORTS:\n2 x USB 3.2\n2 x Type-C\n1 x HDMI\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Latitude 7440\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 16950.00,
-        images: {
-            "REFURBSIHED - DELL LATITUDE 7440 - I7 13TH GEN - 16GB LPDDR5 - 512GB NVME - 14 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/delllatitude7440refurbishedlaptop3.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/delllatitude7440refurbishedlaptop.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude7440laptoprefurbished2.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude7440laptoprefurbished1.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude7440refurbishedlaptop1.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude7440refurbishedlaptop2.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "out"
-    },
-
-    {
-        id: 49,
-        handle: "demo-dell-pro-14-plus-pb14250-ultra-5-236v-16gb-ddr5-512gb-nvme-14inch-laptop-demo",
-        title: "DEMO DELL PRO 14 PLUS PB14250 - ULTRA 5 236V - 16GB DDR5 - 512GB NVME - 14INCH - LAPTOP - DEMO",
-        description: "The Dell Pro 14 Plus PB14250 with Intel Core Ultra 5 236V is a modern commercial 14-inch laptop designed for today's professionals. It blends AI-ready performance, reliable security, and a sleek business look, making it perfect for hybrid work and everyday productivity tasks.\n\nCONDITION/GRADE: REFURBISHED GRADE: DEMO no box\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nPROCESSOR:\nIntel Core Ultra 5 236V\n\nBASE CLOCK:\n~2.1 GHz\n\nMAX BOOST FREQUENCY:\nup to 4.7 GHz\n\nSMART CACHE:\n8 MB\n\nCORES & THREADS:\nTotal Cores: 8\nTotal Threads: 8\n\nMEMORY:\n16GB DDR5\n\nSTORAGE:\n512GB NVMe Solid State Drive\n\nDISPLAY:\n14inch Full HD+ (1920 × 1200)\nIPS LCD\nAnti-Glare\n300nits Brightness\n45% NTSC\n\nGRAPHICS CARD:\nIntel Arc 130V GPU\n\nCAMERA:\nYes\n\nCONNECTIVITY:\nWireless & Bluetooth\nWi-Fi 7\nBluetooth\n\nPorts / Expansion:\n2 × Thunderbolt 4 (USB-C, DisplayPort Alt Mode + Power Delivery)\n2 × USB-A 3.2 Gen 1\n1 × HDMI 2.1\n1 × combo audio jack\n\nSECURITY & MANAGEMENT:\nTPM 2.0 security chip\n\nBATTERY & POWER:\n3-cell, ~55 Wh battery\n65 W USB-C power adapter (ExpressCharge capable)\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDELL PRO 14 Plus PB14250\nCharger & Power Cable\n\nWARRANTY:\nDell ProSupport (Until October 7, 2029)",
-        price: 16950.00,
-        images: {
-            "DEMO DELL PRO 14 PLUS PB14250 - ULTRA 5 236V - 16GB DDR5 - 512GB NVME - 14INCH - LAPTOP - DEMO": "https://localtechza.co.za/images/Laptops/555.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/345.webp",
-            "https://localtechza.co.za/images/Laptops/567.webp",
-            "https://localtechza.co.za/images/Laptops/789.webp",
-            "https://localtechza.co.za/images/Laptops/765.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
-    {
-        id: 48,
-        handle: "refurbished-hp-zbook-firefly-14-g9-i7-12th-gen-16gb-ddr5-512gb-nvme-nvidia-t550-14-inch-touch-screen-autocad-workstation-laptop",
-        title: "REFURBISHED - HP ZBOOK FIREFLY 14 G9 - I7 12TH GEN - 16GB DDR5 - 512GB NVME - NVIDIA T550 - 14 INCH - TOUCH SCREEN - AUTOCAD WORKSTATION - LAPTOP",
-        description: "The HP ZBook Firefly 14 G9 as a powerful and portable solution for professionals who need reliable performance on the go. This refurbished workstation combines the sleek portability of an EliteBook with the power required for demanding design, engineering and everyday business tasks. Perfect for users searching for a refurbished desktop PC alternative that delivers desktop-class performance in a compact laptop chassis.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nBRAND:\nHP\n\nMODEL:\nZbook Firefly 14 G9\n\nPROCESSOR:\nIntel Core i7 1255U\n\nPROCESSOR SPEED:\n1.70GHz\n\nPROCESSOR CORES - THREADS:\nCores: 10\nThreads: 12\n\nMEMORY:\n16GB DDR5\n\nSTORAGE:\n512GB NVME Solid-State Drive\n\nGRAPHICS:\nNVIDIA T550\n4GB GDDR6 on a 64-bit memory bus\nCUDA / Shading Cores: 1,024\nIntel Iris Xe Graphics eligible\n\nDISPLAY:\n14\" FHD\nTouch Screen\nLED-backlit\n16:9 Aspect Ratio\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nBang & Olufsen\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\nWi-Fi\n\nPORTS:\n2 x USB 3.2\n1 x HDMI\n2 x Type-C\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ZBOOK FIREFLY 14 G9\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 15950.00,
-        images: {
-            "REFURBISHED - HP ZBOOK FIREFLY 14 G9 - I7 12TH GEN - 16GB DDR5 - 512GB NVME - NVIDIA T550 - 14 INCH - TOUCH SCREEN - AUTOCAD WORKSTATION - LAPTOP": "https://localtechza.co.za/images/Laptops/hpzbook14g9.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/hpzbook14g92.webp",
-            "https://localtechza.co.za/images/Laptops/hpzbook14g91.webp",
-            "https://localtechza.co.za/images/Laptops/hpzbook14g94.webp",
-            "https://localtechza.co.za/images/Laptops/hpzbook14g93.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
     
-    {
-        id: 46,
-        handle: "refurbished-hp-elitebook-840-g10-i5-13th-gen-16gb-ddr5-265gb-nvme-14inch-laptop",
-        title: "REFURBISHED - HP ELITEBOOK 840 G10 - I5 13TH GEN - 16GB DDR5 - 265GB NVMe - 14INCH - LAPTOP",
-        description: "The HP EliteBook 840 G10, a premium refurbished laptop designed for the modern professional. This business-class machine offers reliable performance and portability, perfect for remote work or office tasks. With its 14-inch display and powerful internals, it delivers a seamless computing experience for everyday use.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteBook 840 G10\n\nPROCESSOR:\nIntel® Core™ i5-1345U\n\nPROCESSOR SPEED:\n1.60GHz\n\nPROCESSOR CORES - THREADS:\n10 Cores - 12 Threads\n\nMEMORY:\n16GB DDR5\n\nSTORAGE:\n256GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel® Iris® Xe Graphics eligible\n\nDISPLAY:\n14\" Full HD\nLED-backlit\n16:9 Aspect Ratio\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nHD with Bang & Olufsen\nIntegrated stereo speakers\nWEBCAM:\nHD webcam\n\nNETWORKING:\nWi-Fi\nBluetooth 5.3\n\nPORTS:\n2 x USB 3.0\n2 x Type C\n1 x HDMI\n1 x Headphone / Microphone Combo Jack\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ELITEBOOK 840 G10\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 14950.00,
-        images: {
-            "REFURBISHED - HP ELITEBOOK 840 G10 - I5 13TH GEN - 16GB DDR5 - 265GB NVMe - 14INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/hpelitebook840g10laptop-2.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/72c24b5797.webp",
-            "https://localtechza.co.za/images/Laptops/03c2a60c53.webp",
-            "https://localtechza.co.za/images/Laptops/16a26c511c.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "out"
-    },
-
-    {
-        id: 45,
-        handle: "refurbished-hp-zbook-firefly-15-g8-i7-11th-gen-32gb-ddr4-256gb-nvme-nvidia-t500-15-6-inch-laptop-autocad-workstation",
-        title: "REFURBISHED - HP ZBOOK FIREFLY 15 G8 - I7 11TH GEN - 32GB DDR4 - 256GB NVME - NVIDIA T500 - 15.6 INCH - LAPTOP - AUTOCAD WORKSTATION",
-        description: "The HP ZBook Firefly 15 G8 is a powerful refurbished laptop built for professionals who need reliable performance on the go. Perfect for running demanding software like AutoCAD, this workstation combines a fast Intel processor with plenty of memory and speedy storage. Its compact design makes it ideal for engineers, designers and business users who require a portable yet capable machine.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nZbook Firefly 15 G8\n\nPROCESSOR:\nIntel® Core™ I7 1185G7\n12 MB Intel® Smart Cache\n\nPROCESSOR SPEED:\n3.00GHz\n\nPROCESSOR CORES - THREADS:\nCores: 4\nThreads: 8\n\nMEMORY:\n32GB DDR4\n\nSTORAGE:\n256GB NVME Solid-State Drive\n\nGRAPHICS:\nNVIDIA T500\n4GB GDDR6\n64-bit Memory Interface\nIntel® Iris® Xe Graphics\n\nDISPLAY:\n15.6\" HD\nLED-backlit\n16:9 Aspect Ratio\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nBang & Olufsen\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\nWi-Fi\n\nPORTS:\n2 x USB 3.2\n1 x HDMI\n2 x Type-C\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ZBOOK FIREFLY 15 G8\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 14950.00,
-        images: {
-            "REFURBISHED - HP ZBOOK FIREFLY 15 G8 - I7 11TH GEN - 32GB DDR4 - 256GB NVME - NVIDIA T500 - 15.6 INCH - LAPTOP - AUTOCAD WORKSTATION": "https://localtechza.co.za/images/Laptops/hpzbookfirefly15g8.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/87033247-6459387378.webp",
-            "https://localtechza.co.za/images/Laptops/87033247-6856064271.webp",
-            "https://localtechza.co.za/images/Laptops/87625921-8254744732.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
+    
+    
+    
+    
+    
     {
         id: 44,
         handle: "refurbished-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-256gb-nvme-14inch-laptop",
@@ -612,167 +239,40 @@ const products = [
         category: "Laptops"
     },
 
-    {
-        id: 43,
-        handle: "refurbished-dell-latitude-7420-i7-11th-gen-32gb-lpddr4-512gb-nvme-14-inch-laptop",
-        title: "REFURBISHED - DELL LATITUDE 7420 - I7 11TH GEN - 32GB LPDDR4 - 512GB NVME - 14 INCH - LAPTOP",
-        description: "The Dell Latitude 7420, a premium refurbished laptop built for business professionals who demand reliability and performance. This compact 14-inch machine features an 11th generation Intel Core i7 processor and 32GB of memory, making it perfect for office tasks, remote work, and everyday productivity.\n\n\nREFURBISHED GRADE: Good condition used\n\n\nSPECIFICATIONS:\n\nMAKE:\nDell\n\nMODEL:\nLatitude 7420\n\nCPU:\nIntel® Core™ i7-1185G7\n\n12 MB Intel® Smart Cache\n\n3.00GHz\n\n4 Cores 8 Threads\n\nRAM:\n32GB LPDDR4\n\nSSD:\n512GB NVMe Solid-State Drive\n\nGPU:\nIntel® Iris® Xe Graphics\n\nDISPLAY:\n14\"\n\nLED-backlit\n\n16:9 Aspect Ratio\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nMaxxAudio Pro\n\nWaves\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\n\nWi-Fi 6\n\nPORTS:\n1 x USB 3.2\n\n1 x Type-C\n\n1 x Type-C Charging\n\n1 x HDMI\n\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\n\nWhat's in the box?\n\nDell Latitude 7420\nCharger & Power Cable\n\n\nWARRANTY:\n12 Months",
-        price: 12950.00,
-        images: {
-            "REFURBISHED - DELL LATITUDE 7420 - I7 11TH GEN - 32GB LPDDR4 - 512GB NVME - 14 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/delllatitude7420-1-2.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/delllatitude74201.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude74203.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude742077.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "out"
-    },
-
-    {
-        id: 42,
-        handle: "refurbished-dell-latitude-3540-i7-13th-gen-16gb-ddr4-512gb-nvme-15-6-inch-laptop",
-        title: "REFURBISHED - DELL LATITUDE 3540 - I7 13TH GEN - 16GB DDR4 - 512GB NVME - 15.6 INCH - LAPTOP",
-        description: "The Dell Latitude 3540 is a reliable and efficient laptop perfect for everyday productivity and business tasks. This refurbished desktop PC offers great value with a powerful processor, ample memory, and fast storage, making it an ideal choice for students and professionals alike.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nLatitude 3540\n\nPROCESSOR:\nIntel® Core™ i7-1355U\n\nPROCESSOR SPEED:\n1.70GHz\n\nPROCESSOR CORES - THREADS:\n10 Cores - 12 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n512GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel® Iris® Xe Graphics\n\nDISPLAY:\n15.6\" HD\nLED-backlit\n16:9 Aspect Ratio\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nYes HD\n\nWEBCAM:\nYes\n\nNETWORKING:\nBluetooth\nWi-Fi\n\nPORTS:\n3 x USB 3.1\n1 x HDMI\n1 x Type-C\n1 x Headphone/Microphone combo port\nLAN\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Latitude 3540\nPower Cable & Charger\n\nWARRANTY:\n12 Months",
-        price: 12950.00,
-        images: {
-            "REFURBISHED - DELL LATITUDE 3540 - I7 13TH GEN - 16GB DDR4 - 512GB NVME - 15.6 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/delllatitude3540laptoprefurbished-9f79a447-a9e8-4f84-a37d-b95cd502b48-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/delllatitude3540laptoprefurbished1.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude3540laptoprefurbished2.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude3540laptoprefurbished5.webp",
-            "https://localtechza.co.za/images/Laptops/delllatitude3540laptoprefurbished4.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "out"
-    },
-
     
-    {
-        id: 40,
-        handle: "refurbished-hp-probook-650-g8-i5-11th-gen-16gb-ddr4-256gb-nvme-15-6-inch-laptop",
-        title: "REFURBISHED - HP PROBOOK 650 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME - 15.6 INCH - LAPTOP",
-        description: "A reliable and efficient laptop perfect for work, study, and everyday computing. This HP ProBook 650 G8 combines solid performance with a familiar design, making it a great choice for users who need a dependable machine for productivity tasks. With its Intel processor and ample memory, you can handle multiple applications smoothly, whether you are browsing the web, working on documents, or managing emails.\n\n\nREFURBISHED GRADE: Good condition used\n\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nProBook 650 G8\n\nPROCESSOR:\nIntel Core i5 1135G7\n\nPROCESSOR SPEED:\n2.40GHz\n\nPROCESSOR CORES - THREADS:\n4 Cores - 8 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel Iris Xe Graphics\n\nDISPLAY:\n15.6\" HD\nLED-backlit\n16:9 Aspect Ratio\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nYes\n\nWEBCAM:\nHD webcam\n\nNETWORKING:\nEthernet\nWi-Fi\nBluetooth\n\nPORTS:\n3 x USB 3.0\n1 x Type C\n1 x HDMI\n1 x Headphone / Microphone Combo Jack\nDC-in jack\n1 x LAN Port\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\n\nWhat's in the box?\nHP ProBook 650 G8\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 9500.00,
-        images: {
-            "REFURBISHED - HP PROBOOK 650 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME - 15.6 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/hpprodesk650g8laptoprefurbished.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/95369892-7394487000.webp",
-            "https://localtechza.co.za/images/Laptops/95369892-7362361086.webp",
-            "https://localtechza.co.za/images/Laptops/95369892-8706816791.webp",
-            "https://localtechza.co.za/images/Laptops/95369892-0732134195.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
-    {
-        id: 39,
-        handle: "refurbished-hp-probook-450-g8-i5-11th-gen-16gb-ddr4-256gb-nvme-ssd-15-6-inch-laptop",
-        title: "REFURBISHED - HP PROBOOK 450 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME SSD - 15.6 INCH - LAPTOP",
-        description: "The HP ProBook 450 G8 is a premium business laptop engineered for professionals who need reliable performance, modern security, and exceptional productivity. Powered by 11th Generation Intel® Core™ processors, fast DDR4 memory, and high-speed NVMe SSD storage, it effortlessly handles multitasking, Microsoft Office applications, web browsing, video conferencing, and demanding business workloads.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nProBook 450 G8\n\nPROCESSOR:\nIntel® Core™ I5 1135G7\n\nPROCESSOR SPEED:\n2.40GHz\n8 MB Intel® Smart Cache\n\nPROCESSOR CORES - THREADS:\n4 Cores\n8 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel® Iris® Xe Graphics\n\nDISPLAY:\n15.6\" HD\nLED-backlit\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nHD Audio\nIntegrated stereo speakers\n\nWEBCAM:\nHD webcam\n\nNETWORKING:\nWi-Fi\nBluetooth\n\nPORTS:\n2 x USB 3.0\n1 x Headphone / Microphone Combo Jack\n1 x Type-C\nDC-in jack\nLAN Port\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ProBook 450 G8\nCharger & Power Cable\n\nWARRANTY:\n12 Month",
-        price: 8950.00,
-        images: {
-            "REFURBISHED - HP PROBOOK 450 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME SSD - 15.6 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/hpprobook450g8.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/89135234-6725060400.webp",
-            "https://localtechza.co.za/images/Laptops/87467129-6148639409.webp",
-            "https://localtechza.co.za/images/Laptops/100207288-7516789318.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "out"
-    },
-
-    {
-        id: 38,
-        handle: "refurbished-hp-elitebook-850-g8-i5-11th-gen-16gb-ddr4-256gb-nvme-15-6-inch-laptop",
-        title: "REFURBISHED - HP ELITEBOOK 850 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME - 15.6 INCH - LAPTOP",
-        description: "Introducing a reliable and powerful laptop designed for business and everyday use. The HP EliteBook 850 G8 delivers solid performance with its latest generation processor, making it perfect for office tasks, multitasking and home computing. This refurbished unit offers great value for those seeking a dependable machine with modern features.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nHP\n\nMODEL:\nEliteBook 850 G8\n\nCPU:\nIntel® Core™ i5-1145G7\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB NVMe Solid-State Drive\n\nGPU:\nIntel® Iris® Xe Graphics\n\nDISPLAY:\n15.6\" HD\nLED-backlit\n16:9 Aspect Ratio\n\nGRAPHICS:\nIntel® Iris® Xe Graphics\n\nAUDIO:\nBang & Olufsen\n\nWEBCAM:\nHD webcam\n\nNETWORKING:\nWiFi\nBluetooth\n\nPORTS:\n2 x USB 3.2\n1 x Headphone / Microphone Combo Jack\n2 x Type-C\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP EliteBook 850 G8\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 8950.00,
-        images: {
-            "REFURBISHED - HP ELITEBOOK 850 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME - 15.6 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/hpelitebook850g8laptoprefurbished.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/hpelitebook850g8laptoprefurbished2.webp",
-            "https://localtechza.co.za/images/Laptops/hpelitebook850g8laptoprefurbished1.webp",
-            "https://localtechza.co.za/images/Laptops/hpelitebook850g8laptoprefurbished3.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "out"
-    },
-
-    {
-        id: 37,
-        handle: "refurbished-hp-elitebook-840-g8-i5-11th-gen-16gb-ddr4-256gb-nvme-14-inch-laptop",
-        title: "REFURBISHED - HP ELITEBOOK 840 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME - 14 INCH - LAPTOP",
-        description: "The HP EliteBook 840 G8 is a premium business-class laptop designed for professionals who demand performance, portability and reliability. Featuring an 11th Generation Intel Core processor, a sleek aluminium design and a 14-inch HD display, it delivers an excellent balance of productivity and mobility.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteBook 840 G8\n\nPROCESSOR:\nIntel® Core™ i5-1145G7\n\nPROCESSOR SPEED:\n2.60GHz\n\nPROCESSOR CORES - THREADS:\n4 Cores - 8 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel® Iris® Xe Graphics\n\nDISPLAY:\n14\" Full HD\nLED-backlit\n16:9 Aspect Ratio\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nHD with Bang & Olufsen\nIntegrated stereo speakers\nWEBCAM:\nHD webcam\n\nNETWORKING:\nWi-Fi\nBluetooth\n\nPORTS:\n2 x USB 3.0\n2 x Type C\n1 x Headphone / Microphone Combo Jack\nDC-in jack\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nBOX CONTENTS:\nWhat's in the box?\nHP ELITEBOOK 840 G8\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 8950.00,
-        images: {
-            "REFURBISHED - HP ELITEBOOK 840 G8 - I5 11TH GEN - 16GB DDR4 - 256GB NVME - 14 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/hpelitebook840g8laptoprefurbished-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/hpelitebook840g8laptoprefurbished2.webp",
-            "https://localtechza.co.za/images/Laptops/hpelitebook840g8laptoprefurbished1.webp",
-            "https://localtechza.co.za/images/Laptops/hpelitebook840g8laptoprefurbished3.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
-    {
-        id: 36,
-        handle: "refurbished-hp-elitebook-830-g7-i7-10th-gen-16gb-ddr4-256gb-nvme-13-3inch-laptop",
-        title: "REFURBISHED - HP ELITEBOOK 830 G7 - I7 10TH GEN - 16GB DDR4 - 256GB NVME - 13.3INCH - LAPTOP",
-        description: "The HP EliteBook 830 G7 is a premium refurbished laptop built for business professionals who need reliable performance on the go. Featuring a powerful 10th generation Intel Core i7 processor and a compact 13.3-inch display, it delivers smooth multitasking and efficiency for everyday office tasks.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteBook 830 G7\n\nPROCESSOR:\nIntel® Core™ I7 10610U\n\nPROCESSOR SPEED:\n1.80GHz\n8 MB Intel® Smart Cache\n\nPROCESSOR CORES - THREADS:\n4 Cores\n8 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel® UHD Graphics\n\nDISPLAY:\n13.3\" HD\nLED-backlit\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nHD Audio\nIntegrated stereo speakers\n\nWEBCAM:\nHD webcam\n\nNETWORKING:\nWi-Fi\nBluetooth\n\nPORTS:\n1 x USB 3.0\n1 x Headphone / Microphone Combo Jack\n1 x Type-C\nDC-in jack\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ELITEBOOK 830 G7\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 7950.00,
-        images: {
-            "REFURBISHED - HP ELITEBOOK 830 G7 - I7 10TH GEN - 16GB DDR4 - 256GB NVME - 13.3INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/hpelitebook840g7laptop11.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/89315830-9110769314.webp",
-            "https://localtechza.co.za/images/Laptops/87983584-4908456046.webp",
-            "https://localtechza.co.za/images/Laptops/89315830-8535641983.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "draft"
-    },
-
-    {
-        id: 35,
-        handle: "refurbished-hp-probook-440-g9-i3-12th-gen-16gb-ddr4-256gb-nvme-14-inch-laptop",
-        title: "REFURBISHED - HP PROBOOK 440 G9 - I3 12TH GEN - 16GB DDR4 - 256GB NVME - 14 INCH - LAPTOP",
-        description: "A refurbished HP ProBook 440 G9 laptop offers the perfect blend of portability and performance for business and everyday use. Powered by an Intel Core i3 12th Gen processor with 16GB of DDR4 memory and a 256GB NVMe SSD, this 14-inch device delivers reliable speed and responsiveness for work, study, or home use.\n\nCONDITION/GRADE:\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nHP\n\nMODEL:\nProBook 440 G9\n\nCPU:\nIntel® Core™ I3 1215U\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB NVMe Solid-State Drive\n\nGPU:\nIntel® UHD Graphics for 12th Gen\n\nSCREEN SIZE:\n14\"\n\nDISPLAY TYPE:\nHD LED-backlit\n\nOPTICAL DRIVE:\nNone\n\nAUDIO:\nHD Audio Integrated stereo speakers\n\nWEB CAMERA:\nHD webcam\n\nNETWORKING:\nWi-Fi Bluetooth 5.2\n\nPORTS:\n2 x USB 3.0\n1 x Headphone / Microphone Combo Jack\n1 x Type-C\n1 x LAN Port\nDC-in jack\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nBOX CONTENTS:\n\nWhat's in the box?\nHP ProBook 440 G9\nCharger & Power Cable\n\nWARRANTY:\n\n12 Months",
-        price: 6950.00,
-        images: {
-            "REFURBISHED - HP PROBOOK 440 G9 - I3 12TH GEN - 16GB DDR4 - 256GB NVME - 14 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Laptops/2.webp",
-            "https://localtechza.co.za/images/Laptops/3.webp",
-            "https://localtechza.co.za/images/Laptops/4.webp"
-        ],
-        options: [],
-        category: "Laptops",
-        status: "out"
-    },
-
+    
+    
+    
+    
+    
+    
+    
+    
     
     
 
     // =====================
     // Mini PCs
     // =====================
+    {
+        id: 144,
+        handle: "refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer",
+        title: "REFURBISHED - HP ELITEDESK 800 G5 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
+        description: "The HP EliteDesk 800 G5 SFF is a compact and efficient desktop designed for professional use. With its Intel Core i5 processor and solid state drive, it delivers reliable performance for everyday computing tasks, office work, and home use. This refurbished desktop PC offers a space-saving design without compromising on power or connectivity.\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 800 G5\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-9400\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB\n\nGPU:\nIntel® UHD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n6 x USB 3.2\n1 x Headphone/Microphone combo port\n1 x LAN Port\n1 x VGA\n2 x DisplayPorts\n1 x Type-C\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP EliteDesk 800 G5\nPower Cable\n\nWARRANTY:\n- HP EliteDesk 800 G5\n- Power Cable\nWARRANTY: 12 Months",
+        price: 5500.00,
+        images: {
+            "REFURBISHED - HP ELITEDESK 800 G5 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
     {
         id: 84,
         handle: "refurbished-lenovo-thinkcentre-neo-50q-gen-4-mini-pc-i5-13th-gen-16gb-ddr4-512gb-nvme-mini-pc",
@@ -827,25 +327,7 @@ const products = [
         category: "Mini PCs"
     },
 
-    {
-        id: 73,
-        handle: "refurbished-5-x-hp-elitedesk-705-g4-mini-pc-amd-ryzen-3-pro-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - 5 X HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 3 PRO - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "Refurbished HP EliteDesk 705 G4 Mini PC for sale. This compact desktop computer offers reliable AMD Ryzen 3 Pro performance with 8GB DDR4 memory and 256GB SSD storage, perfect for home offices and everyday computing tasks.\n\nCONDITION/GRADE: \n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS: \n\nMAKE:\nHP\n\nMODEL:\nEliteDesk 705 G4\n\nFORM FACTOR:\nMini PC\n\nCPU:\nAMD Ryzen 3 Pro 2200G\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB\n\nGPU:\nIntegrated Radeon Vega 8 Graphics\n\nDISPLAY:\nNo Monitor\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nCONNECTIVITY:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Type-C\n1 x Headphone/Microphone combo port\n1 x LAN Port\n2 x Display Port\n\nWhat's in the box?\n\n5 x HP EliteDesk 705 G4\n5 x Power Unit & Power Cable \n\nWARRANTY:\n12 Months",
-        price: 12000.00,
-        images: {
-            "REFURBISHED - 5 X HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 3 PRO - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/hpdesk705g-gg-1-1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/ryzen-amd-hp-400-g4-1048-x-1048-px.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hp-800-g3-mini.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g41.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
+    
     {
         id: 72,
         handle: "refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-3-pro-8gb-ddr4-256gb-ssd-computer",
@@ -864,85 +346,10 @@ const products = [
         category: "Mini PCs"
     },
 
-    {
-        id: 71,
-        handle: "refurbished-hp-elitedesk-705-g5-mini-pc-amd-ryzen-3-pro-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - HP ELITEDESK 705 G5 MINI PC - AMD RYZEN 3 PRO - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "A compact and efficient desktop perfect for office administration, POS systems, and everyday home or small office use. This refurbished HP EliteDesk Mini PC delivers reliable AMD PRO performance in a space-saving design.\n\n\nREFURBISHED GRADE: Good condition used\n\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 705 G5\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nAMD Ryzen 3 Pro 3200G\n\nPROCESSOR SPEED:\n3.60GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 4 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n256GB Solid State Drive\n\nGRAPHICS:\nIntegrated Radeon Vega 8 Graphics\n\nDISPLAY:\nNo Monitor\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Type-C\n1 x Headphone/Microphone combo port\n1 x LAN Port\n2 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\n\nWhat's in the box?\nHP EliteDesk 705 G5\nPower Unit & Power Cable\n\n\nWARRANTY:\n12 Months",
-        price: 3500.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 705 G5 MINI PC - AMD RYZEN 3 PRO - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g42.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g41.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hp-800-g3-mini.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/ryzen-amd-hp-400-g4-1048-x-1048-px.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/ssss.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
-    {
-        id: 70,
-        handle: "refurbished-hp-elitedesk-705-g5-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - HP ELITEDESK 705 G5 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The HP EliteDesk 705 G5 Mini PC is a compact and efficient desktop perfect for office administration, home computing, and everyday tasks. Its small Mini form factor makes it an ideal space-saving solution for any desk setup, while the AMD Ryzen 5 PRO processor delivers reliable performance for word processing, web browsing and multitasking.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 705 G5\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nAMD Ryzen 5 Pro 3400G\n\nPROCESSOR SPEED:\n3.70GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 8 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n256GB Solid State Drive\n\nGRAPHICS:\nRadeon Vega 11 Graphics\n\nDISPLAY:\nNo Monitor\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Type-C\n1 x Headphone/Microphone combo port\n1 x LAN Port\n2 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP EliteDesk 705 G5\nPower Unit & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 3800.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 705 G5 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g42.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hp-800-g3-mini.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g41.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/ryzen-amd-hp-400-g4-1048-x-1048-px.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/ssss.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "out"
-    },
-
-    {
-        id: 69,
-        handle: "refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The HP EliteDesk 705 G4 Mini PC is a compact, reliable desktop designed for office productivity, administration, POS systems and everyday computing. Powered by an AMD Ryzen 5 processor and equipped with 8GB of DDR4 memory and a 256GB SSD, it offers solid performance in a space-saving Mini form factor.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 705 G4\n\nFORM FACTOR:\nMini PC\n\nCPU:\nAMD Ryzen 5 Pro 2400G\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB\n\nGPU:\nRadeon Vega 11 Graphics\n\nNo Monitor:\nNo Monitor\n\nNone:\nOptical Drive\n\nEthernet LAN:\nNetworking\n\n6 x USB 3.0:\nPorts\n\n1 x Type-C:\nPorts\n\n1 x Headphone/Microphone combo port:\nPorts\n\n1 x LAN Port:\nPorts\n\n2 x Display Port:\nPorts\n\nWindows 11 Pro 64 Bit:\nOperating System\n\nWhat's in the box?\nHP EliteDesk 705 G4\nPower Unit & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 3800.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g42.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk705g41.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/ryzen-amd-hp-400-g4-1048-x-1048-px.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hp-800-g3-mini.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/ssss.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
-    {
-        id: 68,
-        handle: "refurbished-lenovo-thinkcentre-m900-mini-pc-i5-6th-gen-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - LENOVO THINKCENTRE M900 MINI PC - I5 6TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The Lenovo ThinkCentre M900 is a compact and efficient mini PC that delivers solid everyday performance for home and office use. Perfect for general productivity, web browsing, and business applications, its space-saving design fits easily into any workspace.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nLenovo\nMODEL:\nThinkCentre M900\nFORM FACTOR:\nMini PC\nCPU:\nIntel® Core™ i5-6400T\nSPEED:\n2.20GHz\nCORES – THREADS:\n4 Cores – 4 Threads\nRAM:\n8GB DDR4\nSSD:\n256GB Solid-State Drive\nGPU:\nIntel® HD Graphics 530\nDISPLAY:\nNo Monitor\nOPTICAL DRIVE:\nNone\nNETWORKING:\nEthernet LAN\nPORTS:\n6 x USB 3.0\n2 x DisplayPorts\n1 x LAN Port\n1 x Headphone/Microphone combo port\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M900 Mini PC\nPower Unit & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 3200.00,
-        images: {
-            "REFURBISHED - LENOVO THINKCENTRE M900 MINI PC - I5 6TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/frontflat.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentrem70-910front2-1.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentrem900refurbishedminipc.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/rear.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "out"
-    },
-
+    
+    
+    
+    
     {
         id: 67,
         handle: "refurbished-mecer-jupiter-h410-mini-pc-i3-10th-gen-8gb-ddr4-128gb-ssd-computer",
@@ -979,24 +386,7 @@ const products = [
         category: "Mini PCs"
     },
 
-    {
-        id: 65,
-        handle: "refurbished-lenovo-thinkcentre-m910q-mini-pc-i5-6th-gen-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - LENOVO THINKCENTRE M910Q MINI PC - I5 6TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The Lenovo ThinkCentre M910q Tiny is a compact, business-class desktop PC designed for office environments, home offices, and space-saving workstations. Its ultra-compact design fits easily onto a desk or behind a monitor, while delivering reliable performance for everyday business applications, multitasking, web browsing, and general productivity.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M910Q\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nIntel® Core™ i5-6400T\n\nPROCESSOR SPEED:\n2.20GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 4 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n256GB Solid-State Drive\n\nGRAPHICS:\nIntel® HD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n2 x Display Ports\n1 x LAN Port\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M910Q\nPower Unit & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 3650.00,
-        images: {
-            "REFURBISHED - LENOVO THINKCENTRE M910Q MINI PC - I5 6TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/frontflat.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentrem70-910front2-1.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/mldkt96023-1.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
+    
     {
         id: 64,
         handle: "refurbished-hp-elitedesk-800-g4-mini-pc-i5-8th-gen-8gb-ddr4-256gb-nvme-computer",
@@ -1052,64 +442,9 @@ const products = [
         category: "Mini PCs"
     },
 
-    {
-        id: 59,
-        handle: "refurbished-hp-elitedesk-800-g4-mini-pc-i5-8th-gen-8gb-ddr4-256gb-nvme-hp-le2202-lcd-computer-set-2",
-        title: "REFURBISHED - HP ELITEDESK 800 G4 MINI PC - I5 8TH GEN - 8GB DDR4 - 256GB NVME - HP - LE2202 - LCD - COMPUTER SET",
-        description: "The HP EliteDesk 800 G4 Mini PC is a compact, business-class desktop computer designed for reliable everyday performance in office and home environments. Its space-saving design makes it ideal for small workspaces, reception areas, and professional office setups. Suitable for administrative tasks, web browsing, email, and business applications, it delivers practical performance in a compact form factor.\n\nCONDITION/GRADE: REFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 800 G4\n\nFORM FACTOR:\nMini PC\n\nCPU:\nIntel® Core™ i5-8400\n\nGPU:\nIntel® HD Graphics 630\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB NVMe\n\nPORTS:\n6 x USB 3.0\n1 x Headphone/Microphone combo port\n1 x RJ-45\n1 x DisplayPorts\n\nCONNECTIVITY:\nEthernet LAN\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY:\nScreen Size: 22 inch\nContrast Ratio: 1,000:1\nImage Brightness: 250 cd/m²\nColor Support: 16.7 Million Colors\n1 x VGA\n\nBOX CONTENTS:\nWhat's in the box?\nHP EliteDesk 800 G4 Mini PC\n22 Inch Screen\nDual Power Cable OR 2 X Single Power Cables\n1 x Diplay Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
-        price: 5500.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 800 G4 MINI PC - I5 8TH GEN - 8GB DDR4 - 256GB NVME - HP - LE2202 - LCD - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/6666.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g3minipcrefurbished1-e2cf4c.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/55566.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g3minipcrefurbished2.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
-    {
-        id: 58,
-        handle: "refurbished-lenovo-thinkcentre-tio22d-m720q-i5-9th-gen-16gb-ddr4-256gb-nvme-22inch-all-in-one",
-        title: "REFURBISHED - LENOVO THINKCENTRE TIO22D + M720Q - I5 9TH GEN - 16GB DDR4 - 256GB NVME - 22INCH - ALL IN ONE",
-        description: "This refurbished Lenovo ThinkCentre all-in-one desktop combines a 22-inch display with a powerful compact PC, perfect for home offices and business setups. Featuring an Intel Core i5 processor, 16GB of DDR4 memory, and a 256GB NVMe SSD, this system delivers reliable performance while saving valuable desk space.\n\nCONDITION/GRADE:\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M720Q\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nIntel® Core™ i5-9400T\n\nPROCESSOR SPEED:\n1.80GHz\n\nPROCESSOR CORES – THREADS:\n6 Cores – 6 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB NVMe Solid-State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 630\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n3 x USB 3.0\n1 x DisplayPort\n1 x VGA\n1 x LAN Port\n1 x Headphone/Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\nLenovo ThinkCentre Tiny-in-One (TIO) 22\nDisplay diagonal: 60,5 cm (22)\nDisplay type: LED\nDisplay resolution: 1920 x 1080 pixels\nNative aspect ratio: 16:9\nContrast ratio (typical): 1000:1\nDisplay brightness: 250 cd/m²\n\nBOX CONTENTS:\nWhat's in the box?\nLenovo ThinkCentre M720Q Mini Pc\nLenovo ThinkCentre Tiny-in-One (TIO) TIO22D\nPower unit & cable\n1 x FREE Wired Keyboard \n1 x FREE Wired Mouse \n\nWARRANTY:\nWARRANTY:\n12 Months",
-        price: 6950.00,
-        images: {
-            "REFURBISHED - LENOVO THINKCENTRE TIO22D + M720Q - I5 9TH GEN - 16GB DDR4 - 256GB NVME - 22INCH - ALL IN ONE": "https://localtechza.co.za/images/Mini%20PCs/lenovoti022drefurbishedm900-2.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/desk-m720q-tiny-a003-1-1.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/lenovoti022drefurbishedm9001.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/lenovoti022drefurbishedm900.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentrem720qi58thgenminicomputerrefurbished-1.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/lenovom720q.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
-    {
-        id: 34,
-        handle: "refurbished-lenovo-thinkcentre-m80s-gen-3-sff-i5-12th-gen-16gb-ddr5-256gb-ssd-computer",
-        title: "REFURBISHED - LENOVO THINKCENTRE M80S GEN 3 SFF - I5 12TH GEN - 16GB DDR5 - 256GB SSD - COMPUTER",
-        description: "The Lenovo ThinkCentre M80s Gen 3 is a compact, modern enterprise desktop that delivers solid performance for daily productivity and multitasking. With its small form factor design and reliable Intel processor, it's a dependable choice for home offices and professional setups.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nLenovo\n\nMODEL:\nThinkCentre M80s Gen 3\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-12400\n18 MB Intel® Smart Cache\nBase Frequency: 2.50GHz\nMax Turbo Frequency: 4.40GHz\n6 Cores\n12 Threads\n\nRAM:\n16GB DDR5\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 730\n\nDISPLAY:\nNo Monitor\n\nNETWORKING:\nEthernet LAN\nWi-Fi\nCabling technology - 10/100/1000Base-T(X)\n\nPORTS:\n2 x USB 2.0\n6 x USB 3.0\n1 x LAN Port\n1 x Headphone/Microphone combo port\n2 x Display Port\n1 x HDMI\n1 x Type-C\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M80s Gen 3\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 9950.00,
-        images: {
-            "REFURBISHED - LENOVO THINKCENTRE M80S GEN 3 SFF - I5 12TH GEN - 16GB DDR5 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem80i510th.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem801.webp",
-            "https://localtechza.co.za/images/Desktop%20PCs/lenovothinkcentrem80sgen3.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
+    
+    
+    
     {
         id: 33,
         handle: "refurbished-dell-optiplex-5000-sff-i5-12th-gen-16gb-ddr4-256gb-nvme-computer",
@@ -1128,24 +463,7 @@ const products = [
         category: "Mini PCs"
     },
 
-    {
-        id: 32,
-        handle: "dell-optiplex-3090-mini-tower-refurbished-grade-good-condition-used",
-        title: "Dell OptiPlex 3090 Mini Tower REFURBISHED GRADE: Good condition used",
-        description: "The Dell OptiPlex 3090 Mini Tower is a reliable business-class desktop built for everyday productivity and office tasks. Powered by Intel 10th Gen processors, it delivers dependable performance in a compact tower design that fits neatly under any desk.\n\nCONDITION/GRADE:\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 3090\n\nFORM FACTOR:\nMini Tower\n\nPROCESSOR:\nIntel® Core™ i5-10505\n\nPROCESSOR SPEED:\n3.30GHz\n\nPROCESSOR CORES – THREADS:\n6 Cores – 12 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 630\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\nHeadphone/Microphone combo port\n1 x LAN Port\n1 x DisplayPort\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Optiplex 3090\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 8250.00,
-        images: {
-            "Dell OptiPlex 3090 Mini Tower REFURBISHED GRADE: Good condition used": "https://localtechza.co.za/images/Mini%20PCs/delloptiplex3090mt1.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/delloptiplex3090mt.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/delloptiplex3090mt2.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
+    
     {
         id: 31,
         handle: "refurbished-hp-elitedesk-800-g6-sff-i5-10th-gen-8gb-ddr4-256gb-nvme-computer",
@@ -1216,24 +534,7 @@ const products = [
         category: "Mini PCs"
     },
 
-    {
-        id: 27,
-        handle: "refurbished-hp-prodesk-400-g6-sff-i5-9th-gen-16gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - HP PRODESK 400 G6 SFF - I5 9TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER",
-        description: "Small form factor desktops are the smart choice for home offices and compact workspaces. This refurbished HP ProDesk 400 G6 delivers reliable performance for everyday productivity, office tasks, and home use, making it an excellent value addition to any setup.\n\nCONDITION/GRADE:\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nProDesk 400 G6\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-9400T\n\nPROCESSOR SPEED:\n1.80GHz\n\nPROCESSOR CORES – THREADS:\n6 Cores – 6 Threads\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\n1 x Headphone/Microphone combo port\n1 x VGA\n1 x LAN Port\n1 x DisplayPorts\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ProDesk 400 G6\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 5950.00,
-        images: {
-            "REFURBISHED - HP PRODESK 400 G6 SFF - I5 9TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/76732177-7561750855.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/76732176-4017448670.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpprodesk400g5sffrefurbisheddesktop.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
+    
     {
         id: 26,
         handle: "refurbished-dell-optiplex-xe3-sff-i7-8th-gen-8gb-ddr4-256gb-nvme-computer",
@@ -1252,24 +553,7 @@ const products = [
         category: "Desktop PCs"
     },
 
-    {
-        id: 25,
-        handle: "refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - HP ELITEDESK 800 G5 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "A refurbished HP EliteDesk 800 G5 Small Form Factor desktop delivers the performance and reliability you need for everyday business tasks. Powered by an Intel Core i5 processor and equipped with 8GB of RAM and a 256GB SSD, this compact PC is perfect for office work, home use, or as a capable entry-level workstation. \n\nCONDITION/GRADE: \n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS: \n\nBRAND: \n\nHP\n\nMODEL: \n\nEliteDesk 800 G5\n\nFORM FACTOR: \n\nSmall Form Factor\n\nPROCESSOR: \n\nIntel® Core™ i5-9400\n\nPROCESSOR SPEED: \n\n2.90GHz\n\nPROCESSOR CORES – THREADS: \n\n6 Cores – 6 Threads\n\nMEMORY: \n\n8GB DDR4\n\nSTORAGE: \n\n256GB Solid State Drive\n\nGRAPHICS: \n\nIntel® UHD Graphics 630\n\nDISPLAY: \n\nNo Monitor\n\nNETWORKING: \n\nEthernet LAN\n\nPORTS: \n\n4 x USB 2.0\n\n6 x USB 3.2\n\n1 x Headphone/Microphone combo port\n\n1 x LAN Port\n\n1 x VGA\n\n2 x DisplayPorts\n\n1 x Type-C\n\nOPERATING SYSTEM: \n\nWindows 11 Pro 64 Bit\n\nBOX CONTENTS: \n\nWhat's in the box?\n\nHP EliteDesk 800 G5\n\nPower Cable\n\nWARRANTY: \n\n12 Months",
-        price: 5500.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 800 G5 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/hpprodesk400g5sffrefurbisheddesktop.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hp-prodesk-400-g4-sff-ohne-opt-laufwerk-2.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/76732176-4017448670.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/76732177-7561750855.webp"
-        ],
-        options: [],
-        category: "Mini PCs"
-    },
-
+    
     {
         id: 24,
         handle: "refurbished-hp-prodesk-400-g6-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer",
@@ -1305,24 +589,7 @@ const products = [
         category: "Mini PCs",
     },
 
-    {
-        id: 19,
-        handle: "refurbished-dell-optiplex-3050-mini-tower-i5-7th-gen-8gb-ddr4-256gb-ssd-computer",
-        title: "REFURBISHED - DELL OPTIPLEX 3050 MINI TOWER - I5 7TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The Dell OptiPlex 3050 Mini Tower is a reliable business-class desktop computer designed for office environments and everyday productivity. Powered by a 7th Generation Intel Core processor, it offers practical performance, upgrade flexibility and a durable tower design.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nDell\nMODEL:\nOptiPlex 3050\nFORM FACTOR:\nMicro Tower\nCPU:\nIntel® Core™ i5-7400\nRAM:\n8GB DDR4\nSSD:\n256GB\nGPU:\nIntel® HD Graphics 530\nCONNECTIVITY:\nEthernet LAN\n10/100/1000Base-T(X)\nPORTS:\n2 x Front USB 2.0\n2 x Rear USB 2.0\n2 x Front USB 3.0\n2 x Rear USB 3.0\n1 x LAN Port\n1 x Display Port\n1 x HDMI\nAudio Line-out\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell OptiPlex 3050\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 4250.00,
-        images: {
-            "REFURBISHED - DELL OPTIPLEX 3050 MINI TOWER - I5 7TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/3050.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/resized.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/delloptiplex3050refurbisheddesktop.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "out"
-    },
-
+    
     {
         id: 17,
         handle: "refurbished-hp-prodesk-600-g3-mini-pc-i5-7th-gen-8gb-ddr4-256gb-ssd-computer",
@@ -1341,26 +608,7 @@ const products = [
         category: "Mini PCs"
     },
 
-    {
-        id: 10,
-        handle: "refurbished-hp-elitedesk-800-g4-mini-pc-i5-8th-gen-8gb-ddr4-256gb-nvme-hp-le2202-lcd-computer-set",
-        title: "REFURBISHED - HP ELITEDESK 800 G4 MINI PC - I5 8TH GEN - 8GB DDR4 - 256GB NVME - HP - LE2202 - LCD - COMPUTER SET",
-        description: "A reliable and compact solution for your everyday computing needs. This refurbished HP EliteDesk 800 G4 Mini PC delivers efficient performance for office tasks, web browsing, and multimedia use. Its space-saving design makes it a versatile addition to any desk or entertainment setup, perfect for users seeking dependable performance in a small footprint.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nHP\n\nMODEL:\nEliteDesk 800 G4\n\nFORM FACTOR:\nMini PC\n\nCPU:\nIntel® Core™ i5-8400\n\nCPU SPEED:\n2.80GHz\n\nCORES – THREADS:\n6 Cores – 6 Threads\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB NVMe Solid State Drive\n\nGPU:\nIntel® HD Graphics 630\n\nOPTICAL DRIVE:\nNone\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Headphone/Microphone combo port\n1 x RJ-45\n1 x DisplayPorts\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\n\nDISPLAY:\nHP LE2202\nScreen Size: 22 inch\nContrast Ratio: 1,000:1\nImage Brightness: 250 cd/m²\nColor Support: 16.7 Million Colors\n1 x VGA\n\nWhat's in the box?\n\nHP EliteDesk 800 G4 Mini PC\n22 Inch Screen\nDual Power Cable OR 2 X Single Power Cables\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
-        price: 5500.00,
-        images: {
-            "REFURBISHED - HP ELITEDESK 800 G4 MINI PC - I5 8TH GEN - 8GB DDR4 - 256GB NVME - HP - LE2202 - LCD - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/6666.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g3minipcrefurbished1-e2cf4c.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g3minipcrefurbished1.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk800g3minipcrefurbished2.webp",
-            "https://localtechza.co.za/images/Mini%20PCs/55566.webp"
-        ],
-        options: [],
-        category: "Mini PCs",
-        status: "draft"
-    },
-
+    
     
     
     
@@ -1368,26 +616,7 @@ const products = [
     // =====================
     // Monitors
     // =====================
-    {
-        id: 86,
-        handle: "dell-se2426h-24inch-fhd-led-144hz-computer-monitor-new",
-        title: "DELL SE2426H - 24INCH - FHD - LED - 144HZ - COMPUTER MONITOR - NEW",
-        description: "Elevate your setup with the Dell SE2426H 24-inch monitor. Featuring Full HD resolution and a smooth 144Hz refresh rate, this LED display delivers crisp visuals and fluid motion for work or play. Its slim bezel and anti-glare screen make it a great addition to any home office or everyday computing space.\n\nCONDITION/GRADE: NEW\n\nSPECIFICATIONS:\nBRAND:\nDELL\n\nMODEL:\nSE2426H\n\nDISPLAY SIZE:\n24-inch\n\nRESOLUTION:\nFull HD (1920 × 1080)\n\nPANEL TYPE:\nIPS LED\n\nREFRESH RATE:\n144Hz\n\nRESPONSE TIME:\n1ms MPRT\n\nASPECT RATIO:\n16:9\n\nBRIGHTNESS:\n300 cd/m²\n\nCONTRAST RATIO:\n1000:1\n\nVIEWING ANGLES:\n178° horizontal / 178° vertical\n\nCOLOUR SUPPORT:\n16.7 million colours\n\nADAPTIVE SYNC:\nAMD FreeSync\n\nSCREEN SURFACE:\nAnti-glare\n\nCONNECTIVITY:\n2 × HDMI 1.4\n\nVESA MOUNTING:\n100 × 100 mm\n\nSTAND ADJUSTMENTS:\nTilt (-5° to +21°)\n\nCOLOUR:\nBlack\n\nBOX CONTENTS:\nWhat's in the box?\nDell SE2426H\nPower cable\nHDMI Cable\n\nWARRANTY:\n12 Months",
-        price: 2950.00,
-        images: {
-            "DELL SE2426H - 24INCH - FHD - LED - 144HZ - COMPUTER MONITOR - NEW": "https://localtechza.co.za/images/Monitors/dellse2426h11.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Monitors/dell24-inchmonitorproductshot6.webp",
-            "https://localtechza.co.za/images/Monitors/dellse2426h24.webp",
-            "https://localtechza.co.za/images/Monitors/dellse2h33.webp",
-            "https://localtechza.co.za/images/Monitors/dellse2426h42.webp"
-        ],
-        options: [],
-        category: "Monitors",
-        status: "out"
-    },
-
+    
     {
         id: 85,
         handle: "dell-se2726h-27inch-fhd-led-144hz-computer-monitor-new",
@@ -1481,60 +710,9 @@ const products = [
         category: "Monitors"
     },
 
-    {
-        id: 3,
-        handle: "refurbished-lg-23mp57hq-23inch-hd-computer-monitor",
-        title: "REFURBISHED - LG 23MP57HQ - 23INCH - HD - COMPUTER MONITOR",
-        description: "The LG 23MP57HQ 23\" Full HD IPS monitor, a reliable refurbished desktop PC display that delivers crisp visuals and vibrant colour. Its IPS panel ensures accurate colours and wide viewing angles, making it perfect for office productivity, web browsing, multimedia, and everyday computing. Enjoy a slim, modern design with Full HD 1920 × 1080 resolution for consistent, high-quality performance.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLG\n\nMODEL:\n23MP57HQ\n\nSCREEN SIZE:\n23\"\n\nCONTRAST RATIO:\n1000: 1\n\nBRIGHTNESS:\n200 cd/m²\n\nCOLOR SUPPORT:\n16.7 Million Colors\n\nVGA CONNECTOR:\n1\n\nHDMI CONNECTOR:\n1\n\n\nWhat's in the box?\nLG 23MP57HQ\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 1900.00,
-        images: {
-            "REFURBISHED - LG 23MP57HQ - 23INCH - HD - COMPUTER MONITOR": "https://localtechza.co.za/images/Monitors/81akg-tvz5l-ac-uf1000-1000-ql80-dpweblab.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Monitors/23mp55hq-23.webp",
-            "https://localtechza.co.za/images/Monitors/hp23mp55hq1.webp"
-        ],
-        options: [],
-        category: "Monitors",
-        status: "draft"
-    },
-
-    {
-        id: 2,
-        handle: "refurbished-lg-22mp57hq-22inch-hd-computer-monitor",
-        title: "REFURBISHED - LG 22MP57HQ - 22INCH - HD - COMPUTER MONITOR",
-        description: "The LG 22MP57HQ 22-inch Full HD IPS monitor, perfect for anyone seeking crisp visuals and vibrant colour in a compact design. This refurbished desktop monitor delivers sharp imagery and wide viewing angles, making it ideal for office productivity, web browsing, and everyday computing tasks.\n\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nLG\n\nMODEL:\n22MP57HQ\n\nSCREEN SIZE:\n22\"\n\nCONTRAST RATIO:\n1000: 1\n\nBRIGHTNESS:\n200 cd/m²\n\nCOLOR SUPPORT:\n16.7 Million Colors\n\nVGA CONNECTOR:\n1\n\nHDMI CONNECTOR:\n1\n\n\nWhat's in the box?\n\nLG 22MP57HQ\nPower Cable\n\nWARRANTY:\n12 Months",
-        price: 1750.00,
-        images: {
-            "REFURBISHED - LG 22MP57HQ - 22INCH - HD - COMPUTER MONITOR": "https://localtechza.co.za/images/Monitors/81akg-tvz5l-ac-uf1000-1000-ql80-dpweblab.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Monitors/23mp55hq-23.webp",
-            "https://localtechza.co.za/images/Monitors/hp23mp55hq1.webp"
-        ],
-        options: [],
-        category: "Monitors",
-        status: "draft"
-    },
-
-    {
-        id: 1,
-        handle: "refurbished-samsung-s22f350fha-21-5inch-led-computer-monitor",
-        title: "REFURBISHED - SAMSUNG S22F350FHA - 21.5INCH - LED - COMPUTER MONITOR",
-        description: "Find a reliable display for your home or office setup with this refurbished Samsung monitor. This 21.5-inch LED panel delivers crisp Full HD visuals and connects easily to most computers, making it a practical choice for everyday computing tasks. \n\nCONDITION/GRADE: \nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS: \nBRAND: \nSAMSUNG\n\nMODEL: \nS22F350FHA\n\nPANEL SIZE: \n21.5\"\n\nPANEL TYPE: \nTN\n\nASPECT RATIO: \n16:9\n\nNATIVE RESOLUTION: \n1920 x 1080\n\nBRIGHTNESS: \n250 cd/m²\n\nRESPONSE TIME: \n5 ms\n\nCOLOUR SUPPORT: \n16.7 million colours\n\nINPUT CONNECTORS: \nVGA\nHDMI\n\nBLU TYPE: \nLED\n\nBOX CONTENTS: \nWhat's in the box?\nSamsung Monitor 21.5inch\nPower cable unit\nVGA Cable\n\nWARRANTY: \n12 Months",
-        price: 1750.00,
-        images: {
-            "REFURBISHED - SAMSUNG S22F350FHA - 21.5INCH - LED - COMPUTER MONITOR": "https://localtechza.co.za/images/Monitors/samsung19inchmonitorrefurbished.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/Monitors/samsung19inchmonitorrefurbished2.webp",
-            "https://localtechza.co.za/images/Monitors/samsung19inchmonitorrefurbished1.webp"
-        ],
-        options: [],
-        category: "Monitors",
-        status: "draft"
-    },
-
+    
+    
+    
     
     
     
@@ -1790,7 +968,7 @@ const products = [
         ],
         options: [],
         category: "PC Accessories",
-        status: "out"
+        status: "draft"
     },
 
     {
@@ -1853,45 +1031,8 @@ const products = [
     },
 
     
-    {
-        id: 75,
-        handle: "refurbished-dell-wd19s-180w-thunderbolt-docking-station-usb-c-dell-accessories",
-        title: "REFURBISHED - DELL WD19S - 180W - THUNDERBOLT DOCKING STATION - USB-C - DELL - ACCESSORIES",
-        description: "Upgrade your laptop setup with this powerful docking station. Perfect for expanding your workspace with multiple displays and peripherals, the DELL WD19S delivers reliable performance and versatile connectivity for both home and office use. Whether you're connecting external monitors or adding USB devices, this refurbished docking station offers excellent value and functionality.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nBRAND:\nDell\n\nMODEL:\nWD19S\n\nINTERFACES:\n2 x Display Ports\n1 x HDMI\n1 x USB-C 3.2 Gen 2/Display Port\n1 x USB-C 3.2 Gen\n1 x Network Gigabit Ethernet - LAN Port\n3 x USB 3.\n\nVIDEO RESOLUTION:\nUp to 4K - 60 Hz (Dual Displays)\nUp to QHD - 60 Hz (Three Displays)\n2560 x 1440 - 60 Hz\n\nWhat's in the box?\nDell WD19s Docking Station\nDell 180 Watt Charger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 1850.00,
-        images: {
-            "REFURBISHED - DELL WD19S - 180W - THUNDERBOLT DOCKING STATION - USB-C - DELL - ACCESSORIES": "https://localtechza.co.za/images/PC%20Accessories/5e32f53632.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/PC%20Accessories/f390a91f96a5e50b1a13f236362820567424806d-1.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/refurbished-dell-wd19s.webp"
-        ],
-        options: [],
-        category: "PC Accessories",
-        status: "out"
-    },
-
-    {
-        id: 74,
-        handle: "refurbished-5-x-dell-wd19s-180w-thunderbolt-docking-station-usb-c-dell-accessories",
-        title: "REFURBISHED - 5 X DELL WD19S - 180W - THUNDERBOLT DOCKING STATION - USB-C - DELL - ACCESSORIES",
-        description: "The Dell WD19S 180W Thunderbolt Docking Station, a reliable solution for expanding your laptop's connectivity and display options. This refurbished docking station is perfect for users needing multiple monitor setups and enhanced peripheral support. With its robust 180W power delivery and extensive port selection, it's an ideal choice for home offices or professional workspaces looking to upgrade their setup efficiently.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\n\nMAKE:\nDell\n\nMODEL:\nWD19S\n\nINTERFACES:\n2 x Display Ports\n1 x HDMI\n1 x USB-C 3.2 Gen 2/Display Port\n1 x USB-C 3.2 Gen\n1 x Network Gigabit Ethernet - LAN Port\n3 x USB 3.\n\nVIDEO RESOLUTION:\nUp to 4K - 60 Hz (Dual Displays)\nUp to QHD - 60 Hz (Three Displays)\n2560 x 1440 - 60 Hz\n\nWhat's in the box?\n5 x Dell WD19s Docking Station\n5 x Dell 180 Watt Charger & Power Cable\n\nWARRANTY:\n12 Months",
-        price: 6000.00,
-        images: {
-            "REFURBISHED - 5 X DELL WD19S - 180W - THUNDERBOLT DOCKING STATION - USB-C - DELL - ACCESSORIES": "https://localtechza.co.za/images/PC%20Accessories/dell-wd19s-docking-station-2.webp"
-        },
-        allImages: [
-            "https://localtechza.co.za/images/PC%20Accessories/5e32f53632.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/refurbished-dell-wd19s.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/f390a91f96a5e50b1a13f236362820567424806d-1.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/fa5afa7ace.webp",
-            "https://localtechza.co.za/images/PC%20Accessories/20200302-195146-75232-1584125278-1280-1280-30604.webp"
-        ],
-        options: [],
-        category: "PC Accessories",
-        status: "draft"
-    },
-
+    
+    
     
     
     // =====================
