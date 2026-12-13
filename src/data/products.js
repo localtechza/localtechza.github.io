@@ -1405,6 +1405,40 @@ const products = [
     // Security Tech
     // =====================
     {
+        id: 158,
+        handle: "4-lens-wifi-surveillance-security-tracking-cam",
+        title: "4 Lens WiFi Surveillance Security Tracking Cam",
+        description: "Enhance your home or business security with this advanced 4-lens WiFi surveillance camera. Featuring 20MP resolution across four lenses, it provides comprehensive monitoring of multiple areas simultaneously. Ideal for those seeking remote PTZ control, human body and motion detection, and automatic tracking capabilities. With support for both local TF card and cloud storage options, along with infrared colour night vision and IP66 weatherproofing, this camera ensures reliable performance in any environment.\n\nSPECIFICATIONS:\nBRAND:\n4 Lens WiFi Surveillance Security Tracking Cam\n\nMODEL:\n\nRESOLUTION:\n20MP\n\nWIFI:\n2.4GHz\n\nAPP:\nFFVideo\n\nCAMERA CONFIGURATION:\nFour lens cameras simultaneously monitor four areas and display four images on a mobile application.\n\nPTZ CONTROL:\nRemote PTZ control\n\nAUDIO:\nBidirectional audio\n\nDETECTION:\nHuman body/motion detection\n\nTRACKING:\nAutomatic tracking\n\nSTORAGE:\nLocal storage (TF card) and cloud storage\n\nNIGHT VISION:\nInfrared/color night vision\n\nWEATHERPROOFING:\nIP66 dustproof and waterproof\n\nCAMERA LINKAGE:\nCamera linkage, looking in any direction\n\nNETWORK:\nSupports RJ45 wired network",
+        price: 1699.00,
+        images: {
+            "4 Lens WiFi Surveillance Security Tracking Cam": "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-wifi-surveillance-security-tracking-cam-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-wifi-surveillance-security-tracking-cam-2.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-wifi-surveillance-security-tracking-cam-3.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-wifi-surveillance-security-tracking-cam-4.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-wifi-surveillance-security-tracking-cam-5.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-wifi-surveillance-security-tracking-cam-6.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
+        id: 157,
+        handle: "4-lens-solar-powered-security-camera-wifi",
+        title: "4 Lens Solar Powered Security Camera (WiFi)",
+        description: "Enhance your home or business security with this advanced solar powered security camera. Designed for comprehensive surveillance, it features a 4 lens system that provides wide-angle and detailed views, capturing everything in stunning 2560*1440P resolution. Ideal for those seeking a reliable, wire-free security solution, this camera offers smart motion detection and full colour night vision to keep your property safe day and night.\n\n- Model: 4 Lens Solar Powered Security Camera\n- Resolution: 2560*1440P\n- Network Connectivity: WiFi\n- Night Vision: Full colour night vision with white LED illuminator up to 10 meters\n- Motion Detection: Dual induction detection system with PIR technology, detects motion up to 12 meters away\n- Rotation: 355° horizontal and 90° vertical rotation\n- Weatherproof Rating: IP66 waterproof rating, operates in temperatures -30°C to +50°C\n- Solar Power: 8W solar panel and built-in 8000mAh battery for continuous operation\n- Power Consumption: 5mA in standby mode\n- Audio: Two-way audio support\n- Points Of Interest: 4 fixed-focus lenses (80° wide-angle and detailed views)\n\nAPP: V380\n3 PTZ Auto rotate + 1 Static\nAuto tracking\nTwo-ways audio\nSolar power",
+        price: 1369.00,
+        images: {
+            "4 Lens Solar Powered Security Camera (WiFi)": "https://localtechza.co.za/images/DIY-Security%28A%29/4-lens-solar-powered-security-camera-wifi-1.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
         id: 114,
         handle: "wifi-outdoor-security-camera-v380-pro-app",
         title: "WIFI Outdoor Security Camera (V380 Pro App)",
@@ -1650,6 +1684,41 @@ const products = [
     // =====================
     // Mobile Tech
     // =====================
+    {
+        id: 155,
+        handle: "waterproof-smartphone-pouch-universal-compatibility-snap-and-lock-seal-clear-window-lanyard-included",
+        title: "Waterproof Smartphone Pouch Universal Compatibility Snap and Lock Seal Clear Window Lanyard Included",
+        description: "Protect your phone and essentials during your next beach or pool adventure with this waterproof smartphone pouch. Designed for universal compatibility, it lets you operate your device underwater while keeping it completely dry. The clear window ensures crisp photos and easy messaging, making it the perfect accessory for kayaking, surfing, or simply relaxing by the water.\n\n- Type: Smartphone Pouch\n- Material: Waterproof\n- Seal Type: Snap and lock\n- Window: Clear\n- Compatibility: Universal compatibility with most latest smartphones\n- Features: - Snap and lock seal prevents water entry - Clear window for photos and messaging - Keeps dirt and scratches off your device - Includes lanyard for secure carrying",
+        price: 50.99,
+        images: {
+            "Waterproof Smartphone Pouch Universal Compatibility Snap and Lock Seal Clear Window Lanyard Included": "https://localtechza.co.za/images/Mobile-Tech%28A%29/waterproof-smartphone-pouch-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/waterproof-smartphone-pouch-2.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/waterproof-smartphone-pouch-3.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/waterproof-smartphone-pouch-4.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/waterproof-smartphone-pouch-5.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 153,
+        handle: "usb-travel-charger-2-port-1m-iphone",
+        title: "USB Travel Charger (2 Port)(1m)(iPhone)",
+        description: "This compact USB travel charger is perfect for keeping your devices powered on the go. With two ports and a 1-metre cable, you can charge your iPhone and another device simultaneously, making it an essential accessory for home, office, or travel.\n\n- Model: Travel Charger\n- Output: 5V/2.4A (Max)\n- Wide Voltage: 100V-240V",
+        price: 199.99,
+        images: {
+            "USB Travel Charger (2 Port)(1m)(iPhone)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/usb-travel-charger-2-port-1m-iphone-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/usb-travel-charger-2-port-1m-iphone-2.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
     
     
     {
@@ -1984,6 +2053,37 @@ const products = [
     // =====================
     // Creator Tech
     // =====================
+    {
+        id: 156,
+        handle: "k15-three-in-one-wireless-lapel-microphone-triple-connector-receiver-type-c-lightning-3-5mm-jack-universal-wireless-mic-system-compatible-iphone-android-camera",
+        title: "K15 Three-In-One Wireless Lapel Microphone Triple-Connector Receiver Type-C Lightning 3.5mm Jack Universal Wireless Mic System Compatible iPhone Android Camera",
+        description: "The K15 Three-In-One Wireless Lapel Microphone is the ultimate all-in-one audio solution for creators who need flexibility and crystal-clear sound. This universal wireless mic system works seamlessly with iPhones, Android phones, and cameras, delivering professional audio without the need for adapters or complicated setups. With triple-connector receivers and dual-microphone support, it is perfectly suited for interviews, tutorials, vlogging, and live streaming on platforms like YouTube and TikTok. The plug-and-play convenience and real-time audio sync make it an essential tool for anyone looking to elevate their content creation game.\n\n- Model: K15 Three-In-One Wireless Lapel Microphone\n- Receiver Type: Triple-Connector Receiver (Type-C, Lightning, and 3.5mm jack)\n- Connectivity: Wireless\n- Transmission Range: Up to 20 meters\n- Wireless Technology: 2.4GHz\n- Dual Microphones: Yes\n- Battery Life: Up to 6 hours\n- Charging: USB-C charging cable\n- Noise Reduction: Smart noise reduction\n- Audio Sync: Real-time audio sync\n- Weight: Lightweight\n- Travel Friendly: Compact and easy to carry\n- Use Cases: YouTube, TikTok, interviews, live streaming, online teaching, meetings\n\nWhat's in the box?:\nK15 Three-In-One Wireless Lapel Microphone\nReceiver unit\nDual clip-on microphones\nUSB-C charging cable",
+        price: 199.99,
+        images: {
+            "K15 Three-In-One Wireless Lapel Microphone Triple-Connector Receiver Type-C Lightning 3.5mm Jack Universal Wireless Mic System Compatible iPhone Android Camera": "https://localtechza.co.za/images/Creator-Tech%28A%29/3in1-wireless-lapel-mobile-phones-microphone-1.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Creator Tech"
+    },
+
+    {
+        id: 154,
+        handle: "v8s-live-broadcast-equipment-microphone-for-live-streaming-lgt240-full-set-mobile-phone-computer-recording-f998",
+        title: "V8S Live Broadcast Equipment Microphone for Live Streaming LGT240 Full Set Mobile Phone Computer Recording F998",
+        description: "Enhance your audio setup with this versatile V8S live broadcast microphone set, designed for seamless streaming and recording. Perfect for creators who need a reliable condenser microphone and sound card combination that works with both mobile phones and computers, ensuring clear and professional sound every time.\n\n- Model: LGT240\n- Microphone Type: Microphone for Live Streaming\n- Applicable Audience: Live Broadcast Crowd\n- Yes Wireless: Yes\n- Pointing Feature: Cardioid Pointing\n- After-Sales Service: Shop Three Packs\n- Color: LGT240+V8, LGT240, LGT240+V8S, LGT240+F998, LGT240 Cantilever Bracket Set, LGT240 Cantilever Bracket Set (Shock Mount Upgrade), LGT240+V8 (Shock Mount Upgrade), LGT240+V8S (Shock Mount Upgrade), LGT240+F998 (Shock Mount Upgrade), LGT240+V98 (Shock Mount Upgrade), LGT240+V8S Triple Fader (Shock Mount Upgrade), LGT240+M8 (Shock Mount Upgrade), LGT240+x50 (Shock Mount Upgrade)\n- Signal-To-Noise Ratio: ≥70db\n- Frequency Response Range: 20Hz-20KHz\n- Rated Power: 5\n- Rated Voltage: 5\n- Radio: Capacitor\n- Built-In Battery: No battery",
+        price: 650.99,
+        images: {
+            "V8S Live Broadcast Equipment Microphone for Live Streaming LGT240 Full Set Mobile Phone Computer Recording F998": "https://localtechza.co.za/images/Creator-Tech%28A%29/v8s-live-broadcast-equipment-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/v8s-live-broadcast-equipment-2.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/v8s-live-broadcast-equipment-3.webp"
+        ],
+        options: [],
+        category: "Creator Tech"
+    },
+
     
     {
         id: 143,
