@@ -1651,6 +1651,56 @@ const products = [
     // Mobile Tech
     // =====================
     {
+        id: 154,
+        handle: "video-making-kit-with-microphone-led-light-and-tripod-2",
+        title: "Video-Making Kit with Microphone, LED Light and Tripod",
+        description: "Perfect for creators who want to shoot professional-looking video straight out of the box, this complete mobile content-creation kit pairs a stable tripod with a smartphone clamp, a clip-on microphone for clearer audio, and an adjustable LED fill light. Designed for vloggers, live streamers, TikTok and Instagram Reels creators, and anyone recording interviews or tutorials, it sets up in minutes and folds down compactly for travel. The stable tripod keeps footage steady and shake-free, while the LED light offers adjustable brightness to suit different rooms and times of day.\n\n- Type: Video-Making Kit\n- Features: - Adjustable tripod with universal smartphone clamp - Clip-on microphone for clearer, richer audio pickup - Dimmable LED light for flattering, even illumination - Compact, foldable design for easy transport",
+        price: 350.99,
+        images: {
+            "Video-Making Kit with Microphone, LED Light and Tripod": "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-2.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-3.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 153,
+        handle: "video-making-kit-with-microphone-led-light-and-tripod",
+        title: "Video-Making Kit with Microphone, LED Light and Tripod",
+        description: "Perfect for creators who want to shoot professional-looking video straight out of the box, this complete mobile content-creation kit pairs a stable tripod with a smartphone clamp, a clip-on microphone for clearer audio, and an adjustable LED fill light. Designed for vloggers, live streamers, TikTok and Instagram Reels creators, and anyone recording interviews or tutorials, it sets up in minutes and folds down compactly for travel. The stable tripod keeps footage steady and shake-free, while the LED light offers adjustable brightness to suit different rooms and times of day.\n\n- Type: Video-Making Kit\n- Features: - Adjustable tripod with universal smartphone clamp - Clip-on microphone for clearer, richer audio pickup - Dimmable LED light for flattering, even illumination - Compact, foldable design for easy transport",
+        price: 350.99,
+        images: {
+            "Video-Making Kit with Microphone, LED Light and Tripod": "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-2.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-3.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
+        id: 152,
+        handle: "usb-travel-charger-2-port-1m-c-type",
+        title: "USB Travel Charger (2 Port)(1m)(C-Type)",
+        description: "This compact USB travel charger is perfect for keeping your devices powered on the go. With two ports and a 1-metre cable, you can charge multiple gadgets simultaneously, making it an essential accessory for home, office or travel. The wide voltage compatibility ensures reliable performance across different power sources.\n\n- Type: Travel Charger\n- Ports: 2 Port\n- Cable Length: 1m\n- Output: 5V/2.4A (Max)\n- Wide Voltage: 100V-240V",
+        price: 199.99,
+        images: {
+            "USB Travel Charger (2 Port)(1m)(C-Type)": "https://localtechza.co.za/images/Mobile-Tech%28A%29/usb-travel-charger-2-port-1m-c-type-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/usb-travel-charger-2-port-1m-c-type-2.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
+    {
         id: 151,
         handle: "universal-tablet-and-phone-holder",
         title: "Universal Tablet And Phone Holder",
@@ -1966,6 +2016,23 @@ const products = [
     // =====================
     // Creator Tech
     // =====================
+    {
+        id: 155,
+        handle: "video-making-kit-with-microphone-led-light-and-tripod-3",
+        title: "Video-Making Kit with Microphone, LED Light and Tripod",
+        description: "Perfect for creators who want to shoot professional-looking video straight out of the box, this complete mobile content-creation kit pairs a stable tripod with a smartphone clamp, a clip-on microphone for clearer audio, and an adjustable LED fill light. Designed for vloggers, live streamers, TikTok and Instagram Reels creators, and anyone recording interviews or tutorials, it sets up in minutes and folds down compactly for travel. The stable tripod keeps footage steady and shake-free, while the LED light offers adjustable brightness to suit different rooms and times of day.\n\n- Type: Video-Making Kit\n- Features: - Adjustable tripod with universal smartphone clamp - Clip-on microphone for clearer, richer audio pickup - Dimmable LED light for flattering, even illumination - Compact, foldable design for easy transport",
+        price: 350.99,
+        images: {
+            "Video-Making Kit with Microphone, LED Light and Tripod": "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-2.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/video-making-kit-with-microphone-led-light-and-tripod-3.webp"
+        ],
+        options: [],
+        category: "Creator Tech"
+    },
+
     {
         id: 143,
         handle: "professional-aluminum-tripod",
