@@ -21,6 +21,8 @@ about
 returns
 terms
 privacy
+products/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2
+products/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one
 products/refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one
 products/new-lenovo-thinkcentre-m90a-gen-6-ultra-7-265-16gb-ddr5-1tb-nvme-23-8-inch-all-in-one
 products/refurbished-2-x-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one
@@ -96,6 +98,7 @@ products/solar-garden-led-decorative-lights-10m
 products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
 products/light-chaser-smart-backpack
+products/universal-tablet-and-phone-holder
 products/power-adapter-c-type-20w-cable-excluded
 products/multi-angle-portable-phone-stand
 products/multi-adapter-solar-powerbank-8000mah

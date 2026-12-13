@@ -22,6 +22,43 @@ const products = [
     // Desktop PCs
     // =====================
     {
+        id: 150,
+        handle: "refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2",
+        title: "REFURBISHED - LENOVO THINKCENTRE M920Z - I7 - 16GB DDR4 - 256GB SSD - 23.8 INCH - ALL IN ONE",
+        description: "The Lenovo ThinkCentre M920z All-in-One desktop delivers powerful Intel Core i7 performance in a sleek, space‑saving design. Perfect for home offices or compact workspaces, this refurbished system combines a fast 256GB SSD with 16GB of DDR4 memory for smooth multitasking and responsive everyday computing.\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M920Z\n\nFORM FACTOR:\nAll-in-One PC\n\nCPU:\nIntel Core I7 8700\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nDISPLAY:\n23.8 inch HD\n16:9 Aspect Ratio\n\nAUDIO:\nHD Audio\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\n6 x USB 3.0\n1 x LAN Port\nHeadphone & Microphone combo port\n1 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M920Z\nPower Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 6950.00,
+        images: {
+            "REFURBISHED - LENOVO THINKCENTRE M920Z - I7 - 16GB DDR4 - 256GB SSD - 23.8 INCH - ALL IN ONE": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-4.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
+        id: 149,
+        handle: "new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one",
+        title: "NEW - LENOVO THINKCENTRE M90A GEN 6 - ULTRA 5 225 - 16GB DDR5 - 512GB NVME - 23.8 INCH - ALL IN ONE",
+        description: "The Lenovo ThinkCentre M90a Gen 6 delivers a powerful and space-saving All-in-One desktop experience, perfect for modern offices and hybrid work setups. Featuring an Ultra 5 processor, 16GB of fast DDR5 memory, and a 512GB NVMe SSD, this system handles everyday tasks and multitasking with ease. Its 23.8-inch display provides clear visuals while keeping your desk clutter-free with its integrated design.\n\nSPECIFICATIONS:\nMAKE:\nLenovo\n\nMODEL:\nThinkCentre M90A Gen 6\n\nFORM FACTOR:\nAll-in-One PC\n\nCPU:\nIntel® Core™ Ultra 5 225\n\nRAM:\n16GB DDR5\n\nSSD:\n512GB NVMe\n\nGPU:\nIntel® Graphics\n\nDISPLAY:\n23.8 inch HD\n\nAUDIO:\nHD Audio\n\nNETWORKING:\nIntel® Wi-Fi 6 AX201 2x2 AX vPro®; Bluetooth® 5.3 or above\nEthernet LAN\n\nWEBCAM:\n5MP IR/RGB with Dual Array Microphone\n\nPORTS:\n2 x USB 3.2 Gen 1\n3 x USB 3.2 Gen 2\n1 x LAN Port\n1 x Type-C\nHeadphone & Microphone combo port\n1 x Display Port\n1 x HDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n- Lenovo ThinkCentre M90a Gen 6\n- Power Cable\n- 1 x Wired Keyboard\n- 1 x Wired Mouse\n\nWARRANTY:\nLenovo 4 Year On-site End Date: 2030-12-12",
+        price: 17950.00,
+        images: {
+            "NEW - LENOVO THINKCENTRE M90A GEN 6 - ULTRA 5 225 - 16GB DDR5 - 512GB NVME - 23.8 INCH - ALL IN ONE": "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one-4.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one-5.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
         id: 148,
         handle: "refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one",
         title: "REFURBISHED - DELL OPTIPLEX 5400 - I7 12TH GEN - 16GB DDR4 - 512GB NVME - 23.8 INCH - ALL IN ONE",
@@ -1613,6 +1650,25 @@ const products = [
     // =====================
     // Mobile Tech
     // =====================
+    {
+        id: 151,
+        handle: "universal-tablet-and-phone-holder",
+        title: "Universal Tablet And Phone Holder",
+        description: "Finding the perfect hands-free solution for your devices can transform your daily setup. This Universal Tablet And Phone Holder offers a secure and versatile way to enjoy videos, music, or work without constant adjustments. Designed for stability and flexibility, it is ideal for anyone seeking a reliable desktop or bedside stand that keeps their tablet or phone perfectly positioned.\n\n- Model: Tablet And Phone Holder\n- Type: Tablet And Phone Holder\n- Material: Alloy rod core and flexible hose\n- Adjustment Range: 180 degrees vertical adjustment, 360 degrees rotation\n- Clamp Range: 4.7 to 12.9 inches\n- Furniture Thickness: Up to 0.99 inches\n- Features: Triple stability enhancement, stepless lock catch design, ball head adjustment",
+        price: 350.99,
+        images: {
+            "Universal Tablet And Phone Holder": "https://localtechza.co.za/images/Mobile-Tech%28A%29/universal-tablet-and-phone-holder-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/universal-tablet-and-phone-holder-2.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/universal-tablet-and-phone-holder-3.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/universal-tablet-and-phone-holder-4.webp",
+            "https://localtechza.co.za/images/Mobile-Tech%28A%29/universal-tablet-and-phone-holder-5.webp"
+        ],
+        options: [],
+        category: "Mobile Tech"
+    },
+
     {
         id: 142,
         handle: "power-adapter-c-type-20w-cable-excluded",
