@@ -21,6 +21,80 @@ const products = [
     // =====================
     // Desktop PCs
     // =====================
+    {
+        id: 148,
+        handle: "refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one",
+        title: "REFURBISHED - DELL OPTIPLEX 5400 - I7 12TH GEN - 16GB DDR4 - 512GB NVME - 23.8 INCH - ALL IN ONE",
+        description: "Experience the sleek, space-saving design of this refurbished Dell OptiPlex 5400 All-in-One desktop PC. Perfect for home offices or professional workspaces, it delivers reliable Intel i7 performance with 16GB of DDR4 memory and a fast 512GB NVMe SSD for smooth multitasking. The integrated Intel UHD Graphics 770 ensures crisp visuals on the 23.8-inch FHD display, making it an ideal choice for everyday computing and office tasks.\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 5400\n\nFORM FACTOR:\nAll-in-One PC\n\nPROCESSOR:\nIntel® Core™ i7-12700\n\nPROCESSOR SPEED:\n2.10GHz\n\nPROCESSOR CORES – THREADS:\n12 Cores – 20 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n512GB NVMe Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 770\n\nDISPLAY:\n23.8''\n\nFHD\n\n16:9 Aspect Ratio\n\nAUDIO:\nRealtek ALC233\n\nOPTICAL DRIVE:\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n5 x USB 3.0\n\n1 x Type-C\n\n1 x HDMI\n\n1 x LAN Port\n\nHeadphone & Microphone combo port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell OptiPlex 5400 AIO\nPower Cable\nFREE Wired Mouse\nFREE Wired Keyboard\n\nWARRANTY:\n12 Months",
+        price: 11950.00,
+        images: {
+            "REFURBISHED - DELL OPTIPLEX 5400 - I7 12TH GEN - 16GB DDR4 - 512GB NVME - 23.8 INCH - ALL IN ONE": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-optiplex-5400-i7-12th-gen-16gb-ddr4-512gb-nvme-23-8-inch-all-in-one-4.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
+        id: 147,
+        handle: "new-lenovo-thinkcentre-m90a-gen-6-ultra-7-265-16gb-ddr5-1tb-nvme-23-8-inch-all-in-one",
+        title: "NEW - LENOVO THINKCENTRE M90A GEN 6 - ULTRA 7 265 - 16GB DDR5 - 1TB NVME - 23.8 INCH - ALL IN ONE",
+        description: "The Lenovo ThinkCentre M90a Gen 6 brings powerful Ultra 7 processing and a spacious 23.8-inch display into a sleek all-in-one design, perfect for home offices or compact workspaces. With 16GB of fast DDR5 memory and a 1TB NVMe solid-state drive, this system delivers smooth multitasking and rapid load times for everyday tasks and media. Its integrated Intel graphics and comprehensive connectivity make it a versatile choice for both work and entertainment.\n\nSPECIFICATIONS:\nMAKE:\nLenovo\n\nMODEL:\nThinkCentre M90A Gen 6\n\nFORM FACTOR:\nAll-in-One PC\n\nCPU:\nIntel® Core™ Ultra 7 265\n\nRAM:\n16GB DDR5\n\nSSD:\n1TB NVMe Solid State Drive\n\nGPU:\nIntel® Graphics\n\nDISPLAY:\n23.8 inch HD\n\nAUDIO:\nHD Audio\n\nNETWORKING:\nIntel® Wi-Fi 6 AX201 2x2 AX vPro®; Bluetooth® 5.3 or above\nEthernet LAN\n\nWEBCAM:\n5MP IR/RGB with Dual Array Microphone\n\nPORTS:\n2 x USB 3.2 Gen 1\n3 x USB 3.2 Gen 2\n1 x LAN Port\n1 x Type-C\nHeadphone & Microphone combo port\n1 x Display Port\n1 x HDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n- Lenovo ThinkCentre M90a Gen 6\n- Power Cable\n- 1 x Wired Keyboard\n- 1 x Wired Mouse\n\nWARRANTY:\nLenovo 3 Year On-site End Date: 2029-09-19",
+        price: 20950.00,
+        images: {
+            "NEW - LENOVO THINKCENTRE M90A GEN 6 - ULTRA 7 265 - 16GB DDR5 - 1TB NVME - 23.8 INCH - ALL IN ONE": "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-7-265-16gb-ddr5-1tb-nvme-23-8-inch-all-in-one-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-7-265-16gb-ddr5-1tb-nvme-23-8-inch-all-in-one-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-7-265-16gb-ddr5-1tb-nvme-23-8-inch-all-in-one-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-7-265-16gb-ddr5-1tb-nvme-23-8-inch-all-in-one-4.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/new-lenovo-thinkcentre-m90a-gen-6-ultra-7-265-16gb-ddr5-1tb-nvme-23-8-inch-all-in-one-5.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
+        id: 146,
+        handle: "refurbished-2-x-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one",
+        title: "REFURBISHED - 2 X LENOVO THINKCENTRE M920Z - I7 - 16GB DDR4 - 256GB SSD - 23.8 INCH - ALL IN ONE",
+        description: "Elevate your workspace with this powerful refurbished Lenovo ThinkCentre M920z All-in-One desktop. Perfect for home offices, small businesses, or corporate environments where space is at a premium, this system delivers the performance of a full tower in a sleek, integrated design. Featuring an Intel Core i7 processor, 16GB of DDR4 memory, and a 256GB SSD, it handles multitasking and daily applications with ease, while the 23.8-inch display provides crisp visuals for productivity and multimedia.\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M920Z\n\nFORM FACTOR:\nAll-in-One PC\n\nPROCESSOR:\nIntel Core I7 8700\n\nPROCESSOR SPEED:\n3.20GHz\n\nPROCESSOR CORES – THREADS:\n6 Cores – 12 Threads\n\nMEMORY:\n16GB DDR4\n\nSTORAGE:\n256GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 630\n\nDISPLAY:\n23.8 inch HD\n16:9 Aspect Ratio\n\nAUDIO:\nHD Audio\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\n6 x USB 3.0\n1 x LAN Port\nHeadphone & Microphone combo port\n1 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\n2 x Lenovo ThinkCentre M920Z\n2 x Power Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 12700.00,
+        images: {
+            "REFURBISHED - 2 X LENOVO THINKCENTRE M920Z - I7 - 16GB DDR4 - 256GB SSD - 23.8 INCH - ALL IN ONE": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-2-x-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-2-x-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-2-x-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-2-x-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-4.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-2-x-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-5.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
+        id: 145,
+        handle: "refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one",
+        title: "REFURBISHED - LENOVO THINKCENTRE M920Z - I7 - 16GB DDR4 - 256GB SSD - 23.8 INCH - ALL IN ONE",
+        description: "The Lenovo ThinkCentre M920z All‑in‑One desktop delivers reliable business performance in a space‑saving design, making it ideal for offices, home workspaces and everyday computing tasks. Powered by a capable processor and equipped with fast SSD storage, this system provides smooth multitasking and quick boot times. Its integrated display and comprehensive port selection offer a clean, clutter‑free setup suitable for any environment.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M920Z\n\nFORM FACTOR:\nAll-in-One PC\n\nCPU:\nIntel Core I7 9700\n\nGPU:\nIntel® UHD Graphics 630\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nDISPLAY:\n23.8 inch HD\n16:9 Aspect Ratio\n\nAUDIO:\nHD Audio\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\n6 x USB 3.0\n1 x LAN Port\nHeadphone & Microphone combo port\n1 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M920Z\nPower Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY: 12 Months",
+        price: 7250.00,
+        images: {
+            "REFURBISHED - LENOVO THINKCENTRE M920Z - I7 - 16GB DDR4 - 256GB SSD - 23.8 INCH - ALL IN ONE": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-4.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
     
     {
         id: 78,
@@ -258,7 +332,7 @@ const products = [
         id: 144,
         handle: "refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer",
         title: "REFURBISHED - HP ELITEDESK 800 G5 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
-        description: "The HP EliteDesk 800 G5 SFF is a compact and efficient desktop designed for professional use. With its Intel Core i5 processor and solid state drive, it delivers reliable performance for everyday computing tasks, office work, and home use. This refurbished desktop PC offers a space-saving design without compromising on power or connectivity.\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 800 G5\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-9400\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB\n\nGPU:\nIntel® UHD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n6 x USB 3.2\n1 x Headphone/Microphone combo port\n1 x LAN Port\n1 x VGA\n2 x DisplayPorts\n1 x Type-C\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP EliteDesk 800 G5\nPower Cable\n\nWARRANTY:\n- HP EliteDesk 800 G5\n- Power Cable\nWARRANTY: 12 Months",
+        description: "The HP EliteDesk 800 G5 SFF is a compact and efficient desktop designed for professional use. With its Intel Core i5 processor and solid state drive, it delivers reliable performance for everyday computing tasks, office work, and home use. This refurbished desktop PC offers a space-saving design without compromising on power or connectivity.\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 800 G5\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-9400\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB\n\nGPU:\nIntel® UHD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n6 x USB 3.2\n1 x Headphone/Microphone combo port\n1 x LAN Port\n1 x VGA\n2 x DisplayPorts\n1 x Type-C\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP EliteDesk 800 G5\nPower Cable\n\nWARRANTY: 12 Months",
         price: 5500.00,
         images: {
             "REFURBISHED - HP ELITEDESK 800 G5 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer-1.webp"
