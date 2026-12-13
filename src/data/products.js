@@ -22,6 +22,27 @@ const products = [
     // Desktop PCs
     // =====================
     {
+        id: 173,
+        handle: "dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo",
+        title: "DELL PRO SLIM QCS1250 - ULTRA 5 235 - 16GB DDR5 - 512GB NVME - DELL SE2426H - 24INCH - COMPUTER SET - DEMO",
+        description: "The Dell Pro Slim QCS1250 delivers modern, high-performance computing in a compact Slim design that fits seamlessly into any professional workspace. Powered by the Intel Core Ultra 5 Processor 235 with DDR5 memory and fast NVMe storage, this system handles demanding office tasks and everyday business operations with ease. Bundled with a brand-new 24-inch Full HD monitor, it provides a complete, ready-to-use setup perfect for home offices or corporate environments looking for reliability and space efficiency.\n\nREFURBISHED GRADE: Demo no box\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nPro Slim QCS1250\n\nFORM FACTOR:\nSlim PC\n\nPROCESSOR:\nIntel® Core™ Ultra 5 Processor 235 (Series 2)\n\nEFFICIENT-CORE BASE FREQUENCY:\n2.9GHz\n\nPERFORMANCE-CORE BASE FREQUENCY:\n3.4GHz\n\nEFFICIENT-CORE MAX TURBO FREQUENCY:\n4.4GHz\n\nPERFORMANCE-CORE MAX TURBO FREQUENCY:\n5GHz\n\nPROCESSOR CORES – THREADS:\n14\n14\n\nMEMORY:\n16GB DDR5\n\nSTORAGE:\n512GB NVMe Solid State Drive\n\nGRAPHICS:\nIntel® Graphics\n\nOPTICAL DRIVE:\n\nNETWORKING:\nEthernet LAN\n\nPORTS & CONNECTIVITY:\nFront Ports\n2 × USB 2.0\n1 × USB 3.2 Gen 1\n1 × USB-C (Gen 1)\n1 × headset jack\n\nRear Ports\n2 × USB 3.2 Gen 1\n1 x DisplayPort\n1 x HDMI\n1 x RJ-45 Ethernet (1GbE)\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\nDell SE2426H 24-inch Full HD Monitor (NEW BOXED)\n\nDisplay Size:\n24-inch\n\nResolution:\nFull HD (1920 × 1080)\n\nPanel Type:\nIPS LED\n\nRefresh Rate:\n144Hz\n\nResponse Time:\n1ms MPRT\n\nAspect Ratio:\n16:9\n\nBrightness:\n300 cd/m²\n\nContrast Ratio:\n1000:1\n\nViewing Angles:\n178° horizontal / 178° vertical\n\nColour Support:\n16.7 million colours\n\nAdaptive Sync:\nAMD FreeSync\n\nScreen Surface:\nAnti-glare\n\nConnectivity:\n2 × HDMI 1.4\n\nVESA Mounting:\n100 × 100 mm\n\nStand Adjustments:\nTilt (-5° to +21°)\n\nColour:\nBlack\n\nWhat's in the box?\n- Dell Pro Slim QCS1250\n- Dual Power Cable OR 2 X Single Power Cables\n- 24 Inch Screen\n- 1 x Display Cable\n- 1 x FREE Wired Keyboard\n- 1 x FREE Wired Mouse\n\nWARRANTY:\nDell ProSupport (Until January 24, 2029)",
+        price: 16950.00,
+        images: {
+            "DELL PRO SLIM QCS1250 - ULTRA 5 235 - 16GB DDR5 - 512GB NVME - DELL SE2426H - 24INCH - COMPUTER SET - DEMO": "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo-3.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo-4.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo-5.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo-6.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo-7.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
         id: 169,
         handle: "refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set",
         title: "REFURBISHED - HP PRO TOWER 290 G9 - I5 12TH GEN - 16GB DDR4 - 512GB NVME - HP P24 G5 - 24INCH - COMPUTER SET",
@@ -563,6 +584,199 @@ const products = [
     // =====================
     // Mini PCs
     // =====================
+    {
+        id: 180,
+        handle: "refurbished-hp-prodesk-400-g7-sff-i7-10th-gen-16gb-ddr4-256gb-ssd-computer",
+        title: "REFURBISHED - HP PRODESK 400 G7 SFF - I7 10TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER",
+        description: "Experience reliable performance with this refurbished HP ProDesk 400 G7 SFF desktop PC. Powered by an Intel Core i7 10th generation processor and paired with 16GB of DDR4 memory, it delivers smooth multitasking for home or office use. The 256GB solid-state drive ensures fast boot times and quick access to your files, while the compact Small Form Factor design saves valuable desk space.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nProDesk 400 G7\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-10700T\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB Solid-State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\nUSB 2.0 x 4\nUSB 3.0 x 4\nHeadphone/Microphone combo port\nVGA\nLAN Port\nDisplayPorts\n\nWARRANTY:\n12 Months\n\nWhat's in the box?\nHP ProDesk 400 G7\nPower Cable",
+        price: 7950.00,
+        images: {
+            "REFURBISHED - HP PRODESK 400 G7 SFF - I7 10TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g7-sff-i7-10th-gen-16gb-ddr4-256gb-ssd-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g7-sff-i7-10th-gen-16gb-ddr4-256gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g7-sff-i7-10th-gen-16gb-ddr4-256gb-ssd-computer-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g7-sff-i7-10th-gen-16gb-ddr4-256gb-ssd-computer-4.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 179,
+        handle: "refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set",
+        title: "REFURBISHED - DELL OPTIPLEX 7020 SFF - I5 14TH GEN - 16GB DDR5 - 512GB NVME - 24INCH - DELL - SE2416H - LCD - COMPUTER SET",
+        description: "The Dell OptiPlex 7020 SFF delivers a powerful and reliable computing experience for home offices and small businesses. This compact desktop combines a high-performance Intel Core i5 processor with fast 16GB DDR5 memory and a 512GB NVMe SSD, ensuring smooth multitasking and quick boot times. Paired with a 24-inch Full HD IPS display, it provides crisp visuals and vibrant colours, making it an ideal all-in-one solution for productivity and everyday use.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 7020\n\nFORM FACTOR:\nSmall Form Factor\n\nPROCESSOR:\nIntel® Core™ i5 14500\n\nBASE FREQUENCY:\n2.50 GHz\n\nMAX TURBO FREQUENCY:\n5.00 GHz\n\nPERFORMANCE-CORE FREQUENCY:\n\nPROCESSOR CORES – THREADS:\n14 Cores\n20 Threads\n\nRAM:\n16GB DDR5\n\nSSD:\n512GB NVMe Solid State Drive\n\nGPU:\nIntel® UHD Graphics 770\n\nOPTICAL DRIVE:\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\nUSB 3.0 (4)\nUSB 2.0 (2)\nHeadphone/Microphone combo port\nLAN Port\nType-C\nDisplayPort\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\nDell SE2416H\n\nScreen Size:\n24 Inches\n\nResolution:\n1920 x 1080\n\nImage Contrast Ratio:\n1000:1\n\nImage Brightness:\n250 cd/m²\n\nResponse Time:\n6 ms\n\nColor Support:\n16.7 Million Colors\n\nHDMI Connectors:\n1\n\nVGA Connectors:\n1\n\nWhat's in the box?\nDell OptiPlex 7020 SFF\nDual Power Cable OR 2 X Single Power Cables\n24 Inch Screen\nDisplay cable\nFREE Wired Keyboard\nFREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 14950.00,
+        images: {
+            "REFURBISHED - DELL OPTIPLEX 7020 SFF - I5 14TH GEN - 16GB DDR5 - 512GB NVME - 24INCH - DELL - SE2416H - LCD - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set-5.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set-6.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 178,
+        handle: "refurbished-hp-prodesk-400-g5-sff-i5-8gb-ddr4-240gb-ssd-19inch-hp-lcd-computer-set",
+        title: "REFURBISHED - HP PRODESK 400 G5 SFF - i5 - 8GB DDR4 - 240GB SSD - 19INCH - HP - LCD - COMPUTER SET",
+        description: "The HP ProDesk 400 G5 SFF delivers a reliable and compact desktop experience perfect for home offices or professional workspaces. This refurbished system combines an Intel Core i5 processor with 8GB of DDR4 memory and a 240GB solid-state drive, offering responsive performance and fast boot times. The inclusion of a 19-inch LCD monitor completes the set, providing a space-efficient setup for everyday computing tasks.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nProDesk 400 G5\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-8400T\n\nRAM:\n8GB DDR4\n\nSSD:\n240GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nCONNECTIVITY:\nEthernet LAN\n\nPORTS:\n4 x USB 2.0\n6 x USB 3.2\n1 x Headphone/Microphone combo port\n1 x LAN Port\n1 x DisplayPorts\n1 x Type-C\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY:\nHP 19 Inch\n\nDisplay Type: LCD\nDiagonal Size: 19\"\nResolution: 1366 x 768\nAspect Ratio: 16:9\n1 x VGA\n\nWhat's in the box?\nHP ProDesk 400 G5\nDual Power Cable OR 2 X Single Power Cables\n19 Inch Screen\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 5500.00,
+        images: {
+            "REFURBISHED - HP PRODESK 400 G5 SFF - i5 - 8GB DDR4 - 240GB SSD - 19INCH - HP - LCD - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g5-sff-i5-8gb-ddr4-240gb-ssd-19inch-hp-lcd-computer-set-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g5-sff-i5-8gb-ddr4-240gb-ssd-19inch-hp-lcd-computer-set-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g5-sff-i5-8gb-ddr4-240gb-ssd-19inch-hp-lcd-computer-set-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g5-sff-i5-8gb-ddr4-240gb-ssd-19inch-hp-lcd-computer-set-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-400-g5-sff-i5-8gb-ddr4-240gb-ssd-19inch-hp-lcd-computer-set-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 177,
+        handle: "refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-3",
+        title: "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - HP PRODISPLAY P202 - 20INCH - COMPUTER SET",
+        description: "This refurbished HP EliteDesk 705 G4 Mini PC delivers reliable office performance in a compact form factor. Powered by an AMD Ryzen 5 Pro processor with 8GB of DDR4 memory and a 256GB solid-state drive, it handles everyday computing, administration, and POS tasks with ease. The inclusion of a 20-inch HP ProDisplay P202 monitor completes a ready-to-use desktop setup.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nHP\n\nMODEL:\nEliteDesk 705 G4\n\nFORM FACTOR:\nMini PC\n\nCPU:\nAMD Ryzen 5 Pro 2400G\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nRadeon Vega 11 Graphics\n\nPORTS:\n6 x USB 3.0\n1 x Type-C\n1 x Headphone/Microphone combo port\n1 x LAN Port\n2 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nSCREEN SIZE:\n20\"\n\nRESOLUTION:\n1600 x 900\n\nBRIGHTNESS:\n250 cd/m²\n\nCOLOR SUPPORT:\n16.7 Million Colors\n\n1 x VGA\n\nWhat's in the box?\nHP EliteDesk 705 G4 Mini PC\nDual Power Cable OR 2 X Single Power Cables\n20 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 5250.00,
+        images: {
+            "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - HP PRODISPLAY P202 - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-3-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-3-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-3-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-3-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-3-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 176,
+        handle: "refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-3",
+        title: "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - PHILIPS - 20INCH - COMPUTER SET",
+        description: "The Mecer Jupiter H610 Mini PC delivers reliable performance and space-saving design, making it an ideal choice for modern offices and compact workstations. Powered by an Intel Core i3-12100 processor with 8GB DDR4 memory and 128GB SSD storage, this refurbished unit offers a responsive computing experience perfect for daily tasks and professional use.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nMecer\n\nMODEL:\nJupiter H610\n\nFORM FACTOR:\nMini PC\n\nCPU:\nIntel® Core™ i3-12100\n\nRAM:\n8GB DDR4\n\nSSD:\n128GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 730\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nSCREEN SIZE:\n20\"\n\nRESOLUTION:\n1600 x 900\n\nBRIGHTNESS:\n250 cd/m²\n\nCOLOR SUPPORT:\n16.7 Million Colors\n\nPORTS:\n4 x USB 3.0\n2 x USB 2.0\n2 x Type-C\n1 x Headphone/Microphone\n1 x LAN Port\n2 x Display Port\n1 x HDMI\n1 x VGA\n\nWhat's in the box?\nMecer Jupiter H610\nDual Power Cable OR 2 X Single Power Cables\n20 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 5250.00,
+        images: {
+            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - PHILIPS - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-3-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-3-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-3-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-3-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-3-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 175,
+        handle: "refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-2",
+        title: "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - HP PRODISPLAY P202 - 20INCH - COMPUTER SET",
+        description: "Experience reliable performance with this refurbished HP EliteDesk 705 G4 Mini PC, featuring an AMD Ryzen 5 Pro processor and 8GB of DDR4 memory. This compact Mini PC is perfect for home offices, small businesses, or as a versatile desktop solution that fits neatly into any workspace. With a 256GB solid-state drive and integrated Radeon Vega 11 graphics, it delivers smooth multitasking and everyday computing power. The inclusion of a 20-inch HP ProDisplay P202 monitor completes the set, providing a clear and vibrant viewing experience for work or entertainment.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nEliteDesk 705 G4\n\nFORM FACTOR:\nMini PC\n\nPROCESSOR:\nAMD Ryzen 5 Pro 2400G\n\nPROCESSOR SPEED:\n3.60GHz\n\nPROCESSOR CORES – THREADS:\n4 Cores – 8 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n256GB Solid State Drive\n\nGRAPHICS:\nRadeon Vega 11 Graphics\n\nOPTICAL DRIVE:\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Type-C\n1 x Headphone/Microphone combo port\n1 x LAN Port\n2 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\nScreen Size:\n20\"\n\nResolution:\n1600 x 900\n\nImage Brightness:\n250 cd/m²\n\nColor Support:\n16.7 Million Colors\n1 x VGA\n\nWhat's in the box?\nHP EliteDesk 705 G4 Mini PC\nDual Power Cable OR 2 X Single Power Cables\n20 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 5250.00,
+        images: {
+            "REFURBISHED - HP ELITEDESK 705 G4 MINI PC - AMD RYZEN 5 PRO - 8GB DDR4 - 256GB SSD - HP PRODISPLAY P202 - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-2-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-2-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-2-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-2-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-2-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 174,
+        handle: "refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-2",
+        title: "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - PHILIPS - 20INCH - COMPUTER SET",
+        description: "The refurbished Mecer Jupiter H610 Mini PC brings powerful 12th Generation Intel Core i3 processing to any workspace with its compact, space-saving design. Perfect for offices, home setups, or educational environments, this system delivers reliable performance with 8GB DDR4 memory and a 128GB SSD for fast boot times and multitasking. Connectivity is expansive with Wi-Fi, Ethernet, and a comprehensive array of USB and video ports, making it a versatile choice for modern computing needs.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nMecer\n\nMODEL:\nJupiter H610\n\nFORM FACTOR:\nMini PC\n\nCPU:\nIntel® Core™ i3-12100\n\nRAM:\n8GB DDR4\n\nSSD:\n128GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 730\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\nUSB 3.0 x 4\nUSB 2.0 x 2\nType-C x 2\nHeadphone/Microphone\nLAN Port\nDisplay Port x 2\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY:\nPhilips Monitor\n\nScreen Size:\n20\"\n\nResolution:\n1600 x 900\n\nImage Brightness:\n250 cd/m²\n\nColor Support:\n16.7 Million Colors\n\nVideo Input:\n1 x VGA\n\nWhat's in the box?\n- Mecer Jupiter H610\n- Dual Power Cable OR 2 X Single Power Cables\n- 20 Inch Screen\n- 1 x Display Cable\n- 1 x FREE Wired Keyboard\n- 1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 5250.00,
+        images: {
+            "REFURBISHED - MECER JUPITER H610 MINI PC - I3 12TH GEN - 8GB DDR4 - 128GB SSD - PHILIPS - 20INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-2-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-2-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-2-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-2-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-2-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 172,
+        handle: "refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set",
+        title: "REFURBISHED - HP PRODESK 600 G3 MINI PC - i5 - 8GB DDR4 - 256GB SSD - HP V197 - 19INCH - COMPUTER SET",
+        description: "The HP ProDesk 600 G3 Mini PC delivers reliable business performance in a compact footprint, making it ideal for offices, home workspaces, or educational settings. This refurbished desktop PC combines an Intel Core i5 processor with 8GB DDR4 memory and a 256GB SSD for snappy multitasking and quick boot times. Complete with a 19-inch HP V197 monitor, it offers a space-saving solution without compromising on connectivity or productivity.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nHP\n\nMODEL:\nProDesk 600 G3\n\nFORM FACTOR:\nMini PC\n\nCPU:\nIntel® Core™ i5-7400T\n\nCPU SPEED:\n2.40GHz\n\nCORES – THREADS:\n4 Cores – 4 Threads\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel® HD Graphics 630\n\nOPTICAL DRIVE:\n\nNETWORKING:\nEthernet LAN\n\nPORTS:\n6 x USB 3.0\n1 x Headphone/Microphone combo port\n1 x LAN Port\n1 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY SPECIFICATIONS:\nHP V197 19INCH\n\nScreen Size:\n19-inch LED\n\nResolution:\n1366 × 768 (HD)\n\nAspect Ratio:\n16:9 widescreen\n\nPanel Type:\nTN\n\nRefresh Rate:\n60Hz\n\nResponse Time:\n5ms\n\nBrightness:\n200 cd/m²\n\nContrast Ratio:\n600:1\n\nScreen:\nAnti-glare\n\nConnectivity:\nVGA\n\nAdjustability:\nTilt adjustable\n\nWhat's in the box?\nHP ProDesk 600 G3\nPower Unit & Power Cable\n19 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 4500.00,
+        images: {
+            "REFURBISHED - HP PRODESK 600 G3 MINI PC - i5 - 8GB DDR4 - 256GB SSD - HP V197 - 19INCH - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-5.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-6.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-7.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-8.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 171,
+        handle: "refurbished-dell-optiplex-3070-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-22inch-dell-e2216h-led-computer-set",
+        title: "REFURBISHED - DELL OPTIPLEX 3070 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - 22INCH - DELL - E2216H - LED - COMPUTER SET",
+        description: "Experience reliable performance with this refurbished Dell OptiPlex 3070 desktop PC. Powered by an Intel Core i5-9400T processor and paired with 8GB of DDR4 memory and a 256GB solid-state drive, this system delivers smooth multitasking and fast boot times. The compact Small Form Factor design makes it ideal for home offices or workspaces with limited desk room, while the included 22-inch LED monitor completes the setup for everyday computing needs.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nMAKE:\nDell\n\nMODEL:\nOptiPlex 3070\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i5-9400T\n\n1.80GHz\n\n6 Cores\n\n6 Threads\n\n32MB Intel® Smart Cache\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid-State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nNETWORKING:\nEthernet LAN\n\n10/100/1000Base-T(X)\n\nPORTS:\n4 x USB 2.0\n\n4 x USB 3.0\n\nHeadphone/Microphone combo port\n\n1 x Display port\n\n1 x LAN Port\n\n1 x HDMI 1.4\n\nDISPLAY SPECIFICATIONS:\nScreen Size: 22\"\n\nResolution: 1920 x 1080\n\nImage Contrast Ratio: 1000: 1\n\nImage Brightness: 250 cd/m²\n\nColor Support: 16.7 Million Colors\n\nVGA Connector: 1\n\nDisplay Port Connector: 1\n\nWhat's in the box?\nDell OptiPlex 3070 SFF\nDual Power Cable OR 2 X Single Power Cables\n22 Inch Screen\n1 x Display cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 5950.00,
+        images: {
+            "REFURBISHED - DELL OPTIPLEX 3070 SFF - I5 9TH GEN - 8GB DDR4 - 256GB SSD - 22INCH - DELL - E2216H - LED - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-3070-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-22inch-dell-e2216h-led-computer-set-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-3070-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-22inch-dell-e2216h-led-computer-set-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-3070-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-22inch-dell-e2216h-led-computer-set-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-3070-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-22inch-dell-e2216h-led-computer-set-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-3070-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-22inch-dell-e2216h-led-computer-set-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 170,
+        handle: "refurbished-lenovo-thinkcentre-m920s-sff-i7-8gb-ddr4-256gb-ssd-lenovo-t22v-10-22inch-lcd-computer-set",
+        title: "REFURBISHED - LENOVO THINKCENTRE M920S SFF - i7 - 8GB DDR4 - 256GB SSD - LENOVO T22V-10 - 22INCH - LCD - COMPUTER SET",
+        description: "The Lenovo ThinkCentre M920s Small Form Factor desktop delivers reliable everyday performance in a space-saving design. Perfect for home offices or compact workspaces, this system combines a powerful Intel Core i7 processor with 8GB of DDR4 memory and a 256GB SSD for snappy responsiveness. Paired with a 22-inch LCD monitor, it is a complete computing solution ready to use right out of the box.\n\nREFURBISHED GRADE: Good condition used\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M920S\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i7-9700\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nNETWORKING:\nEthernet LAN\n10/100/1000Base-T(X)\n\nPORTS:\nUSB 2.0 (2)\nUSB 3.0 (6)\nLAN Port\nHeadphone/Microphone combo port\nVGA\nDisplay Port (2)\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nDISPLAY:\nScreen Size: 22\" FHD\nContrast Ratio: 1000: 1\nBrightness: 250 cd/m²\nColor Support: 16.7 Million Colors\nVGA Connector: 1\nHDMI: 1\n\nWhat's in the box?\nLenovo ThinkCentre M920S SFF\nDual Power Cable OR 2 X Single Power Cables\n22 Inch Screen\n1 x Display Cable\n1 x FREE Wired Keyboard\n1 x FREE Wired Mouse\n\nWARRANTY:\n12 Months",
+        price: 6500.00,
+        images: {
+            "REFURBISHED - LENOVO THINKCENTRE M920S SFF - i7 - 8GB DDR4 - 256GB SSD - LENOVO T22V-10 - 22INCH - LCD - COMPUTER SET": "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m920s-sff-i7-8gb-ddr4-256gb-ssd-lenovo-t22v-10-22inch-lcd-computer-set-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m920s-sff-i7-8gb-ddr4-256gb-ssd-lenovo-t22v-10-22inch-lcd-computer-set-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m920s-sff-i7-8gb-ddr4-256gb-ssd-lenovo-t22v-10-22inch-lcd-computer-set-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m920s-sff-i7-8gb-ddr4-256gb-ssd-lenovo-t22v-10-22inch-lcd-computer-set-4.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m920s-sff-i7-8gb-ddr4-256gb-ssd-lenovo-t22v-10-22inch-lcd-computer-set-5.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
     {
         id: 168,
         handle: "refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set",

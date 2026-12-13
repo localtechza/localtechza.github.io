@@ -21,6 +21,7 @@ about
 returns
 terms
 privacy
+products/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo
 products/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set
 products/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation
 products/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation
@@ -46,6 +47,16 @@ products/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15
 products/refurbished-hp-dragonfly-g4-i7-13th-gen-16gb-ddr5-256gb-nvme-13-5-inch-laptop
 products/demo-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-512gb-nvme-14inch-laptop-demo
 products/refurbished-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-256gb-nvme-14inch-laptop
+products/refurbished-hp-prodesk-400-g7-sff-i7-10th-gen-16gb-ddr4-256gb-ssd-computer
+products/refurbished-dell-optiplex-7020-sff-i5-14th-gen-16gb-ddr5-512gb-nvme-24inch-dell-se2416h-lcd-computer-set
+products/refurbished-hp-prodesk-400-g5-sff-i5-8gb-ddr4-240gb-ssd-19inch-hp-lcd-computer-set
+products/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-3
+products/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-3
+products/refurbished-hp-elitedesk-705-g4-mini-pc-amd-ryzen-5-pro-8gb-ddr4-256gb-ssd-hp-prodisplay-p202-20inch-computer-set-2
+products/refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-philips-20inch-computer-set-2
+products/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set
+products/refurbished-dell-optiplex-3070-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-22inch-dell-e2216h-led-computer-set
+products/refurbished-lenovo-thinkcentre-m920s-sff-i7-8gb-ddr4-256gb-ssd-lenovo-t22v-10-22inch-lcd-computer-set
 products/refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set
 products/refurbished-hp-elitedesk-800-g5-sff-i5-9th-gen-8gb-ddr4-256gb-ssd-computer
 products/refurbished-lenovo-thinkcentre-neo-50q-gen-4-mini-pc-i5-13th-gen-16gb-ddr4-512gb-nvme-mini-pc
