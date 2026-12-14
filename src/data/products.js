@@ -79,7 +79,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation-5.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "draft"
     },
 
     {
@@ -1739,6 +1740,49 @@ const products = [
     // Visual Tech
     // =====================
     {
+        id: 191,
+        handle: "air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor",
+        title: "Air Mouse Remote with Mini Keyboard 6-Axis Gyro Sensor",
+        description: "This compact air mouse remote with mini keyboard makes controlling your smart TV, TV box or PC effortless. Equipped with a 6-axis gyro sensor you can move the cursor simply by pointing, while the flip‑over QWERTY keyboard lets you type quickly for searching or presentations. It’s the ideal accessory for Android TV boxes, media centres and any smart setup where fast, wireless navigation is essential.\n\n- Model: Remote with Mini Keyboard 6-Axis Gyro Sensor\n- Key Features: 6-axis gyro sensor Built-in mini QWERTY keyboard Wireless USB receiver Compatible with Android TV boxes, smart TVs, PCs and laptops Lightweight, comfortable handheld design\n\nWHAT'S IN THE BOX?\nAir Mouse Remote with Mini Keyboard\nWireless USB receiver",
+        price: 275.99,
+        images: {
+            "Air Mouse Remote with Mini Keyboard 6-Axis Gyro Sensor": "https://localtechza.co.za/images/Visual-Tech%28A%29/air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor-2.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor-3.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor-4.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor-5.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor-6.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
+    {
+        id: 188,
+        handle: "a2000-portable-projector",
+        title: "A2000 Portable Projector",
+        description: "The A2000 Portable Projector brings big-screen entertainment to any room with its compact, lightweight design. Perfect for movie nights or gaming sessions, this mini projector supports 1080P high definition with true color contrast for crisp, vivid pictures. With 800 lumens of brightness and a massive 50,000+ hour lamp life, it's built for long-lasting home theater use. Support for power bank power supply means you can set up your projector anywhere, whether indoors or outdoors.\n\nSPECIFICATIONS:\nBRAND:\nA2000\n\nPROCESSOR:\n\nMEMORY:\n\nSTORAGE:\n\nGPU:\n\nPORTS:\n\nLAMP LIFE:\n50,000+ hrs\n\nLUMENS:\n800 lumen\n\nRESOLUTION:\n1080P\n\nPOWER SUPPLY:\nPower bank compatible\n\nEYE PROTECTION:\nEye-caring light system",
+        price: 1250.99,
+        images: {
+            "A2000 Portable Projector": "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-2.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-3.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-4.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-5.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-6.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-7.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-8.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/a2000-portable-projector-9.webp"
+        ],
+        options: [],
+        category: "Visual Tech"
+    },
+
+    {
         id: 185,
         handle: "4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g",
         title: "4K Ultra HD TV Stick Wifi For Android (2.4/5G)",
@@ -1887,6 +1931,56 @@ const products = [
     // =====================
     // Security Tech
     // =====================
+    {
+        id: 190,
+        handle: "ai-solar-camera-with-dual-lens-and-light-4k-wifi-security-system",
+        title: "AI Solar Camera with Dual Lens and Light (4K WiFi Security System)",
+        description: "Enhance your home or business security with this AI Solar Camera, a feature-rich 4K WiFi system designed for reliable off-grid operation. Combining a solar-powered design with dual lens technology and an integrated light, it delivers clear, continuous monitoring without the need for constant power. Ideal for those seeking a sustainable and effective security solution, this system offers easy WiFi connectivity and robust performance for year-round protection.\n\n- Model: Dual Lens and Light\n- Resolution: 4K\n- Connectivity: WiFi\n- Features: Solar-powered Dual lens with integrated light",
+        price: 2199.00,
+        images: {
+            "AI Solar Camera with Dual Lens and Light (4K WiFi Security System)": "https://localtechza.co.za/images/DIY-Security%28A%29/ai-solar-camera-with-dual-lens-and-light-4k-wifi-security-system-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/ai-solar-camera-with-dual-lens-and-light-4k-wifi-security-system-2.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/ai-solar-camera-with-dual-lens-and-light-4k-wifi-security-system-3.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/ai-solar-camera-with-dual-lens-and-light-4k-wifi-security-system-4.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
+        id: 189,
+        handle: "ai-camera-with-2in1-ceiling-light",
+        title: "AI Camera With 2in1 Ceiling Light",
+        description: "Enhance your home security with the AI Camera With 2in1 Ceiling Light, a versatile smart home security camera that combines reliable performance with dual-function convenience. This integrated camera offers live monitoring and recording capabilities, making it an ideal choice for everyday practicality and modern home protection.\n\n- Model: 2in1 Ceiling Light\n- Type: Smart home security camera\n- Function: Dual-function design covers two jobs in one unit\n- Features: Integrated camera for live monitoring and recording",
+        price: 585.99,
+        images: {
+            "AI Camera With 2in1 Ceiling Light": "https://localtechza.co.za/images/DIY-Security%28A%29/ai-camera-with-2in1-ceiling-light-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/DIY-Security%28A%29/ai-camera-with-2in1-ceiling-light-2.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/ai-camera-with-2in1-ceiling-light-3.webp",
+            "https://localtechza.co.za/images/DIY-Security%28A%29/ai-camera-with-2in1-ceiling-light-4.webp"
+        ],
+        options: [],
+        category: "Security Tech"
+    },
+
+    {
+        id: 187,
+        handle: "8-camera-poe-nvr-security-kit-with-full-colour-night-vision",
+        title: "8-Camera PoE NVR Security Kit with Full-Colour Night Vision",
+        description: "Enhance your home or business security with this complete 8-camera surveillance kit, featuring full-colour night vision and reliable 1080P Full HD monitoring. This system delivers crisp day and night recording, motion-activated alerts, and remote viewing via smartphone, PC, or tablet, giving you complete peace of mind. With easy setup and weatherproof cameras, it's the ideal solution for comprehensive property protection.\n\nSPECIFICATIONS:\nBRAND:\n8 Channel\n\nPROCESSOR:\nEmbedded System\n\nMEMORY:\n\nSTORAGE:\nSupports hard drives up to 2TB\n\nGPU:\n\nCONNECTIVITY:\nEthernet Port: RJ45 10/100Mbps\n\nPORTS:\nHDMI Video Output\nVGA Video Output\nUSB 2.0 Backup\n\nSOFTWARE:\nH.264 video compression\n\nREMOTE ACCESS:\nPC & Mac Compatible\nMobile Viewing Supported\n\nVIEWING MODES:\nSingle or 8-Channel Simultaneous Display\n\nSUPPORTED MOBILE PLATFORMS:\nAndroid\niPhone (iOS)\nWindows Mobile\nSymbian\nBlackBerry\n\nVIDEO SYSTEM:\nPAL\n\nRESOLUTION:\n700 TV Lines\n\nIMAGE SENSOR:\nPremium 1/3\" Colour Sensor\n\nVIEWING ANGLE:\n45°\n\nWEATHERPROOF RATING:\nIP66\n\nDAY & NIGHT MONITORING:\nYes\n\nINFRARED LEDs:\n36 IR LEDs per Camera\n\nMINIMUM ILLUMINATION:\n0.1 Lux\n\nPOWER SUPPLY:\nExternal Power Adapter\n\nCAMERA RESOLUTION:\n\nPACKAGE DIMENSIONS:\nWeight: 5kg\nDimensions: 38.5cm × 17cm × 27.5cm\n\nPACKAGE INCLUDES:\n1 × 8 Channel HDMI Security DVR (Hard Drive Not Included)\n8 × Colour IR Outdoor Security Cameras\n8 × 20m Video & Power Combination Cables\n1 × DVR Power Supply\n1 × Mouse\n8 × Packs of Mounting Screws\n1 × User Manual",
+        price: 4499.00,
+        images: {
+            "8-Camera PoE NVR Security Kit with Full-Colour Night Vision": "https://localtechza.co.za/images/DIY-Security%28A%29/8-camera-poe-nvr-security-kit-with-full-colour-night-vision-1.webp"
+        },
+        allImages: [],
+        options: [],
+        category: "Security Tech"
+    },
+
     {
         id: 186,
         handle: "4k-solar-security-cameras-outdoor-wifi",
@@ -2056,6 +2150,78 @@ const products = [
     // Lighting Tech
     // =====================
     {
+        id: 203,
+        handle: "volcano-design-portable-waterless-diffuser-lamp",
+        title: "Volcano Design Portable Waterless Diffuser Lamp",
+        description: "The Volcano Design Portable Waterless Diffuser Lamp offers a sleek, space-saving solution for adding fragrance and ambiance to any room. Its waterless technology eliminates the mess of traditional diffusers, making it an ideal choice for bedrooms, offices, and meditation spaces. Experience the freedom of instant atmosphere without the need for water or complex setups.\n\n- Model: Portable Waterless Diffuser Lamp\n- Type: Diffuser Lamp\n- Power Source: USB Rechargeable\n- Run Time: Up to 8 hours\n- Light Modes: Cool light for clarity and focus, warm light for cozy relaxation\n- No Water Required: True\n- Compact Design: Yes",
+        price: 375.99,
+        images: {
+            "Volcano Design Portable Waterless Diffuser Lamp": "https://localtechza.co.za/images/Lighting-Tech%28A%29/volcano-design-portable-waterless-diffuser-lamp-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/volcano-design-portable-waterless-diffuser-lamp-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/volcano-design-portable-waterless-diffuser-lamp-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/volcano-design-portable-waterless-diffuser-lamp-4.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/volcano-design-portable-waterless-diffuser-lamp-5.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 202,
+        handle: "squishy-bear-clap-night-light",
+        title: "Squishy Bear Clap Night Light",
+        description: "Add a touch of whimsy and soothing light to any room with this adorable Squishy Bear night light. Designed for ultimate convenience, it features intuitive hand-tap controls and a gentle clap-activated function that makes it perfect for kids' bedrooms or nurseries. With multiple colour modes including auto-changing and warm white settings, it creates the perfect ambiance for bedtime or relaxation. The soft, BPA-free silicone construction ensures it is safe for little ones to cuddle.\n\n- Model: Night Light\n- Features: Hand tap control Auto changing mode Warm white mode\n- Connectivity: Micro-USB charging\n- Material: BPA-free silicone shell\n- Safety: Soft and cuddly design\n\nWhat's in the box?\nSquishy Bear Night Light\nMicro-USB cable",
+        price: 275.99,
+        images: {
+            "Squishy Bear Clap Night Light": "https://localtechza.co.za/images/Lighting-Tech%28A%29/squishy-bear-clap-night-light-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/squishy-bear-clap-night-light-2.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 201,
+        handle: "pat-night-light-for-children",
+        title: "Pat Night Light For Children",
+        description: "Add a gentle glow to bedtime routines with this Pat night light for children, designed to soothe little ones and make nighttime easier for parents. This portable lamp features seven vibrant colors and two brightness levels, perfect for use as a baby night light or a calming diaper changing companion. Its rechargeable battery provides up to 10 hours of uninterrupted lighting, ensuring comfort throughout the night.\n\n- Product Type: Night light\n- Material: BPA-free silicone\n- Power Source: Rechargeable via micro USB\n- Lighting Duration: 10 hours\n- Colors: 7 colors\n- Brightness Levels: 2 levels\n- Controls: Power button and remote control\n- Features: Touch-sensitive color change, durable silicone construction, no sharp edges",
+        price: 250.99,
+        images: {
+            "Pat Night Light For Children": "https://localtechza.co.za/images/Lighting-Tech%28A%29/pat-night-light-for-children-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/pat-night-light-for-children-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/pat-night-light-for-children-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/pat-night-light-for-children-4.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/pat-night-light-for-children-5.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 199,
+        handle: "magical-moon-night-light",
+        title: "Magical Moon Night Light",
+        description: "Add a touch of charm to your evenings with the Magical Moon Night Light, the perfect solution for soothing fears of the dark and creating a calming atmosphere in any room. This enchanting night light replicates the moon's surface with realistic craters, offering a soft white glow that mimics real moonlight to help both children and adults relax and drift off to sleep.\n\n- Model: Night Light\n- Illumination Type: Soft white glow\n- Power Source: USB powered\n- Switch Type: Touch control\n- Features: Emits a soft white glow that mimics real moonlight Compact and versatile design Creates a relaxing ambiance perfect for bedtime routines",
+        price: 199.99,
+        images: {
+            "Magical Moon Night Light": "https://localtechza.co.za/images/Lighting-Tech%28A%29/magical-moon-night-light-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/magical-moon-night-light-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/magical-moon-night-light-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/magical-moon-night-light-4.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
         id: 140,
         handle: "night-light-charging-bluetooth-speaker",
         title: "Night Light Charging Bluetooth Speaker",
@@ -2178,6 +2344,28 @@ const products = [
     // =====================
     // Lifestyle Tech
     // =====================
+    {
+        id: 195,
+        handle: "pulse-dual-arc-windproof-igniter",
+        title: "Pulse Dual Arc Windproof Igniter",
+        description: "Tired of lighters that fail when the wind picks up or the fuel runs dry? The Pulse Dual Arc Windproof Igniter is here to solve those frustrating interruptions. This advanced electric arc lighter offers reliable ignition every time, making it the perfect companion for lighting candles on a windy evening or starting a fire outdoors without the fuss of traditional fuel. Its sleek, maintenance-free design ensures your daily routine or outdoor activities run smoothly, providing consistent performance whenever you need it.\n\n- Type: Electric Arc Lighter\n- Features: Transparent shell waterproof design Windproof, oil-free, and gas-free operation Built-in anti-overcharge and anti-over discharge protections Rechargeable lithium battery with USB charging\n\n- Transparent shell waterproof design protects internal components and provides a sleek look.\n- Windproof, oil-free, and gas-free operation means no more fuss with fuel or wind interference.\n- Built-in anti-overcharge and anti-over discharge protections extend battery life, complemented by a battery energy LED indicator for easy monitoring.\n- Powered by a rechargeable lithium battery with USB charging, it delivers consistent performance in a compact size.\n\nCustomers rave about how the Pulse Dual Arc Windproof Igniter has transformed their experience: “I no longer worry about whether my lighter will work outdoors. It’s durable, efficient, and looks great with its transparent casing.”\n\nDon’t let unreliable lighters slow you down. Upgrade to the Pulse Dual Arc Windproof Igniter today and enjoy a windproof, waterproof, and maintenance-free lighter that’s ready whenever you are. Experience effortless ignition that keeps up with your lifestyle!",
+        price: 295.99,
+        images: {
+            "Pulse Dual Arc Windproof Igniter": "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-2.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-3.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-4.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-5.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-6.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-7.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-8.webp"
+        ],
+        options: [],
+        category: "Lifestyle Tech"
+    },
+
     {
         id: 120,
         handle: "light-chaser-smart-backpack",
@@ -2550,6 +2738,47 @@ const products = [
     // Audio Tech
     // =====================
     {
+        id: 196,
+        handle: "bluetooth-helmet-dsp-and-cvc-sound-system",
+        title: "Bluetooth Helmet DSP And CVC Sound System",
+        description: "Upgrade your ride with the Bluetooth Helmet DSP And CVC Sound System, designed for motorcyclists and outdoor enthusiasts who demand clear communication and powerful audio. This DSP and CVC equipped headset features stable Bluetooth connectivity and delivers crisp sound even at high speeds, making it ideal for motorcycles, skiing, and horse riding. With IP67 waterproofing and a long-lasting 800-hour battery capacity, you can stay connected and entertained on any adventure.\n\n- Connectivity: Bluetooth\n- Features: DSP noise cancellation CVC stereo music noise cancellation\n- Control: Alarm clock voice assistant\n- Waterproof: IP67\n- Battery: Capacity 800 hours Play time 90 hours\n- Installation: Velcro stickers and clips for easy helmet installation\n- Microphones: Two soft and hard microphones\n- Compatible with all smartphones\n- Use Cases: Riding motorcycles, skiing, horse riding, MP3, GPS\n\nWHAT'S IN THE BOX?\nBluetooth headset\nVelcro stickers\nVelcro clips",
+        price: 395.99,
+        images: {
+            "Bluetooth Helmet DSP And CVC Sound System": "https://localtechza.co.za/images/Audio-Tech%28A%29/bluetooth-helmet-dsp-and-cvc-sound-system-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/bluetooth-helmet-dsp-and-cvc-sound-system-2.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/bluetooth-helmet-dsp-and-cvc-sound-system-3.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/bluetooth-helmet-dsp-and-cvc-sound-system-4.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/bluetooth-helmet-dsp-and-cvc-sound-system-5.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/bluetooth-helmet-dsp-and-cvc-sound-system-6.webp"
+        ],
+        options: [],
+        category: "Audio Tech"
+    },
+
+    {
+        id: 193,
+        handle: "true-wireless-earbuds-with-power-bank-tws",
+        title: "True Wireless Earbuds With Power Bank TWS",
+        description: "Experience seamless audio freedom with these true wireless earbuds, designed for the modern user who values portability and convenience. Featuring a built-in microphone for hands-free calls and a portable power bank charging case, they are perfect for sports and on-the-go use. The lightweight design and secure fit ensure they stay in place during your active lifestyle, while the digital display keeps you informed of battery status.\n\n- Model: TWS\n- Connectivity: Bluetooth\n- Portable: Lightweight\n- Case: Rechargeable storage case\n- Features: Built-in microphone\n- Sports Design: Fit the shape of your ear perfectly and provides maximum stability\n- With Power Bank: Yes\n- With Digital Display: Yes",
+        price: 175.99,
+        images: {
+            "True Wireless Earbuds With Power Bank TWS": "https://localtechza.co.za/images/Audio-Tech%28A%29/true-wireless-earbuds-with-power-bank-tws-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/true-wireless-earbuds-with-power-bank-tws-2.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/true-wireless-earbuds-with-power-bank-tws-3.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/true-wireless-earbuds-with-power-bank-tws-4.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/true-wireless-earbuds-with-power-bank-tws-5.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/true-wireless-earbuds-with-power-bank-tws-6.webp",
+            "https://localtechza.co.za/images/Audio-Tech%28A%29/true-wireless-earbuds-with-power-bank-tws-7.webp"
+        ],
+        options: [],
+        category: "Audio Tech"
+    },
+
+    {
         id: 130,
         handle: "headphones-with-hanging-earbuds-2-earpieces",
         title: "Headphones with Hanging Earbuds (2 Earpieces)",
@@ -2570,6 +2799,26 @@ const products = [
     // =====================
     // Creator Tech
     // =====================
+    {
+        id: 194,
+        handle: "sx85-wireless-microphone-iphone-type-c-camera-pc",
+        title: "SX85 Wireless Microphone (iPhone/Type C/Camera/PC)",
+        description: "The SX85 wireless microphone offers versatile connectivity for creators using iPhones, USB-C devices, and PCs. Designed for vlogging, live broadcasts, and interviews, it delivers reliable high-definition audio without the need for apps or Bluetooth. With intuitive controls and a robust build, it’s an essential tool for clear sound capture.\n\n- Model: SX85 Wireless Microphone\n- Connectivity: Wireless 2.4GHz\n- Transmission Range: Up to 30 meters (98 feet)\n- Latency: Low latency\n- Noise Reduction: Intelligent noise reduction\n- Microphone Type: Omnidirectional\n- Battery: Built-in large-capacity lithium battery\n- Battery Life: 4-5 hours\n- Compatibility: iPhone, Type C, Camera, PC, Sound cards\n- Accessories Included: Headphones, windproof cover\n- Features: Real-time monitoring, real-time adjustments\n- Dodge Function: Music and microphone volume control\n- Pairing: 2-second quick pairing",
+        price: 875.95,
+        images: {
+            "SX85 Wireless Microphone (iPhone/Type C/Camera/PC)": "https://localtechza.co.za/images/Creator-Tech%28A%29/sx85-wireless-microphone-iphone-type-c-camera-pc-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/sx85-wireless-microphone-iphone-type-c-camera-pc-2.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/sx85-wireless-microphone-iphone-type-c-camera-pc-3.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/sx85-wireless-microphone-iphone-type-c-camera-pc-4.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/sx85-wireless-microphone-iphone-type-c-camera-pc-5.webp",
+            "https://localtechza.co.za/images/Creator-Tech%28A%29/sx85-wireless-microphone-iphone-type-c-camera-pc-6.webp"
+        ],
+        options: [],
+        category: "Creator Tech"
+    },
+
     {
         id: 156,
         handle: "k15-three-in-one-wireless-lapel-microphone-triple-connector-receiver-type-c-lightning-3-5mm-jack-universal-wireless-mic-system-compatible-iphone-android-camera",
@@ -2639,6 +2888,95 @@ const products = [
         ],
         options: [],
         category: "Creator Tech"
+    },
+
+
+    // =====================
+    // Pet Tech
+    // =====================
+    {
+        id: 192,
+        handle: "anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only",
+        title: "Anti-Lost Cat And Dog GPS X Tag Tracker (iPhone Only)",
+        description: "The Anti-Lost Cat And Dog GPS X Tag Tracker offers a reliable way to keep tabs on your furry friends. Designed specifically for iPhone users, this compact tracker uses smart Bluetooth technology to provide real-time location updates and proximity alerts. Whether you have a curious cat or an adventurous dog, you can rest easy knowing you can easily locate your pet or belongings when needed, giving you complete peace of mind.\n\n- Model: Anti-Lost Cat And Dog GPS X Tag Tracker\n- Connectivity: Bluetooth\n- Features: Real-time tracking Proximity alerts",
+        price: 375.99,
+        images: {
+            "Anti-Lost Cat And Dog GPS X Tag Tracker (iPhone Only)": "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-2.webp",
+            "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-3.webp",
+            "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-4.webp",
+            "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-5.webp",
+            "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-6.webp",
+            "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-7.webp",
+            "https://localtechza.co.za/images/Pet%20Tech/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only-8.webp"
+        ],
+        options: [],
+        category: "Pet Tech"
+    },
+
+
+    // =====================
+    // Home Tech
+    // =====================
+    {
+        id: 200,
+        handle: "mirror-function-digital-alarm-clock",
+        title: "Mirror Function Digital Alarm Clock",
+        description: "This sleek mirror function digital alarm clock brings together style and utility for your bedroom or living room. More than just a clock, it doubles as a high-definition makeup mirror, making it an excellent addition to any home decor setup. With a large LED digital display, it clearly shows the time, date, and temperature, while work and rest modes ensure it fits seamlessly into your daily routine. The 12/24-hour system is straightforward to operate, and the time memory function keeps everything accurate even when powered by 3 AAA batteries.\n\nSPECIFICATIONS:\nBRAND:\nMirror Function\n\nMODEL:\nDigital Alarm Clock\n\nDISPLAY TYPE:\nLED Digital\n\n- Mirror Technology\n- Time and Temperature Display\n\nFUNCTION:\nWork and Rest Modes\n12/24-Hour System\nDate Display (Month, Day, Year)\n\nPOWER SOURCE:\n3 AAA Batteries\n\nBRIGHTNESS:\nTwo Brightness Adjustments\n\nDECORATIVE STYLE:\nHome Decoration Match",
+        price: 199.99,
+        images: {
+            "Mirror Function Digital Alarm Clock": "https://localtechza.co.za/images/Home%20Tech/mirror-function-digital-alarm-clock-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Home%20Tech/mirror-function-digital-alarm-clock-2.webp",
+            "https://localtechza.co.za/images/Home%20Tech/mirror-function-digital-alarm-clock-3.webp",
+            "https://localtechza.co.za/images/Home%20Tech/mirror-function-digital-alarm-clock-4.webp",
+            "https://localtechza.co.za/images/Home%20Tech/mirror-function-digital-alarm-clock-5.webp"
+        ],
+        options: [],
+        category: "Home Tech"
+    },
+
+    {
+        id: 198,
+        handle: "diy-modern-3d-wall-clock-glow-in-the-dark",
+        title: "DIY Modern 3D Wall Clock (Glow In The Dark)",
+        description: "Finding a wall clock that balances style, functionality, and an enjoyable DIY experience can be a real challenge. Many people settle for boring, noisy clocks that disrupt the peaceful ambiance of their home and require complicated installation. This often leaves your living space feeling dull and your daily routine cluttered with distractions.\n\nThese noisy, uninspired clocks can affect your life by adding unnecessary stress during quiet moments like sleep or relaxation. A clock that doesn’t complement your décor or creates ticking sounds can take away from the modern, comfortable vibe you want in your home.\n\nThe DIY Modern 3D Wall Clock (Glow in the dark) is the ideal solution to elevate your space with a stylish, silent timepiece you can assemble yourself.\n\n- Easy to assemble with just a few simple steps, making it a fun and engaging activity for friends and family\n- Silent ticking design ensures your sleep and relaxation are never interrupted\n- Glow in the dark feature adds a sleek, modern touch and makes it easy to read time in low light\n- Super easy to install and powered by a single AA battery for ultimate convenience\n\nCustomers rave about how this clock transforms their room without any hassle. One user shared, “Assembling this clock was a fun project, and now it adds such a unique and modern charm to my living room without any ticking noise.”\n\nUpgrade your home décor and enjoy a quiet, stylish timepiece that glows softly at night. Order the DIY Modern 3D Wall Clock today and experience the perfect blend of creativity, style, and silent functionality.",
+        price: 275.99,
+        images: {
+            "DIY Modern 3D Wall Clock (Glow In The Dark)": "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-2.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-3.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-4.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-5.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-6.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-7.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-modern-3d-wall-clock-glow-in-the-dark-8.webp"
+        ],
+        options: [],
+        category: "Home Tech"
+    },
+
+    {
+        id: 197,
+        handle: "diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark",
+        title: "DIY Classic 3D Wall Clock (Roman Numerals)(Glow In The Dark)",
+        description: "Add a timeless yet eye-catching focal point to your home or office with this stunning 3D DIY wall clock. Featuring luminous Roman numerals and a glow-in-the-dark design, it effortlessly combines style with practicality. Crafted from high-quality acrylic, this large statement piece is perfect for anyone looking to upgrade their wall decor with a unique, functional artwork that stands out day and night.\n\n- Model: Classic 3D Wall Clock\n- Type: Wall Clock\n- Size: Large\n- Material: Acrylic\n- Features: Roman Numerals Glow In The Dark DIY Assembly",
+        price: 275.95,
+        images: {
+            "DIY Classic 3D Wall Clock (Roman Numerals)(Glow In The Dark)": "https://localtechza.co.za/images/Home%20Tech/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Home%20Tech/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark-2.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark-3.webp",
+            "https://localtechza.co.za/images/Home%20Tech/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark-4.webp"
+        ],
+        options: [],
+        category: "Home Tech"
     },
 
 ];

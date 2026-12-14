@@ -14,6 +14,8 @@ products/lifestyle-tech
 products/mobile-tech
 products/audio-tech
 products/creator-tech
+products/pet-tech
+products/home-tech
 services
 bookings
 contact
@@ -23,7 +25,6 @@ terms
 privacy
 products/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo
 products/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set
-products/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation
 products/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation
 products/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2
 products/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one
@@ -104,6 +105,8 @@ products/car-dashboard-suction-cup-bracket-phone-holder
 products/automobile-power-supply
 products/10-in-1-jump-starter-with-air-compressor-power-bank-flashlight
 products/4k-4g-sim-card-dual-lens-solar-camera-v380-pro
+products/air-mouse-remote-with-mini-keyboard-6-axis-gyro-sensor
+products/a2000-portable-projector
 products/4k-ultra-hd-tv-stick-wifi-for-android-2-4-5g
 products/4k-android-tv-stick-with-voice-remote
 products/4k-android-tv-stick-with-voice-remote-smart-streaming-media-player
@@ -111,6 +114,9 @@ products/led-app-controled-panel-display
 products/led-display-sign
 products/hd-outdoor-theater-projector
 products/4k-smart-projector
+products/ai-solar-camera-with-dual-lens-and-light-4k-wifi-security-system
+products/ai-camera-with-2in1-ceiling-light
+products/8-camera-poe-nvr-security-kit-with-full-colour-night-vision
 products/4k-solar-security-cameras-outdoor-wifi
 products/4-lens-solar-security-camera-with-always-on-video-aov
 products/4-lens-wifi-surveillance-security-tracking-cam
@@ -119,6 +125,10 @@ products/wifi-outdoor-security-camera-v380-pro-app
 products/solar-wifi-2-0mp-bullet-camera
 products/outdoor-dual-lens-waterproof-wi-fi-camera
 products/dual-lens-wifi-security-camera
+products/volcano-design-portable-waterless-diffuser-lamp
+products/squishy-bear-clap-night-light
+products/pat-night-light-for-children
+products/magical-moon-night-light
 products/night-light-charging-bluetooth-speaker
 products/rgb-car-ambient-interior-lighting-strip-with-app-control
 products/white-and-blue-double-beam-headlight
@@ -126,6 +136,7 @@ products/sound-activated-led-disco-ball
 products/solar-garden-led-decorative-lights-10m
 products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
+products/pulse-dual-arc-windproof-igniter
 products/light-chaser-smart-backpack
 products/waterproof-smartphone-pouch-universal-compatibility-snap-and-lock-seal-clear-window-lanyard-included
 products/usb-travel-charger-2-port-1m-iphone
@@ -143,9 +154,16 @@ products/findergo-smart-anti-loss-tracker-iphone-only
 products/fast-data-cable-3a-multi-connector-set-lightning-type-c-micro
 products/65w-pd-qc3-0-fast-travel-charger
 products/40w-dual-usb-c-quick-charger-travel-adapter
+products/bluetooth-helmet-dsp-and-cvc-sound-system
+products/true-wireless-earbuds-with-power-bank-tws
 products/headphones-with-hanging-earbuds-2-earpieces
+products/sx85-wireless-microphone-iphone-type-c-camera-pc
 products/k15-three-in-one-wireless-lapel-microphone-triple-connector-receiver-type-c-lightning-3-5mm-jack-universal-wireless-mic-system-compatible-iphone-android-camera
 products/v8s-live-broadcast-equipment-microphone-for-live-streaming-lgt240-full-set-mobile-phone-computer-recording-f998
 products/multifunctional-tripod
+products/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only
+products/mirror-function-digital-alarm-clock
+products/diy-modern-3d-wall-clock-glow-in-the-dark
+products/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark
 blog/refurbished-computers-good-as-new-warranty-south-africa
 cart

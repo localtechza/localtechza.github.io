@@ -23,6 +23,8 @@ const categories = [
     { title: "Mobile Tech", path: "/products/mobile-tech" },
     { title: "Audio Tech", path: "/products/audio-tech" },
     { title: "Creator Tech", path: "/products/creator-tech" },
+    { title: "Pet Tech", path: "/products/pet-tech" },
+    { title: "Home Tech", path: "/products/home-tech" },
 ];
 
 // Does this category currently have at least one product people can see?
