@@ -176,41 +176,7 @@ const posts = [
                 text: "Ready to find the right setup? [Browse refurbished computers at LocalTech](/products/all) or give us a shout at 081 6422 215 | localtechza@gmail.com."
             }
         ]
-    },
-    // =====================
-    // Example (kept as a draft — replace with real articles)
-    // =====================
-    {
-        slug: "refurbished-vs-new-pc",
-        title: "Refurbished vs New PC: Which Is Better Value in South Africa?",
-        date: "2026-12-10",
-        updated: "2026-12-10",
-        excerpt:
-            "Refurbished business PCs cost far less than new ones and often last just as long. Here is how to decide between refurbished and new, and what to check before you buy.",
-        image: "",
-        category: "Buying Advice",
-        products: [],
-        draft: true,
-        body: [
-            { type: "p", text: "Buying a computer in South Africa usually comes down to one question: is a refurbished PC worth it, or should you buy new? The answer depends on what you need the machine for." },
-            { type: "h2", text: "Why refurbished business PCs are cheaper" },
-            { type: "p", text: "Large companies replace their machines on a short cycle, so capable business hardware comes back onto the market at a fraction of its original price. The parts are not worn out — they are simply no longer new." },
-            { type: "ul", items: [
-                "Business-grade machines are built to a higher standard than most consumer hardware.",
-                "Refurbished units are tested before they ship.",
-                "Full specifications and condition grades are published on the product page.",
-            ] },
-            { type: "h2", text: "When buying new still makes sense" },
-            { type: "p", text: "If you need the latest generation processor, a specific warranty or a machine that will be supported for many years, new may be the better choice." },
-            { type: "h2", text: "What to check before you buy" },
-            { type: "ol", items: [
-                "The condition grade and what it means.",
-                "The warranty length and who honours it.",
-                "Whether the RAM and storage are upgradeable later.",
-            ] },
-            { type: "p", text: "Not sure which one fits your budget? Call us on 081 6422 215 and we will point you in the right direction." },
-        ],
-    },
+    }
 ];
 
 // Live posts only — drafts never reach the site, the sitemap or the index.
