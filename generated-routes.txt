@@ -25,6 +25,7 @@ terms
 privacy
 products/dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo
 products/refurbished-hp-pro-tower-290-g9-i5-12th-gen-16gb-ddr4-512gb-nvme-hp-p24-g5-24inch-computer-set
+products/refurbished-hp-z4-g4-tower-xeon-w-2145-64gb-ddr4-2-x-1tb-nvme-8tb-hdd-nvidia-quadro-p4000-autocad-workstation
 products/refurbished-dell-precision-3640-tower-i7-10th-gen-16gb-ddr4-512gb-ssd-nvidia-quadro-p620-computer-autocad-workstation
 products/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2
 products/new-lenovo-thinkcentre-m90a-gen-6-ultra-5-225-16gb-ddr5-512gb-nvme-23-8-inch-all-in-one
@@ -84,6 +85,7 @@ products/dell-p2425h-24inch-fhd-led-100hz-computer-monitor-new
 products/refurbished-dell-se2416h-24inch-hd-computer-monitor
 products/refurbished-dell-e2418hn-24inch-hd-computer-monitor
 products/8in1-connection-hub
+products/volume-adjusting-wired-keyboard
 products/professional-gamer-gaming-keyboard
 products/retroforge-wired-keyboard-and-mouse-combo
 products/tech-essentials-combo
@@ -94,6 +96,7 @@ products/usb-illuminated-wired-mouse
 products/usb-metal-gaming-keyboard-k16-usb-gaming-keyboard
 products/wireless-usb-mouse-with-scroll-roller
 products/usb-illuminated-wired-mouse-with-rgb-lighting
+products/rgb-rechargeable-wireless-mouse
 products/large-professional-keyboard-shortcut-reference-mouse-pad
 products/wifi-repeater-range-extender
 products/refurbished-lenovo-thinkpad-hybrid-135w-usb-c-lenovo-accessories
@@ -123,6 +126,7 @@ products/4-lens-wifi-surveillance-security-tracking-cam
 products/4-lens-solar-powered-security-camera-wifi
 products/wifi-outdoor-security-camera-v380-pro-app
 products/solar-wifi-2-0mp-bullet-camera
+products/screw-in-wifi-smart-camera
 products/outdoor-dual-lens-waterproof-wi-fi-camera
 products/dual-lens-wifi-security-camera
 products/volcano-design-portable-waterless-diffuser-lamp
@@ -143,6 +147,7 @@ products/usb-travel-charger-2-port-1m-iphone
 products/usb-travel-charger-2-port-1m-c-type
 products/universal-tablet-and-phone-holder
 products/power-adapter-c-type-20w-cable-excluded
+products/portable-power-bank-20-000mah
 products/multi-angle-portable-phone-stand
 products/multi-adapter-solar-powerbank-8000mah
 products/mini-pocket-wireless-bluetooth-thermal-printer
@@ -154,12 +159,14 @@ products/findergo-smart-anti-loss-tracker-iphone-only
 products/fast-data-cable-3a-multi-connector-set-lightning-type-c-micro
 products/65w-pd-qc3-0-fast-travel-charger
 products/40w-dual-usb-c-quick-charger-travel-adapter
+products/3in1-zinc-alloy-charging-cable
 products/bluetooth-helmet-dsp-and-cvc-sound-system
 products/true-wireless-earbuds-with-power-bank-tws
 products/headphones-with-hanging-earbuds-2-earpieces
 products/sx85-wireless-microphone-iphone-type-c-camera-pc
 products/k15-three-in-one-wireless-lapel-microphone-triple-connector-receiver-type-c-lightning-3-5mm-jack-universal-wireless-mic-system-compatible-iphone-android-camera
 products/v8s-live-broadcast-equipment-microphone-for-live-streaming-lgt240-full-set-mobile-phone-computer-recording-f998
+products/professional-aluminum-tripod
 products/multifunctional-tripod
 products/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only
 products/mirror-function-digital-alarm-clock

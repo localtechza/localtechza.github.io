@@ -80,7 +80,7 @@ const products = [
         ],
         options: [],
         category: "Desktop PCs",
-        status: "draft"
+        status: "out"
     },
 
     {
@@ -737,7 +737,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/refurbished-hp-prodesk-600-g3-mini-pc-i5-8gb-ddr4-256gb-ssd-hp-v197-19inch-computer-set-8.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -964,6 +965,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -1214,7 +1216,8 @@ const products = [
             "https://localtechza.co.za/images/Monitors/dellp2425h3.webp"
         ],
         options: [],
-        category: "Monitors"
+        category: "Monitors",
+        status: "out"
     },
 
     {
@@ -1287,7 +1290,8 @@ const products = [
             "https://localtechza.co.za/images/PC%20Accessories/s-zoom-file-64.webp"
         ],
         options: [],
-        category: "PC Accessories"
+        category: "PC Accessories",
+        status: "out"
     },
 
     {
@@ -1306,7 +1310,7 @@ const products = [
         ],
         options: [],
         category: "PC Accessories",
-        status: "draft"
+        status: "out"
     },
 
     {
@@ -1510,7 +1514,7 @@ const products = [
         ],
         options: [],
         category: "PC Accessories",
-        status: "draft"
+        status: "out"
     },
 
     {
@@ -1675,7 +1679,8 @@ const products = [
             "https://localtechza.co.za/images/Vehicle-Tech%28A%29/7.webp"
         ],
         options: [],
-        category: "Vehicle Tech"
+        category: "Vehicle Tech",
+        status: "out"
     },
 
     {
@@ -2089,7 +2094,8 @@ const products = [
             "https://localtechza.co.za/images/DIY-Security%28A%29/bullet7.webp"
         ],
         options: [],
-        category: "Security Tech"
+        category: "Security Tech",
+        status: "out"
     },
 
     {
@@ -2108,7 +2114,7 @@ const products = [
         ],
         options: [],
         category: "Security Tech",
-        status: "draft"
+        status: "out"
     },
 
     {
@@ -2363,7 +2369,8 @@ const products = [
             "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/pulse-dual-arc-windproof-igniter-8.webp"
         ],
         options: [],
-        category: "Lifestyle Tech"
+        category: "Lifestyle Tech",
+        status: "out"
     },
 
     {
@@ -2458,7 +2465,8 @@ const products = [
             "https://localtechza.co.za/images/Mobile-Tech%28A%29/universal-tablet-and-phone-holder-5.webp"
         ],
         options: [],
-        category: "Mobile Tech"
+        category: "Mobile Tech",
+        status: "out"
     },
 
     {
@@ -2494,7 +2502,7 @@ const products = [
         ],
         options: [],
         category: "Mobile Tech",
-        status: "draft"
+        status: "out"
     },
 
     {
@@ -2730,7 +2738,7 @@ const products = [
         ],
         options: [],
         category: "Mobile Tech",
-        status: "draft"
+        status: "out"
     },
 
 
@@ -2754,7 +2762,8 @@ const products = [
             "https://localtechza.co.za/images/Audio-Tech%28A%29/bluetooth-helmet-dsp-and-cvc-sound-system-6.webp"
         ],
         options: [],
-        category: "Audio Tech"
+        category: "Audio Tech",
+        status: "out"
     },
 
     {
@@ -2792,7 +2801,8 @@ const products = [
             "https://localtechza.co.za/images/Mobile-Tech%28A%29/s1c239debf9784fb6af4a0c4f756e32a.webp"
         ],
         options: [],
-        category: "Audio Tech"
+        category: "Audio Tech",
+        status: "out"
     },
 
 
@@ -2867,7 +2877,7 @@ const products = [
         ],
         options: [],
         category: "Creator Tech",
-        status: "draft"
+        status: "out"
     },
 
     {
