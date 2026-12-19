@@ -247,7 +247,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/dell-pro-16-plus-pb16250-ultra-5-236v-16gb-ddr5-512gb-nvme-16inch-lapto4.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     
@@ -267,7 +268,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-v520-i5-7th-gen-8gb-ddr4-256gb-ssd-computer-3.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "out"
     },
 
     
@@ -380,7 +382,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5560-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a2000-15-6inch-laptop-autocad-workstation-6.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     {
@@ -794,7 +797,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m710s-sff-i5-8gb-ddr4-256gb-ssd-samsung-19inch-lcd-computer-set-4.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
@@ -1004,7 +1008,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/delloptiplex5000refurbisheddesktop3.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     
@@ -1024,7 +1029,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hpelitedesk805g6sffrefurbished33.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "out"
     },
 
     {
