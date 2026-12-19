@@ -1596,6 +1596,25 @@ const products = [
     // Vehicle Tech
     // =====================
     {
+        id: 211,
+        handle: "portable-cordless-inflatable-pump",
+        title: "Portable Cordless Inflatable Pump",
+        description: "This portable cordless inflatable pump is the ultimate solution for riders and travelers who need reliable tire inflation on the go. Compact yet powerful, it delivers fast and efficient performance for motorcycle and bicycle tires alike, ensuring you're never stranded with a flat. Its rechargeable battery and cordless design make it the perfect companion for daily commutes or off-road adventures.\n\nSPECIFICATIONS:\nBRAND:\nPortable\n\nMOTOR TYPE:\nCordless electric\n\nPOWER SOURCE:\nRechargeable battery\n\nINFLATION RATE:\nFast inflation\n\nDISPLAY:\nDigital display\n\nUSAGE:\nMotorcycle tires\n\nBICYCLE TIRES:\nYes\n\nPOWER:\nRechargeable\n\nPORTABILITY:\nCompact\n\n- Cordless design\n\nPORTABLE:\nMini size\n\nUser manual",
+        price: 550.99,
+        images: {
+            "Portable Cordless Inflatable Pump": "https://localtechza.co.za/images/Visual-Tech%28A%29/portable-cordless-inflatable-pump-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/portable-cordless-inflatable-pump-2.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/portable-cordless-inflatable-pump-3.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/portable-cordless-inflatable-pump-4.webp",
+            "https://localtechza.co.za/images/Visual-Tech%28A%29/portable-cordless-inflatable-pump-5.webp"
+        ],
+        options: [],
+        category: "Vehicle Tech"
+    },
+
+    {
         id: 123,
         handle: "2in1-wireless-carplay-and-android-auto-adapter",
         title: "2in1 Wireless CarPlay And Android Auto Adapter",
@@ -2162,6 +2181,140 @@ const products = [
     // Lighting Tech
     // =====================
     {
+        id: 213,
+        handle: "solar-cracked-glass-globe-ball-set-2-pcs-yellow-coloured-light",
+        title: "Solar Cracked Glass Globe Ball Set (2 pcs) Yellow Coloured Light",
+        description: "Add charming solar-powered ambience to your garden or patio with this unique two-piece globe light set. Featuring a creative cracked glass design, these lights cast fascinating shadows and provide a welcoming glow after dark. Powered by an integrated solar panel and dusk-to-dawn sensor, they automatically illuminate at sunset and switch off at sunrise for hassle-free operation. Ideal for adding decorative lighting to outdoor pathways, lawns, or garden beds.\n\n- Model: (2 pcs)\n- Type: Solar Garden Light\n- Colour: Yellow and Coloured\n- Sensor: Dusk to dawn sensor\n- Power Source: Solar panel\n- Light Source: LED\n- Material: Cracked glass\n- Item Set Includes: 2 x Globe lights\n\nBOX CONTENTS:\nWhat's in the box?\n2 x Solar globe lights",
+        price: 350.99,
+        images: {
+            "Solar Cracked Glass Globe Ball Set (2 pcs) Yellow Coloured Light": "https://localtechza.co.za/images/Lighting-Tech%28A%29/solar-cracked-glass-globe-ball-set-2-pcs-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/solar-cracked-glass-globe-ball-set-2-pcs-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/solar-cracked-glass-globe-ball-set-2-pcs-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/solar-cracked-glass-globe-ball-set-2-pcs-4.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/solar-cracked-glass-globe-ball-set-2-pcs-5.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 209,
+        handle: "colourful-desktop-usb-mini-fan",
+        title: "Colourful Desktop USB Mini Fan",
+        description: "This compact Colourful Desktop USB Mini Fan is perfect for adding a refreshing breeze to any workspace or study area. With three adjustable speed settings and a silent copper motor, it delivers powerful airflow without the noise, making it ideal for desks, bedrooms, or offices. Its portable design and USB power options ensure you stay cool wherever you need it.\n\n- Model: Desktop USB Mini Fan\n- Type: Mini Fan\n- Speed Settings: Low/Mid/High\n- Blades: 3\n- Motor: Copper\n- Power Source: USB Rechargeable\n- Battery Capacity: 1500 mAh\n- Port Type: USB\n- Noise Level: Quiet Operation\n- Description: What's in the box? - 1x Colourful Desktop USB Mini Fan - 1x USB Charging Cable",
+        price: 299.50,
+        images: {
+            "Colourful Desktop USB Mini Fan": "https://localtechza.co.za/images/Lighting-Tech%28A%29/colourful-desktop-usb-mini-fan-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/colourful-desktop-usb-mini-fan-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/colourful-desktop-usb-mini-fan-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/colourful-desktop-usb-mini-fan-4.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 208,
+        handle: "usb-rechargeable-3d-led-creative-wooden-book-night-light",
+        title: "USB Rechargeable 3D LED Creative Wooden Book Night Light",
+        description: "A compact and portable lighting solution perfect for adding a warm ambiance to any space. This creative wooden book light features a foldable, flexible design that makes it easy to carry and place anywhere, ideal for travel or bedside use. The LED illumination provides sufficient brightness to see clearly even during daytime hours, while creating a beautiful atmospheric glow at night without overwhelming the surroundings. Crafted from eco-friendly materials, it combines durability with a natural aesthetic, ensuring a safe and long-lasting lighting experience.\n\n- Light Source: LED light\n- Charging Method: USB\n- Charging Voltage: DC5V 1A\n- Charging Time: 3-4 hours\n- Use Time: 5-6 hours\n- Stand: foldable\n- Material: Eco-friendly waterproof material and wood\n- Size: 10x8x2.5cm\n- Working Voltage: DC5V 1A\n- Battery Capacity: 3.7V/small 600mAh",
+        price: 299.50,
+        images: {
+            "USB Rechargeable 3D LED Creative Wooden Book Night Light": "https://localtechza.co.za/images/Lighting-Tech%28A%29/usb-rechargeable-3d-led-creative-wooden-book-night-light-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/usb-rechargeable-3d-led-creative-wooden-book-night-light-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/usb-rechargeable-3d-led-creative-wooden-book-night-light-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/usb-rechargeable-3d-led-creative-wooden-book-night-light-4.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/usb-rechargeable-3d-led-creative-wooden-book-night-light-5.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/usb-rechargeable-3d-led-creative-wooden-book-night-light-6.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/usb-rechargeable-3d-led-creative-wooden-book-night-light-7.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 207,
+        handle: "starfish-sky-projector-lamp",
+        title: "Starfish Sky Projector Lamp",
+        description: "Add a touch of serene elegance to any room with the Starfish Sky Projector Lamp, a stunning lighting solution designed to create a captivating atmosphere. Perfect for bedrooms, living rooms, or as a unique gift, this lamp projects mesmerising starry skies and ocean-inspired patterns that transform your space into a calming retreat. Its intuitive design and soothing visuals make it an ideal addition for relaxation, meditation, or simply enhancing your home decor with a hint of celestial beauty.\n\n- Model: Sky Projector Lamp\n- Light Type: Projector\n- Power Source: USB\n- Colour: White\n- Control Method: Button control\n- Features: Atmospheric lighting\n- Projection Patterns: Star and ocean wave patterns",
+        price: 420.99,
+        images: {
+            "Starfish Sky Projector Lamp": "https://localtechza.co.za/images/Lighting-Tech%28A%29/starfish-sky-projector-lamp-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/starfish-sky-projector-lamp-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/starfish-sky-projector-lamp-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/starfish-sky-projector-lamp-4.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/starfish-sky-projector-lamp-5.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 206,
+        handle: "kitten-night-light-usb-portable-charge-remote-controller",
+        title: "Kitten Night Light USB Portable Charge Remote Controller",
+        description: "Add a cozy glow to any room with this adorable kitten night light. Perfect as a bedside lamp for reading or feeding, or as a calming night light for children afraid of the dark. Featuring touch control, colour-changing modes and a remote, it’s a practical and stylish addition to any home office or nursery.\n\n- Type: Night Light\n- Materials: Silicone and ABS\n- Colour: 8 Colour Changing Breathing Modes\n- Power Source: USB Portable Charge\n- Control: Remote Controller\n- Timing Function: 30/60-minute automatic shut-off\n- Safety Certification: BPA free, Food grade silicone",
+        price: 350.99,
+        images: {
+            "Kitten Night Light USB Portable Charge Remote Controller": "https://localtechza.co.za/images/Lighting-Tech%28A%29/kitten-night-light-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/kitten-night-light-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/kitten-night-light-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/kitten-night-light-4.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/kitten-night-light-5.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/kitten-night-light-6.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/kitten-night-light-7.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 205,
+        handle: "colour-changing-led-mood-light",
+        title: "Colour Changing LED Mood Light",
+        description: "Add a splash of colour to your space with this versatile colour changing LED mood light. Perfect for bedrooms, living rooms, or office desks, this lamp offers 7 rich LED colors to match your mood or décor. Its portable design and USB rechargeable battery make it ideal for relaxation, reading, or setting the vibe anywhere you go.\n\n- Model: Mood Light\n- Type: LED Night Light\n- Colors: 7 colors\n- Power Source: USB Rechargeable\n- Battery: Built-in lithium-ion\n- Port: USB\n- Design: Portable cordless\n- Use: Night light, mood enhancer, decor piece\n\nWhat's in the box?:\n- LED Mood Light\n- USB charging cable",
+        price: 250.99,
+        images: {
+            "Colour Changing LED Mood Light": "https://localtechza.co.za/images/Lighting-Tech%28A%29/colour-changing-led-mood-light-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/colour-changing-led-mood-light-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/colour-changing-led-mood-light-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/colour-changing-led-mood-light-4.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
+        id: 204,
+        handle: "astronaut-space-led-night-light",
+        title: "Astronaut Space LED Night Light",
+        description: "Add a touch of wonder to bedtime with this astronaut-themed night light that projects captivating scenes across the ceiling. Perfect for children who love space exploration, dinosaurs, or underwater adventures, this versatile lamp offers multiple projection patterns to suit any mood. With four vibrant colours and rotating effects, it creates a soothing atmosphere that helps little ones drift off to sleep.\n\n- Projection Type: Rotating Projection\n- Light Colors: 4x light colors\n- Projection Patterns: Travelling in outer space, Age of Dinosaurs, Submarine world, Space girl, Animal planet and Happy Halloween\n- Music: Music",
+        price: 350.99,
+        images: {
+            "Astronaut Space LED Night Light": "https://localtechza.co.za/images/Lighting-Tech%28A%29/astronaut-space-led-night-light-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/astronaut-space-led-night-light-2.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/astronaut-space-led-night-light-3.webp",
+            "https://localtechza.co.za/images/Lighting-Tech%28A%29/astronaut-space-led-night-light-4.webp"
+        ],
+        options: [],
+        category: "Lighting Tech"
+    },
+
+    {
         id: 203,
         handle: "volcano-design-portable-waterless-diffuser-lamp",
         title: "Volcano Design Portable Waterless Diffuser Lamp",
@@ -2356,6 +2509,25 @@ const products = [
     // =====================
     // Lifestyle Tech
     // =====================
+    {
+        id: 215,
+        handle: "underground-metal-detector",
+        title: "Underground Metal Detector",
+        description: "This underground metal detector is built for serious treasure hunters and hobbyists who need reliable performance in the field. Designed to discriminate between ferrous and non-ferrous targets, it offers adjustable sensitivity and volume control to fine-tune your search. The device features a large 202mm search coil and adjustable height settings, making it versatile for various terrains and user heights. Whether you are looking for coins, relics, or precious metals, this detector provides the depth and reliability you need.\n\nFREQUENCY:\n6KHz\n\nVOLTAGE RANGE:\n7.2~9.6V\n\nDISPLAY MODE:\nMechanical indicator mode, sound mode\n\nOPERATING MODE:\nAll metal, disc\n\nSENSITIVITY:\n>18cm / 7.09\" (Test Coin: 1 CNY)\n\nDISTINGUISH:\nFerrous and non-ferrous\n\nAdjustable\n\nVOLUME:\n\nHEADPHONE JACK:\n3.5mm\n\nBATTERY CONDITION INDICATOR:\nYES\n\nDETECT OBJECTS:\nMetal(Iron nail, iron covering, aluminum ring, small aluminum product, coins, gold, bronze, silver)\n\nDETECTION DEPTH:\n15-30cm / 3.94-11.81inch\n\nPOWER SUPPLY:\n2 x 6F22 9V battery (NOT included)\n\nSEARCH COIL DIAMETER:\n202mm / 7.95in\n\nADJUSTABLE HEIGHT OF DETECTOR:\n82-113cm / 32.28-44.49inch\n\nBOX CONTENTS:\nWhat's in the box?\n- Metal Detector Unit\n- Shovel (Optional)\n- Headphones (Optional)",
+        price: 1450.99,
+        images: {
+            "Underground Metal Detector": "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/underground-metal-detector-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/underground-metal-detector-2.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/underground-metal-detector-3.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/underground-metal-detector-4.webp",
+            "https://localtechza.co.za/images/Lifestyle-Tech%28A%29/underground-metal-detector-5.webp"
+        ],
+        options: [],
+        category: "Lifestyle Tech"
+    },
+
     {
         id: 195,
         handle: "pulse-dual-arc-windproof-igniter",
@@ -2837,12 +3009,12 @@ const products = [
 
     {
         id: 156,
-        handle: "k15-three-in-one-wireless-lapel-microphone-triple-connector-receiver-type-c-lightning-3-5mm-jack-universal-wireless-mic-system-compatible-iphone-android-camera",
-        title: "K15 Three-In-One Wireless Lapel Microphone Triple-Connector Receiver Type-C Lightning 3.5mm Jack Universal Wireless Mic System Compatible iPhone Android Camera",
+        handle: "k15-3in1-wireless-lapel-microphone",
+        title: "K15 3-in-1 Wireless Lapel Microphone",
         description: "The K15 Three-In-One Wireless Lapel Microphone is the ultimate all-in-one audio solution for creators who need flexibility and crystal-clear sound. This universal wireless mic system works seamlessly with iPhones, Android phones, and cameras, delivering professional audio without the need for adapters or complicated setups. With triple-connector receivers and dual-microphone support, it is perfectly suited for interviews, tutorials, vlogging, and live streaming on platforms like YouTube and TikTok. The plug-and-play convenience and real-time audio sync make it an essential tool for anyone looking to elevate their content creation game.\n\n- Model: K15 Three-In-One Wireless Lapel Microphone\n- Receiver Type: Triple-Connector Receiver (Type-C, Lightning, and 3.5mm jack)\n- Connectivity: Wireless\n- Transmission Range: Up to 20 meters\n- Wireless Technology: 2.4GHz\n- Dual Microphones: Yes\n- Battery Life: Up to 6 hours\n- Charging: USB-C charging cable\n- Noise Reduction: Smart noise reduction\n- Audio Sync: Real-time audio sync\n- Weight: Lightweight\n- Travel Friendly: Compact and easy to carry\n- Use Cases: YouTube, TikTok, interviews, live streaming, online teaching, meetings\n\nWhat's in the box?:\nK15 Three-In-One Wireless Lapel Microphone\nReceiver unit\nDual clip-on microphones\nUSB-C charging cable",
         price: 199.99,
         images: {
-            "K15 Three-In-One Wireless Lapel Microphone Triple-Connector Receiver Type-C Lightning 3.5mm Jack Universal Wireless Mic System Compatible iPhone Android Camera": "https://localtechza.co.za/images/Creator-Tech%28A%29/3in1-wireless-lapel-mobile-phones-microphone-1.webp"
+            "K15 3-in-1 Wireless Lapel Microphone": "https://localtechza.co.za/images/Creator-Tech%28A%29/3in1-wireless-lapel-mobile-phones-microphone-1.webp"
         },
         allImages: [],
         options: [],
@@ -2936,6 +3108,60 @@ const products = [
     // =====================
     // Home Tech
     // =====================
+    {
+        id: 214,
+        handle: "usb-automatic-fly-catcher-trap",
+        title: "USB Automatic Fly Catcher Trap",
+        description: "Tired of constantly swatting and spraying to keep flies at bay? The USB Automatic Fly Catcher Trap offers a smarter, hassle-free solution for maintaining a pest-free environment. This innovative device combines cutting-edge technology with practical design to deliver efficient fly control without the noise or mess of traditional methods. Its compact and portable design makes it ideal for use in kitchens, dining areas, offices, and even outdoor spaces like patios and campsites.\n\n- Power Source: USB\n- Traffic Method: intelligent sensor technology\n- Collection Container: securely captures flies\n- Design: compact and portable\n- Power: silent motor operation",
+        price: 299.99,
+        images: {
+            "USB Automatic Fly Catcher Trap": "https://localtechza.co.za/images/Home%20Tech/usb-automatic-fly-catcher-trap-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Home%20Tech/usb-automatic-fly-catcher-trap-2.webp",
+            "https://localtechza.co.za/images/Home%20Tech/usb-automatic-fly-catcher-trap-3.webp"
+        ],
+        options: [],
+        category: "Home Tech"
+    },
+
+    {
+        id: 212,
+        handle: "round-design-electric-mosquito-swatter",
+        title: "Round Design Electric Mosquito Swatter",
+        description: "Add a buzz-free zone to your home with this sleek, rechargeable mosquito swatter designed for efficient indoor insect control. The triple-layer mesh ensures quick elimination, while the ergonomic handle and LED indicators make it comfortable and easy to use for everyday household needs.\n\n- Power: Rechargeable battery\n- Features: LED indicators safety mesh charging base\n- Use: Indoor insect control",
+        price: 350.99,
+        images: {
+            "Round Design Electric Mosquito Swatter": "https://localtechza.co.za/images/Home%20Tech/round-design-electric-mosquito-swatter-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Home%20Tech/round-design-electric-mosquito-swatter-2.webp",
+            "https://localtechza.co.za/images/Home%20Tech/round-design-electric-mosquito-swatter-3.webp",
+            "https://localtechza.co.za/images/Home%20Tech/round-design-electric-mosquito-swatter-4.webp",
+            "https://localtechza.co.za/images/Home%20Tech/round-design-electric-mosquito-swatter-5.webp",
+            "https://localtechza.co.za/images/Home%20Tech/round-design-electric-mosquito-swatter-6.webp"
+        ],
+        options: [],
+        category: "Home Tech"
+    },
+
+    {
+        id: 210,
+        handle: "led-digital-wall-clock-24-5-cm",
+        title: "LED Digital Wall Clock (24.5 cm)",
+        description: "This sleek LED digital wall clock is the perfect addition to any modern home or office, offering clear timekeeping with its easy-to-read display. Featuring a convenient 24.5 cm size, it provides excellent visibility and functionality for your space. The clock supports both 12 and 24-hour formats and includes temperature monitoring, making it a practical and stylish choice for any room.\n\nSPECIFICATIONS:\nBRAND:\nAvailable design will be supplied\n\nMODEL:\nLED Digital Wall Clock\n\nSIZE:\n24.5 cm\n\nTYPE:\nDigital Wall Clock\n\nDISPLAY:\nLED digital display\n\nFUNCTIONS:\n12 or 24 hour format\n°C or °F temperature display\n\nTEMPERATURE SENSING:\nRoom temperature sensing\n\nMATERIAL:\nGlass clock face\n\nSUITABLE FOR:\nLiving rooms, bedrooms, kitchens, offices, classrooms, farmhouses and gyms\n\nGIFT IDEAL:\nGreat gift choice for family and friends",
+        price: 499.99,
+        images: {
+            "LED Digital Wall Clock (24.5 cm)": "https://localtechza.co.za/images/Home%20Tech/led-digital-wall-clock-24-5-cm-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Home%20Tech/led-digital-wall-clock-24-5-cm-2.webp",
+            "https://localtechza.co.za/images/Home%20Tech/led-digital-wall-clock-24-5-cm-3.webp"
+        ],
+        options: [],
+        category: "Home Tech"
+    },
+
     {
         id: 200,
         handle: "mirror-function-digital-alarm-clock",

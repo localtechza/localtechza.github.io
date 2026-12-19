@@ -100,6 +100,7 @@ products/rgb-rechargeable-wireless-mouse
 products/large-professional-keyboard-shortcut-reference-mouse-pad
 products/wifi-repeater-range-extender
 products/refurbished-lenovo-thinkpad-hybrid-135w-usb-c-lenovo-accessories
+products/portable-cordless-inflatable-pump
 products/2in1-wireless-carplay-and-android-auto-adapter
 products/ag-22-portable-digital-air-compressor
 products/electric-liquid-transfer-pump
@@ -129,6 +130,13 @@ products/solar-wifi-2-0mp-bullet-camera
 products/screw-in-wifi-smart-camera
 products/outdoor-dual-lens-waterproof-wi-fi-camera
 products/dual-lens-wifi-security-camera
+products/solar-cracked-glass-globe-ball-set-2-pcs-yellow-coloured-light
+products/colourful-desktop-usb-mini-fan
+products/usb-rechargeable-3d-led-creative-wooden-book-night-light
+products/starfish-sky-projector-lamp
+products/kitten-night-light-usb-portable-charge-remote-controller
+products/colour-changing-led-mood-light
+products/astronaut-space-led-night-light
 products/volcano-design-portable-waterless-diffuser-lamp
 products/squishy-bear-clap-night-light
 products/pat-night-light-for-children
@@ -140,6 +148,7 @@ products/sound-activated-led-disco-ball
 products/solar-garden-led-decorative-lights-10m
 products/intelligent-led-string-wire-lights-15m-150leds
 products/decorative-christmas-novelty-string-lights-3m
+products/underground-metal-detector
 products/pulse-dual-arc-windproof-igniter
 products/light-chaser-smart-backpack
 products/waterproof-smartphone-pouch-universal-compatibility-snap-and-lock-seal-clear-window-lanyard-included
@@ -164,11 +173,14 @@ products/bluetooth-helmet-dsp-and-cvc-sound-system
 products/true-wireless-earbuds-with-power-bank-tws
 products/headphones-with-hanging-earbuds-2-earpieces
 products/sx85-wireless-microphone-iphone-type-c-camera-pc
-products/k15-three-in-one-wireless-lapel-microphone-triple-connector-receiver-type-c-lightning-3-5mm-jack-universal-wireless-mic-system-compatible-iphone-android-camera
+products/k15-3in1-wireless-lapel-microphone
 products/v8s-live-broadcast-equipment-microphone-for-live-streaming-lgt240-full-set-mobile-phone-computer-recording-f998
 products/professional-aluminum-tripod
 products/multifunctional-tripod
 products/anti-lost-cat-and-dog-gps-x-tag-tracker-iphone-only
+products/usb-automatic-fly-catcher-trap
+products/round-design-electric-mosquito-swatter
+products/led-digital-wall-clock-24-5-cm
 products/mirror-function-digital-alarm-clock
 products/diy-modern-3d-wall-clock-glow-in-the-dark
 products/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark

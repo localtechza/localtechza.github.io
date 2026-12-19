@@ -129,9 +129,12 @@ for loc in tree.findall(".//" + NS + "loc"):
     page = inject_page_meta(page, rel, f"{BASE}/{rel}/")
 
     dest = BUILD / rel
-    dest.mkdir(parents=True, exist_ok=True)
-    (dest / "index.html").write_text(page, encoding="utf-8")
-    written.append(rel)
+    try:
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "index.html").write_text(page, encoding="utf-8")
+        written.append(rel)
+    except OSError as exc:
+        print(f"warning: skipped route (path too long or invalid): {rel[:120]}... ({exc})")
 
 # Non-indexable app routes (e.g. /cart/): HTTP 200, no sitemap entry, noindex.
 for rel in EXTRA_ROUTES:
@@ -143,9 +146,12 @@ for rel in EXTRA_ROUTES:
     )
 
     dest = BUILD / rel
-    dest.mkdir(parents=True, exist_ok=True)
-    (dest / "index.html").write_text(page, encoding="utf-8")
-    written.append(rel)
+    try:
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "index.html").write_text(page, encoding="utf-8")
+        written.append(rel)
+    except OSError as exc:
+        print(f"warning: skipped route (path too long or invalid): {rel[:120]}... ({exc})")
 
 MANIFEST.write_text("\n".join(written) + "\n", encoding="utf-8")
 print(f"created {len(written)} real route pages in build/")
