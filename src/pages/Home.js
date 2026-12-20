@@ -2,6 +2,8 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import FeaturedCarousel from "../components/FeaturedCarousel";
+import TrustBadges from "../components/TrustBadges";
+import Reviews from "../components/Reviews";
 import categories, { categoryHasProducts } from "../data/categories";
 import "../styles/Home.css";
 import "../styles/HybridBanner.css";
@@ -92,8 +94,16 @@ const Home = () => {
                     </div>
                 </div>
 
+                {/* Trust signals — warranty, delivery, workshop address.
+                    Every claim mirrors About/Terms; keep them in sync. */}
+                <TrustBadges />
+
                 {/* Featured Products Carousel */}
                 <FeaturedCarousel showAllPath="/products/all" />
+
+                {/* Customer reviews — renders an honest "be the first"
+                    CTA until real reviews are added in src/data/reviews.js */}
+                <Reviews />
 
                 {/* PC repairs banner — one image with the wording baked in,
                     the whole picture links to the bookings page. */}

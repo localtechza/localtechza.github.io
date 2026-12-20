@@ -77,6 +77,42 @@
     -->
     <link rel="canonical" href="https://localtechza.co.za/" />
     <title>LocalTech | Computers, PC Parts & Tech</title>
+
+    <!--
+      Structured data (JSON-LD): tells Google who the business is in a
+      machine-readable way — name, address, phone, email, socials. This is
+      one of the signals used for Merchant Center misrepresentation checks
+      and seller ratings. Keep it in sync with src/components/Contact.js
+      and src/pages/About.js if details change.
+    -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ComputerStore",
+        "name": "LocalTech",
+        "url": "https://localtechza.co.za/",
+        "image": "https://localtechza.co.za/logo20.png",
+        "description": "Local PC workshop in Waterfall, KZN — sells refurbished desktop PCs, laptops, mini PCs, monitors, gaming PCs and accessories, and repairs, upgrades and builds computers.",
+        "telephone": "+27816422215",
+        "email": "localtechza@gmail.com",
+        "priceRange": "R",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "44 Kundalila Road",
+          "addressLocality": "Waterfall",
+          "addressRegion": "KwaZulu-Natal",
+          "addressCountry": "ZA"
+        },
+        "sameAs": [
+          "https://www.facebook.com/localtechzacomputers",
+          "https://www.instagram.com/localtechcomputers/"
+        ],
+        "areaServed": {
+          "@type": "Country",
+          "name": "South Africa"
+        }
+      }
+    </script>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
