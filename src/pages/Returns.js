@@ -11,7 +11,7 @@ const Returns = () => {
             <main className="legal-page">
                 <article className="legal-card">
                     <h1>Returns &amp; Refunds</h1>
-                    <p className="legal-updated">Last updated: 30 November 2026</p>
+                    <p className="legal-updated">Last updated: 21 December 2026</p>
 
                     <p>
                         We want you to be happy with what you bought. If something is wrong,
@@ -38,6 +38,21 @@ const Returns = () => {
                         <strong>Please do not send anything back before you hear from us.</strong>{" "}
                         Unannounced parcels can get lost, and we want to make sure your return
                         reaches us safely.
+                    </p>
+
+                    <h2>Change of mind</h2>
+                    <p>
+                        We do not accept change of mind returns. We are a small workshop
+                        rather than a warehouse, every refurbished computer is tested and
+                        graded before it ships, and we cannot take an item back because you
+                        changed your mind or found a better price elsewhere.
+                    </p>
+                    <p>
+                        That is a different situation from a fault. If the item is faulty, not
+                        as described, or arrived damaged, the next section applies and we make
+                        it right at our cost. You do not have to send a faulty item back
+                        unused: a fault means it has been used, and that is exactly what we
+                        expect.
                     </p>
 
                     <h2>If the item is faulty, not as described, or arrives damaged</h2>
@@ -106,6 +121,40 @@ const Returns = () => {
                             not cover accidental damage, liquid damage, or unauthorised repair.
                         </li>
                     </ul>
+
+                    <h2>Warranty on our computers</h2>
+                    <p>
+                        The warranty on a computer is the one shown on that computer's own
+                        product page, and that is the warranty that applies. There is no single
+                        blanket figure, because the machines are not all the same:
+                    </p>
+                    <ul>
+                        <li>
+                            Some computers are <strong>new</strong> and carry a longer
+                            manufacturer warranty than a refurbished one would.
+                        </li>
+                        <li>
+                            Most <strong>refurbished</strong> computers carry{" "}
+                            <strong>12 months</strong> from us.
+                        </li>
+                        <li>
+                            Some machines <strong>carry over the supplier or manufacturer
+                            warranty</strong> that came with them, and the product page names
+                            the exact end date rather than a number of months.
+                        </li>
+                    </ul>
+                    <p>
+                        Read the warranty line on the product page you are buying. If it is not
+                        clear, ask us before you order and we will tell you exactly what
+                        covers that machine.
+                    </p>
+                    <p>
+                        If a computer <strong>arrives damaged</strong>, tell us within{" "}
+                        <strong>7 calendar days</strong> of delivery so we can take it up with
+                        the courier while the claim is still fresh. For a fault that appears
+                        inside the warranty period, contact us as soon as you notice it and we
+                        will repair, replace or refund it.
+                    </p>
 
                     <h2>Supplier warranty terms (where applicable)</h2>
                     <p>
