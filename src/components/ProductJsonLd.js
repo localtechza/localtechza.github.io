@@ -52,6 +52,43 @@ const ProductJsonLd = ({ product }) => {
                 name: "LocalTech",
                 url: SITE,
             },
+            // Where this product ships to. Merchant Center reads this as the
+            // shipping attribute, and without it Google assigned a default
+            // English-speaking market (United States) to 5 products, which
+            // then failed with "Missing shipping info in some countries".
+            // addressCountry ZA is the whole point: it declares South Africa
+            // as the only destination, so the United States stops being
+            // inferred. Rates and timings mirror src/utils/shippingRate.js
+            // and the Merchant Center shipping policy (flat R219 fallback,
+            // free over R1500, 3 to 10 days, South Africa only).
+            shippingDetails: {
+                "@type": "OfferShippingDetails",
+                shippingRate: {
+                    "@type": "MonetaryAmount",
+                    value: "219",
+                    currency: "ZAR",
+                },
+                shippingDestination: {
+                    "@type": "DefinedRegion",
+                    addressCountry: "ZA",
+                },
+                deliveryTime: {
+                    "@type": "ShippingDeliveryTime",
+                    handlingTime: {
+                        "@type": "QuantitativeValue",
+                        minValue: 0,
+                        maxValue: 1,
+                        unitCode: "DAY",
+                    },
+                    transitTime: {
+                        "@type": "QuantitativeValue",
+                        minValue: 3,
+                        maxValue: 10,
+                        unitCode: "DAY",
+                    },
+                },
+                shippingLabel: "Free courier delivery on orders over R1500, anywhere in SA",
+            },
         };
 
         const condition = conditionFor(product.title);
