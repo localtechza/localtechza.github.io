@@ -58,9 +58,14 @@ const ProductJsonLd = ({ product }) => {
             // then failed with "Missing shipping info in some countries".
             // addressCountry ZA is the whole point: it declares South Africa
             // as the only destination, so the United States stops being
-            // inferred. Rates and timings mirror src/utils/shippingRate.js
-            // and the Merchant Center shipping policy (flat R219 fallback,
-            // free over R1500, 3 to 10 days, South Africa only).
+            // inferred.
+            //
+            // Timings are the member's real operation, not a guess:
+            // handlingTime is same day, because a machine is tested and put
+            // on the courier the day it arrives. transitTime is 2 to 3 days
+            // with The Courier Guy. Supplier lead time is not in here on
+            // purpose: it is stock availability, not shipping, and folding
+            // it in would overstate how long the courier takes.
             shippingDetails: {
                 "@type": "OfferShippingDetails",
                 shippingRate: {
@@ -82,8 +87,8 @@ const ProductJsonLd = ({ product }) => {
                     },
                     transitTime: {
                         "@type": "QuantitativeValue",
-                        minValue: 3,
-                        maxValue: 10,
+                        minValue: 2,
+                        maxValue: 3,
                         unitCode: "DAY",
                     },
                 },
