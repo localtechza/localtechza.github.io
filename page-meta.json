@@ -4,6 +4,13 @@
     "description": "Buying advice, repairs and maintenance tips from the LocalTech workshop in Waterfall, KwaZulu-Natal.",
     "url": "https://localtechza.co.za/blog/"
   },
+  "blog/ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa": {
+    "title": "SSD vs HDD: Which Upgrade Makes an Old PC Feel Faster? | LocalTech",
+    "description": "A slow old PC often feels faster with an SSD. Learn when an SSD upgrade helps, when an HDD still fits, and when to repair or replace the computer.",
+    "url": "https://localtechza.co.za/blog/ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa/",
+    "type": "article",
+    "image": "https://localtechza.co.za/images/blog/ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa.webp"
+  },
   "blog/refurbished-computers-good-as-new-warranty-south-africa": {
     "title": "Refurbished Computers That Are as Good as New, With a Warranty and a Lower Price | LocalTech",
     "description": "A refurbished computer can handle the same everyday work as a new one when it has been properly tested, sold with a clear warranty, and matched to the job you need it to do.",

@@ -45,6 +45,7 @@ products/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-r
 products/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade
 products/refurbished-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation
 products/refurbished-dell-precision-3561-i7-16gb-ddr4-512gb-nvme-nvidia-t1200-15-6-inch-laptop-autocad-workstation
+products/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade
 products/refurbished-hp-dragonfly-g4-i7-13th-gen-16gb-ddr5-256gb-nvme-13-5-inch-laptop
 products/demo-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-512gb-nvme-14inch-laptop-demo
 products/refurbished-dell-pro-14-plus-pb14250-ultra-5-235u-16gb-ddr5-256gb-nvme-14inch-laptop
@@ -184,5 +185,6 @@ products/led-digital-wall-clock-24-5-cm
 products/mirror-function-digital-alarm-clock
 products/diy-modern-3d-wall-clock-glow-in-the-dark
 products/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark
+blog/ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa
 blog/refurbished-computers-good-as-new-warranty-south-africa
 cart

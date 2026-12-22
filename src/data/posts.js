@@ -39,6 +39,167 @@
 
 const posts = [
         {
+        slug: "ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa",
+        title: "SSD vs HDD: Which Upgrade Makes an Old PC Feel Faster?",
+        date: "2026-12-22",
+        updated: "2026-12-22",
+        excerpt: "A slow old PC often feels faster with an SSD. Learn when an SSD upgrade helps, when an HDD still fits, and when to repair or replace the computer.",
+        image: "https://localtechza.co.za/images/blog/ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa.webp",
+        category: "Upgrades",
+        products: [],
+        draft: false,
+        body: [
+            {
+                type: "p",
+                text: "﻿--- title: \"SSD vs HDD: Which Upgrade Makes an Old PC Feel Faster?\" description: \"A slow old PC often feels faster with an SSD. Learn when an SSD upgrade helps, when an HDD still fits, and when to repair or replace the computer.\" slug: \"ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa\" date: \"2026-12-21\" author: \"LocalTech Team\" image: \"\" keywords: \"SSD vs HDD for old PC, upgrade old PC with SSD South Africa, SSD upgrade, old PC slow, refurbished computers South Africa\" category: \"Upgrades\" tags: [\"SSD\", \"HDD\", \"PC Upgrades\", \"Repairs\", \"South Africa\"] ---"
+            },
+            {
+                type: "p",
+                text: "If your old PC feels slow, an SSD is often the upgrade that makes the biggest difference you can feel. Starting up, opening files, and loading programs usually become much quicker because an SSD reads data faster than an older hard drive."
+            },
+            {
+                type: "p",
+                text: "That does not mean every slow computer needs the same fix. The right choice depends on what is actually causing the problem."
+            },
+            {
+                type: "h2",
+                text: "What is the difference between an SSD and an HDD?"
+            },
+            {
+                type: "p",
+                text: "An HDD (hard disk drive) stores data on spinning disks. A small mechanical arm moves to read and write that data. It works, but it takes time for the parts to move."
+            },
+            {
+                type: "p",
+                text: "An SSD (solid state drive) stores data in flash memory with no moving parts. Because it does not wait for a disk to spin into place, it can find and load data much faster."
+            },
+            {
+                type: "p",
+                text: "Both can store your files. The difference you notice most is speed and responsiveness."
+            },
+            {
+                type: "h2",
+                text: "Why does an SSD make an old PC feel faster?"
+            },
+            {
+                type: "p",
+                text: "When a computer runs from an HDD, everyday tasks have to wait for the drive. You see it when the PC takes long to start, when apps open slowly, or when the system freezes for a moment while loading."
+            },
+            {
+                type: "p",
+                text: "With an SSD, those same tasks have less waiting. Windows loads faster, programs open sooner, and files appear quickly. For many older desktops and laptops that are still in good condition, this one change can make the machine feel ready for work again."
+            },
+            {
+                type: "p",
+                text: "It helps to check the basics first. Microsoft lists storage space, startup apps, updates, and device health as common reasons a Windows PC can feel slow. You can use their [tips to improve PC performance in Windows](https://support.microsoft.com/en-us/windows/tips-to-improve-pc-performance-in-windows-b3b3ef5b-5953-fb6a-2528-4bbed82fba96) as a simple checklist before you decide."
+            },
+            {
+                type: "h2",
+                text: "When is an HDD still the right choice?"
+            },
+            {
+                type: "p",
+                text: "An HDD can still make sense when you need a lot of storage for a lower price and speed is not the main concern. For example, keeping large files that you do not open often can suit a hard drive."
+            },
+            {
+                type: "p",
+                text: "But for the drive that runs Windows and your everyday programs, an SSD is usually the better fit. It is the part that affects how fast the computer feels when you sit down to use it."
+            },
+            {
+                type: "h2",
+                text: "Is it worth upgrading an old PC with an SSD in South Africa?"
+            },
+            {
+                type: "p",
+                text: "For many people, yes. If the computer is slow but still works, an SSD upgrade can give it a useful second life. It is often a practical step before spending more on a full replacement."
+            },
+            {
+                type: "p",
+                text: "The key question is the condition of the rest of the machine. If the PC has other faults, or if it struggles with the work you need to do, an upgrade may not be enough. A quick check can save you from paying for the wrong fix."
+            },
+            {
+                type: "p",
+                text: "If you are weighing your options, you can [browse ready to go computers](/products/all/) or look at [refurbished desktop PCs](/products/desktop-pcs/) and [refurbished laptops](/products/laptops/) that are already tested for daily work."
+            },
+            {
+                type: "h2",
+                text: "How do you know if the slow PC needs an SSD or another repair?"
+            },
+            {
+                type: "p",
+                text: "Use this table to match what you notice with the next thing to check."
+            },
+            {
+                type: "p",
+                text: "| What you notice | More likely cause | What to check first | | --- | --- | --- | | The PC takes long to start and programs open slowly | The system is running from an old hard drive | Check if the PC has an HDD and whether an SSD upgrade is possible | | The PC is slow and storage is almost full | Low free space or too many startup items | Free up space, review startup apps, and install updates | | Files open fine but the PC struggles with heavy work | Not enough memory or an older processor for the job | Check RAM, processor, and the kind of work you need to do | | The PC crashes, makes unusual noises, or loses files | Hardware fault or a failing drive | Back up your files and get the drive and hardware tested | | You need lots of space for photos or backups | Storage size matters more than speed | Keep an SSD for Windows and add a larger drive for storage |"
+            },
+            {
+                type: "p",
+                text: "A failing drive needs attention either way. Backblaze publishes drive reliability data in its report [Are SSDs Really More Reliable Than Hard Drives?](https://www.backblaze.com/blog/are-ssds-really-more-reliable-than-hard-drives/), which is useful context when you are deciding what to replace."
+            },
+            {
+                type: "h2",
+                text: "What should you check before you upgrade or replace the drive?"
+            },
+            {
+                type: "p",
+                text: "Before you spend money, run through these checks:"
+            },
+            {
+                type: "p",
+                text: "1. Back up your important files. 2. Confirm whether the computer has an HDD or an SSD right now. 3. Check how much storage you actually use. 4. Make sure the computer can take the upgrade you have in mind. 5. Think about the rest of the PC. A faster drive helps with loading, but it cannot fix every problem."
+            },
+            {
+                type: "p",
+                text: "If you are not sure, ask someone to look at the machine first. At LocalTech, we would rather answer a question before you buy than have you order the wrong thing. We can help you decide whether an SSD upgrade or a tested refurbished replacement makes more sense for your setup."
+            },
+            {
+                type: "p",
+                text: "You can also read more on our [blog](/blog/) for plain advice on choosing and looking after a computer."
+            },
+            {
+                type: "h2",
+                text: "Frequently asked questions"
+            },
+            {
+                type: "p",
+                text: "### Will an SSD make my old computer faster?"
+            },
+            {
+                type: "p",
+                text: "It can make a big difference if the computer is slow because it runs from an HDD. Startup, opening apps, and loading files usually feel much quicker. If the PC has other problems, like faulty hardware or too little memory for your work, you may need more than a drive swap."
+            },
+            {
+                type: "p",
+                text: "### Is an SSD better than an HDD for everyday work?"
+            },
+            {
+                type: "p",
+                text: "For everyday work, an SSD is usually better as the main drive because it makes the system feel responsive. An HDD can still be useful for extra storage when you need more space and do not need top speed."
+            },
+            {
+                type: "p",
+                text: "### Can I keep my files when I upgrade from HDD to SSD?"
+            },
+            {
+                type: "p",
+                text: "Often, yes. Your files can be copied or cloned to the new drive, but you should back everything up before any upgrade. A proper backup protects you if something goes wrong during the move."
+            },
+            {
+                type: "p",
+                text: "### Should I upgrade my old PC or buy a refurbished one instead?"
+            },
+            {
+                type: "p",
+                text: "Upgrade the PC if it is in good condition and a faster drive will solve the slowdown. Choose a refurbished replacement if the machine has bigger faults or cannot handle the work you need. If you want a ready option, [see what is available at LocalTech](/products/all/) and ask us for honest advice."
+            },
+            {
+                type: "p",
+                text: "Need help deciding? Call or WhatsApp 081 6422 215 or email localtechza@gmail.com."
+            }
+        ]
+    },
+        {
         slug: "refurbished-computers-good-as-new-warranty-south-africa",
         title: "Refurbished Computers That Are as Good as New, With a Warranty and a Lower Price",
         date: "2026-12-11",

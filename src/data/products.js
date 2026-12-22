@@ -116,7 +116,8 @@ const products = [
             "https://localtechza.co.za/images/Desktop%20PCs/refurbished-lenovo-thinkcentre-m920z-i7-16gb-ddr4-256gb-ssd-23-8-inch-all-in-one-2-4.webp"
         ],
         options: [],
-        category: "Desktop PCs"
+        category: "Desktop PCs",
+        status: "out"
     },
 
     {
@@ -485,7 +486,6 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "draft"
     },
 
     {
