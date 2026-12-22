@@ -292,3 +292,27 @@
         font-size: 1.4rem;
     }
 }
+
+
+/* Article tables, rendered from a { type: "table" } body block. Same neutral
+   border as the rest of the article, left aligned, and the font sits a shade
+   smaller than body copy so three columns of text still fit a phone. */
+.blog-article-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.2em 0;
+    font-size: 0.95rem;
+}
+
+.blog-article-table th,
+.blog-article-table td {
+    border: 1px solid #d9dde3;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.blog-article-table th {
+    background: #f5f7fa;
+    font-weight: 600;
+}

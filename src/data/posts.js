@@ -51,10 +51,6 @@ const posts = [
         body: [
             {
                 type: "p",
-                text: "﻿--- title: \"SSD vs HDD: Which Upgrade Makes an Old PC Feel Faster?\" description: \"A slow old PC often feels faster with an SSD. Learn when an SSD upgrade helps, when an HDD still fits, and when to repair or replace the computer.\" slug: \"ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa\" date: \"2026-12-21\" author: \"LocalTech Team\" image: \"\" keywords: \"SSD vs HDD for old PC, upgrade old PC with SSD South Africa, SSD upgrade, old PC slow, refurbished computers South Africa\" category: \"Upgrades\" tags: [\"SSD\", \"HDD\", \"PC Upgrades\", \"Repairs\", \"South Africa\"] ---"
-            },
-            {
-                type: "p",
                 text: "If your old PC feels slow, an SSD is often the upgrade that makes the biggest difference you can feel. Starting up, opening files, and loading programs usually become much quicker because an SSD reads data faster than an older hard drive."
             },
             {
@@ -129,9 +125,16 @@ const posts = [
                 type: "p",
                 text: "Use this table to match what you notice with the next thing to check."
             },
-            {
-                type: "p",
-                text: "| What you notice | More likely cause | What to check first | | --- | --- | --- | | The PC takes long to start and programs open slowly | The system is running from an old hard drive | Check if the PC has an HDD and whether an SSD upgrade is possible | | The PC is slow and storage is almost full | Low free space or too many startup items | Free up space, review startup apps, and install updates | | Files open fine but the PC struggles with heavy work | Not enough memory or an older processor for the job | Check RAM, processor, and the kind of work you need to do | | The PC crashes, makes unusual noises, or loses files | Hardware fault or a failing drive | Back up your files and get the drive and hardware tested | | You need lots of space for photos or backups | Storage size matters more than speed | Keep an SSD for Windows and add a larger drive for storage |"
+                        {
+                type: "table",
+                header: ["What you notice", "More likely cause", "What to check first"],
+                rows: [
+                    ["The PC takes long to start and programs open slowly", "The system is running from an old hard drive", "Check if the PC has an HDD and whether an SSD upgrade is possible"],
+                    ["The PC is slow and storage is almost full", "Low free space or too many startup items", "Free up space, review startup apps, and install updates"],
+                    ["Files open fine but the PC struggles with heavy work", "Not enough memory or an older processor for the job", "Check RAM, processor, and the kind of work you need to do"],
+                    ["The PC crashes, makes unusual noises, or loses files", "Hardware fault or a failing drive", "Back up your files and get the drive and hardware tested"],
+                    ["You need lots of space for photos or backups", "Storage size matters more than speed", "Keep an SSD for Windows and add a larger drive for storage"]
+                ]
             },
             {
                 type: "p",
@@ -162,32 +165,32 @@ const posts = [
                 text: "Frequently asked questions"
             },
             {
-                type: "p",
-                text: "### Will an SSD make my old computer faster?"
+                type: "h2",
+                text: "Will an SSD make my old computer faster?"
             },
             {
                 type: "p",
                 text: "It can make a big difference if the computer is slow because it runs from an HDD. Startup, opening apps, and loading files usually feel much quicker. If the PC has other problems, like faulty hardware or too little memory for your work, you may need more than a drive swap."
             },
             {
-                type: "p",
-                text: "### Is an SSD better than an HDD for everyday work?"
+                type: "h2",
+                text: "Is an SSD better than an HDD for everyday work?"
             },
             {
                 type: "p",
                 text: "For everyday work, an SSD is usually better as the main drive because it makes the system feel responsive. An HDD can still be useful for extra storage when you need more space and do not need top speed."
             },
             {
-                type: "p",
-                text: "### Can I keep my files when I upgrade from HDD to SSD?"
+                type: "h2",
+                text: "Can I keep my files when I upgrade from HDD to SSD?"
             },
             {
                 type: "p",
                 text: "Often, yes. Your files can be copied or cloned to the new drive, but you should back everything up before any upgrade. A proper backup protects you if something goes wrong during the move."
             },
             {
-                type: "p",
-                text: "### Should I upgrade my old PC or buy a refurbished one instead?"
+                type: "h2",
+                text: "Should I upgrade my old PC or buy a refurbished one instead?"
             },
             {
                 type: "p",

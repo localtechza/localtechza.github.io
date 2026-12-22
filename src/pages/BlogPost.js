@@ -143,7 +143,7 @@ const BlogPost = () => {
                         <img
                             className="blog-article-hero"
                             src={post.image}
-                            alt=""
+                            alt={post.title}
                         />
                     )}
 
@@ -168,6 +168,28 @@ const BlogPost = () => {
                                             <li key={i}>{renderText(item)}</li>
                                         ))}
                                     </ol>
+                                );
+                            }
+                            if (block.type === "table") {
+                                return (
+                                    <table key={index} className="blog-article-table">
+                                        <thead>
+                                            <tr>
+                                                {block.header.map((cell, i) => (
+                                                    <th key={i}>{renderText(cell)}</th>
+                                                ))}
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            {block.rows.map((row, r) => (
+                                                <tr key={r}>
+                                                    {row.map((cell, c) => (
+                                                        <td key={c}>{renderText(cell)}</td>
+                                                    ))}
+                                                </tr>
+                                            ))}
+                                        </tbody>
+                                    </table>
                                 );
                             }
                             return <p key={index}>{renderText(block.text)}</p>;
