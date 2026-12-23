@@ -39,6 +39,178 @@
 
 const posts = [
         {
+            slug: "is-it-worth-upgrading-old-computer-or-replacing-it-south-africa",
+            title: "Is It Worth Upgrading Your Old Computer, or Should You Replace It?",
+            date: "2026-12-23",
+            updated: "2026-12-23",
+            excerpt: "A slow old computer does not always need replacing. See when a repair or upgrade makes sense, when to replace it, and how to choose the right next step in South Africa.",
+            image: "https://localtechza.co.za/images/blog/is-it-worth-upgrading-old-computer-or-replacing-it-south-africa.webp",
+            category: "Repairs and Upgrades",
+            products: [],
+            draft: false,
+            body: [
+                {
+                    type: "p",
+                    text: "If your old computer is slow or giving trouble, the answer is not always to replace it. An upgrade or repair is often worth it when the machine is still in good shape and one clear problem is holding it back. Replacing it makes more sense when the computer cannot run what you need, keeps failing, or costs more to fix than it is worth to you."
+                },
+                {
+                    type: "p",
+                    text: "The right choice comes down to what is wrong, what you use the computer for, and what the fix will actually change."
+                },
+                {
+                    type: "h2",
+                    text: "What makes an old computer feel too slow?"
+                },
+                {
+                    type: "p",
+                    text: "A slow computer can have more than one cause. Sometimes it is the way Windows is set up. Sometimes it is an older part that cannot keep up anymore."
+                },
+                {
+                    type: "p",
+                    text: "Before you spend money, check the basics. Microsoft lists practical steps like installing updates, restarting the PC, freeing up space, and checking which apps use a lot of memory in its [tips to improve PC performance in Windows](https://support.microsoft.com/en-us/windows/tips-to-improve-pc-performance-in-windows-b3b3ef5b-5953-fb6a-2528-4bbed82fba96). If those checks do not help, the problem may be the hardware."
+                },
+                {
+                    type: "p",
+                    text: "Common signs point to different causes:"
+                },
+                {
+                    type: "ul",
+                    items: ["Slow startup and slow opening of files can point to an old hard drive.", "Too many apps struggling at once can point to too little memory.", "Overheating, random shutdowns, or a noisy fan can point to a hardware fault.", "A computer that cannot run the software you need may be limited by its processor or age."]
+                },
+                {
+                    type: "h2",
+                    text: "Which upgrades are usually worth it on an older PC?"
+                },
+                {
+                    type: "p",
+                    text: "The best upgrade is the one that fixes the real problem. A focused upgrade can give a good computer a few more useful years."
+                },
+                {
+                    type: "p",
+                    text: "Upgrades that often make sense:"
+                },
+                {
+                    type: "ul",
+                    items: ["**A solid state drive (SSD).** If the computer still uses an old hard drive, an SSD can make everyday use feel much quicker.", "**More memory (RAM).** If the PC slows down when you have a few programs or browser tabs open, more memory can help.", "**A clean repair or service.** A worn battery, dusty cooling, or a faulty part can make a decent machine feel finished when it is not."]
+                },
+                {
+                    type: "p",
+                    text: "An upgrade is less likely to help when several key parts are old at the same time. If the processor is too old for the work you do, or the machine has repeated faults, a new part may only buy a short delay."
+                },
+                {
+                    type: "h2",
+                    text: "When is replacing the computer the better choice?"
+                },
+                {
+                    type: "p",
+                    text: "Replacing the computer is often the better choice when the cost and effort of fixing it no longer match what you will get back."
+                },
+                {
+                    type: "p",
+                    text: "It may be time to replace it when:"
+                },
+                {
+                    type: "ul",
+                    items: ["The repair cost is close to the price of a good replacement.", "The computer has more than one serious fault, such as a failing drive and a damaged screen.", "It cannot run a supported operating system or the software you need for work or study.", "You need more speed or reliability than the old hardware can give you."]
+                },
+                {
+                    type: "p",
+                    text: "Compatibility matters too. For example, Windows 11 has specific hardware requirements, including a compatible 64 bit processor, 4 GB of memory, 64 GB of storage, UEFI with Secure Boot, and TPM 2.0. You can check the full list on Microsoft's [Windows 11 system requirements](https://support.microsoft.com/en-us/windows/windows-11-system-requirements-86c11283-ea52-4782-9efd-7674389a7ba3) page. If your old PC cannot meet the requirements you need, replacing it can be the cleaner option."
+                },
+                {
+                    type: "h2",
+                    text: "How do you decide between repair, upgrade, and a refurbished replacement?"
+                },
+                {
+                    type: "p",
+                    text: "Use this checklist to match your situation to the next step."
+                },
+                {
+                    type: "table",
+                    header: ["If this is true", "Upgrade may make sense", "Replace may make sense"],
+                    rows: [
+                        ["The computer is slow but works, and one part is the clear limit", "Yes. An SSD or more memory may fix the problem", "Not yet, if the rest of the machine is healthy"],
+                        ["The battery is worn or one part has failed", "Yes, if the repair is simple and the rest of the PC is still good", "Yes, if the repair is costly or other parts are also failing"],
+                        ["The screen is broken on an older laptop", "Maybe, if the laptop is otherwise in good shape", "Yes, if the repair price is close to a replacement"],
+                        ["You need newer software or a supported system the PC cannot run", "No, if the hardware cannot meet the need", "Yes. A newer or refurbished replacement is the safer choice"],
+                        ["You need a reliable computer for daily work or study", "Yes, if a tested upgrade solves the issue", "Yes, if the old machine is still unreliable after a fix"]
+                    ]
+                },
+                {
+                    type: "p",
+                    text: "A refurbished replacement can sit in the middle. It can cost less than buying new, and it can give you a machine that is tested and ready for work. If you are looking at that route, you can [browse refurbished computers](/products/all/), including [desktop PCs](/products/desktop-pcs/) and [laptops](/products/laptops/) that have been checked before they are sold."
+                },
+                {
+                    type: "h2",
+                    text: "What should you check before spending money on an old computer?"
+                },
+                {
+                    type: "p",
+                    text: "A few checks can stop you from paying for the wrong fix."
+                },
+                {
+                    type: "ol",
+                    items: ["Back up your files first.", "Write down what feels wrong: slow startup, crashes, low storage, battery trouble, or a broken part.", "Check the age and basic specs of the machine.", "Get a clear quote before any chargeable work.", "Compare the repair cost with the price of a suitable replacement."]
+                },
+                {
+                    type: "p",
+                    text: "If you are not sure, ask for plain advice. At LocalTech, we would rather answer a question before you buy than have you order the wrong thing. A quick look at the machine can show whether a repair, an upgrade, or a refurbished computer is the better move."
+                },
+                {
+                    type: "h2",
+                    text: "Where can you get honest advice in Waterfall, KwaZulu-Natal?"
+                },
+                {
+                    type: "p",
+                    text: "If you are near Waterfall, KwaZulu-Natal, LocalTech can help you work out the next step. We handle repairs, upgrades, and tested refurbished computers, and we can help you choose what fits your work and your budget."
+                },
+                {
+                    type: "p",
+                    text: "You can also read more practical advice on the [LocalTech blog](/blog/) before you decide."
+                },
+                {
+                    type: "h2",
+                    text: "Frequently asked questions"
+                },
+                {
+                    type: "h2",
+                    text: "Is an older computer too old to upgrade?"
+                },
+                {
+                    type: "p",
+                    text: "An older computer can still be worth upgrading if it is in good condition and the problem is limited, like a slow hard drive or too little memory. If it has repeated faults or cannot run what you need, replacing it may make more sense."
+                },
+                {
+                    type: "h2",
+                    text: "Is it cheaper to upgrade a PC or buy another one?"
+                },
+                {
+                    type: "p",
+                    text: "It depends on the fault. A small upgrade or repair is often cheaper than buying another computer. If the machine needs several expensive parts, or it is too old for the work you need, a replacement can be better value."
+                },
+                {
+                    type: "h2",
+                    text: "What is the most useful upgrade for a slow computer?"
+                },
+                {
+                    type: "p",
+                    text: "For many older computers, moving from a hard drive to an SSD is the upgrade you feel most in daily use. More memory can also help if the computer struggles when you have several things open."
+                },
+                {
+                    type: "h2",
+                    text: "When should I stop repairing an old laptop or desktop?"
+                },
+                {
+                    type: "p",
+                    text: "It is usually time to stop when repairs keep coming back, the cost is close to a replacement, or the computer can no longer do the job you need. At that point, a tested refurbished replacement can be a sensible next step."
+                },
+                {
+                    type: "p",
+                    text: "If you want a clear answer for your own machine, contact LocalTech. Call 081 6422 215 or email localtechza@gmail.com, and we will help you decide whether to repair, upgrade, or replace it."
+                }
+            ]
+        },
+        {
         slug: "ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa",
         title: "SSD vs HDD: Which Upgrade Makes an Old PC Feel Faster?",
         date: "2026-12-22",

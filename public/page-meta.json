@@ -4,6 +4,13 @@
     "description": "Buying advice, repairs and maintenance tips from the LocalTech workshop in Waterfall, KwaZulu-Natal.",
     "url": "https://localtechza.co.za/blog/"
   },
+  "blog/is-it-worth-upgrading-old-computer-or-replacing-it-south-africa": {
+    "title": "Is It Worth Upgrading Your Old Computer, or Should You Replace It? | LocalTech",
+    "description": "A slow old computer does not always need replacing. See when a repair or upgrade makes sense, when to replace it, and how to choose the right next step in South Africa.",
+    "url": "https://localtechza.co.za/blog/is-it-worth-upgrading-old-computer-or-replacing-it-south-africa/",
+    "type": "article",
+    "image": "https://localtechza.co.za/images/blog/is-it-worth-upgrading-old-computer-or-replacing-it-south-africa.webp"
+  },
   "blog/ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa": {
     "title": "SSD vs HDD: Which Upgrade Makes an Old PC Feel Faster? | LocalTech",
     "description": "A slow old PC often feels faster with an SSD. Learn when an SSD upgrade helps, when an HDD still fits, and when to repair or replace the computer.",
