@@ -62,7 +62,16 @@ const ProductCard = ({ product }) => {
         <div className={`product-card${outOfStock ? " is-out-of-stock" : ""}`}>
             <Link className="product-card-link" to={product.handle ? `/products/${product.handle}` : '#'}>
                 <div className="product-card-media">
-                    <img src={productImage} alt={product.title || 'Product image'} />
+                    {/* loading="lazy": grids (Shop All, categories) render every
+                        card's LINK immediately for crawlers, but the browser
+                        only fetches images near the viewport — so a 161-card
+                        page stays fast without hiding products from Google. */}
+                    <img
+                        src={productImage}
+                        alt={product.title || 'Product image'}
+                        loading="lazy"
+                        decoding="async"
+                    />
                     {outOfStock && <span className="product-card-badge">Out of stock</span>}
                 </div>
                 <div className="product-card-info">

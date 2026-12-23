@@ -92,7 +92,12 @@ const FeaturedCarousel = ({ title = "Featured Products", category, showAllPath }
                                     to={`/products/${product.handle}`}
                                 >
                                     <div className="carousel-card-image">
-                                        <img src={imageUrl} alt={product.title} />
+                                        <img
+                                            src={imageUrl}
+                                            alt={product.title}
+                                            loading="lazy"
+                                            decoding="async"
+                                        />
                                         {outOfStock && (
                                             <span className="carousel-card-badge">
                                                 Out of stock

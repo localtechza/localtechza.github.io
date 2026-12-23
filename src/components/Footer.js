@@ -54,6 +54,7 @@ const Footer = () => {
                     </div>
 
                     <p className="footer-links">
+                        <Link to="/products/all" className="footer-link">Shop All</Link> |
                         <Link to="/blog" className="footer-link">Blog</Link> |
                         <Link to="/privacy" className="footer-link">Privacy Policy</Link> |
                         <Link to="/terms" className="footer-link">Terms of Service</Link> |
