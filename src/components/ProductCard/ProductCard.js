@@ -84,11 +84,12 @@ const ProductCard = ({ product }) => {
                 className="product-card-add"
                 onClick={handleAddToCart}
                 disabled={outOfStock}
-                aria-label={outOfStock
-                    ? `${product.title || 'product'} is out of stock`
-                    : `Add ${product.title || 'product'} to cart`}
             >
+                {/* Product name rides along visually-hidden so screen readers
+                    know which card this is, and the visible label stays in
+                    sync with the accessible name. */}
                 {outOfStock ? 'Out of stock' : (added ? 'Added ✓' : 'Add to Cart')}
+                <span className="sr-only">{` — ${product.title || 'product'}`}</span>
             </button>
         </div>
     );

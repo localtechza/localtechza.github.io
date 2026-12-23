@@ -77,8 +77,12 @@ const FeaturedCarousel = ({ title = "Featured Products", category, showAllPath }
             <h2 className="carousel-title">{title}</h2>
 
             <div className="carousel-container">
-                <button className="carousel-btn carousel-btn-left" onClick={scrollLeft}>
-                    &#8249;
+                <button
+                    className="carousel-btn carousel-btn-left"
+                    onClick={scrollLeft}
+                    aria-label="Previous products"
+                >
+                    <span aria-hidden="true">&#8249;</span>
                 </button>
 
                 <div className="carousel-track" ref={trackRef}>
@@ -116,21 +120,27 @@ const FeaturedCarousel = ({ title = "Featured Products", category, showAllPath }
                                     className="carousel-card-add"
                                     disabled={outOfStock}
                                     onClick={(event) => handleAddToCart(product, event)}
-                                    aria-label={outOfStock
-                                        ? `${product.title} is out of stock`
-                                        : `Add ${product.title} to cart`}
                                 >
+                                    {/* The product name rides along visually-hidden so screen
+                                        readers announce which card the button belongs to,
+                                        while the visible label and accessible name stay in
+                                        sync (Lighthouse: label-content-name-mismatch). */}
                                     {outOfStock
                                         ? 'Out of stock'
                                         : (addedId === product.id ? 'Added ✓' : 'Add to Cart')}
+                                    <span className="sr-only">{` — ${product.title}`}</span>
                                 </button>
                             </div>
                         );
                     })}
                 </div>
 
-                <button className="carousel-btn carousel-btn-right" onClick={scrollRight}>
-                    &#8250;
+                <button
+                    className="carousel-btn carousel-btn-right"
+                    onClick={scrollRight}
+                    aria-label="Next products"
+                >
+                    <span aria-hidden="true">&#8250;</span>
                 </button>
             </div>
 

@@ -134,10 +134,12 @@
     margin: 0;
 }
 
-/* Call-to-action — honest placeholder until real reviews exist */
+/* Call-to-action — honest placeholder until real reviews exist.
+   #4b5563 keeps 6.9:1 contrast on the light-grey home background
+   (Lighthouse flagged the previous #6b7280 as too low). */
 .reviews-cta p {
     font-size: 15px;
-    color: #6b7280;
+    color: #4b5563;
     margin-bottom: 14px;
 }
 

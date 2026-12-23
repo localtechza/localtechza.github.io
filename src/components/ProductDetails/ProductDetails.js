@@ -339,9 +339,12 @@ const ProductDetails = () => {
                 {/* Quantity + Add to Cart in their own section */}
                 <div className="purchase-section">
                     <div className="quantity-selector">
-                        <button onClick={decrementQuantity} aria-label="Decrease quantity">-</button>
-                        <input type="number" min="1" value={quantity} onChange={handleQuantityChange} />
-                        <button onClick={incrementQuantity} aria-label="Increase quantity">+</button>
+                        {/* Symbols are aria-hidden so only the spoken labels
+                            ("Decrease quantity") reach screen readers — the
+                            visible "-" alone would trigger a name mismatch. */}
+                        <button onClick={decrementQuantity} aria-label="Decrease quantity"><span aria-hidden="true">−</span></button>
+                        <input type="number" min="1" value={quantity} onChange={handleQuantityChange} aria-label="Quantity" />
+                        <button onClick={incrementQuantity} aria-label="Increase quantity"><span aria-hidden="true">+</span></button>
                     </div>
                     <button
                         className="add-to-cart"

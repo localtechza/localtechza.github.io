@@ -558,7 +558,11 @@ const Checkout = () => {
 
                     {/* Cards are live; EFT stays available as an alternative. */}
                     {cardsEnabled ? (
-                        <select value={paymentMethod} onChange={(e) => setPaymentMethod(e.target.value)}>
+                        <select
+                            value={paymentMethod}
+                            onChange={(e) => setPaymentMethod(e.target.value)}
+                            aria-label="Payment method"
+                        >
                             <option value="card">Pay With Card</option>
                             <option value="eft">EFT</option>
                         </select>

@@ -95,7 +95,9 @@ const Cart = () => {
                                                     onClick={() => updateQuantity(item, (item.quantity || 1) - 1)}
                                                     disabled={(item.quantity || 1) <= 1}
                                                 >
-                                                    −
+                                                    {/* Symbol hidden from screen readers — the
+                                                        aria-label above is the spoken name. */}
+                                                    <span aria-hidden="true">−</span>
                                                 </button>
                                                 <input
                                                     id={`qty-${itemKey(item)}`}
@@ -109,7 +111,7 @@ const Cart = () => {
                                                     aria-label={`Increase quantity of ${item.title}`}
                                                     onClick={() => updateQuantity(item, (item.quantity || 1) + 1)}
                                                 >
-                                                    +
+                                                    <span aria-hidden="true">+</span>
                                                 </button>
                                             </div>
                                         </div>
