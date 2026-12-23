@@ -118,9 +118,7 @@ const Header = () => {
             <header className="header">
             {/* Logo */}
             <Link to="/" className="logo-container">
-                {/* Dimensions reserve the box (with the 130px CSS height) so
-                    the header never shifts while the logo downloads. */}
-                <img src={logo} alt="LocalTech — home" className="logo" width="1033" height="585" fetchpriority="high" />
+                <img src={logo} alt="LocalTech — home" className="logo" />
             </Link>
 
             {/* Live product search — sits between the logo and the page links,
