@@ -26,16 +26,15 @@
     margin: 20px auto 0;
 }
 
-/* Photo layer — its own height, so nothing is cropped. */
+/* ============ Banner image ============ */
+/* <picture> picks the right graphic per screen size, so there is only one
+   img per banner now — no desktop/mobile hide rules needed. The width and
+   height attributes on the img reserve the box (no layout shift / CLS),
+   and `height: auto` keeps the correct ratio as the browser scales it. */
 .hybrid-banner-image {
     display: block;
     width: 100%;
     height: auto;
-}
-
-/* Desktop graphic by default; the phone graphic replaces it below 768px */
-.hybrid-banner-image--mobile {
-    display: none;
 }
 
 .hybrid-banner:focus-visible {
@@ -46,14 +45,6 @@
 @media (max-width: 768px) {
     .hybrid-banner {
         border-radius: 12px;
-    }
-
-    .hybrid-banner-image--desktop {
-        display: none;
-    }
-
-    .hybrid-banner-image--mobile {
-        display: block;
     }
 
     .hybrid-banner--shop {

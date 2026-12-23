@@ -23,40 +23,47 @@ const Home = () => {
     return (
         <>
             <main className="home-container">
+                {/* SEO heading — kept in the page but visually hidden. The
+                    old visible "Welcome to LocalTech!" block was filler that
+                    repeated the banner; the trust badges below now do that
+                    job. Google still gets a proper h1. */}
+                <h1 className="sr-only">
+                    LocalTech — refurbished computers, laptops, monitors and
+                    accessories, plus PC repairs and custom builds in
+                    Waterfall, KZN
+                </h1>
+
                 {/* Top banner — one image (all wording is part of the graphic),
-                    the whole picture is a single link to Shop All. */}
+                    the whole picture is a single link to Shop All. <picture>
+                    loads ONLY the right graphic per screen size (the old
+                    desktop+mobile <img> pair downloaded both). width/height
+                    reserve the layout box so nothing shifts on load (CLS). */}
                 <Link to="/products/all" className="hybrid-banner hybrid-banner--shop">
-                    <img
-                        src={bannerImage}
-                        alt="Shop all PCs &amp; tech — desktops, laptops, gaming rigs, monitors and accessories"
-                        className="hybrid-banner-image hybrid-banner-image--desktop"
-                    />
-                    <img
-                        src={bannerMobileImage}
-                        alt=""
-                        className="hybrid-banner-image hybrid-banner-image--mobile"
-                    />
+                    <picture>
+                        <source media="(max-width: 768px)" srcSet={bannerMobileImage} />
+                        <img
+                            src={bannerImage}
+                            alt="Shop all PCs &amp; tech — desktops, laptops, gaming rigs, monitors and accessories"
+                            className="hybrid-banner-image"
+                            width="2048"
+                            height="600"
+                            fetchpriority="high"
+                            decoding="async"
+                        />
+                    </picture>
                 </Link>
 
+                {/* Trust signals — warranty, delivery, workshop address.
+                    Sits right under the hero so the value proposition is the
+                    first thing after the banner. Every claim mirrors
+                    About/Terms; keep them in sync. */}
+                <TrustBadges />
+
                 <div className="home-content">
-                    {/* Block 1: Welcome text + contact button */}
-                    <div className="text-section">
-                        <h1>Welcome to LocalTech!</h1>
-                        <p>
-                            Your local shop for desktop PCs, laptops, mini PCs, monitors, gaming rigs and
-                            accessories. We build, repair and support computers for home and business —
-                            with friendly, straight-talking service.
-                        </p>
-                        <p>Contact us today to find the right setup for you.</p>
-
-                        {/* Button linking to the contact page */}
-                        <Link to="/contact" className="contact-button">
-                            Contact Us
-                        </Link>
-                    </div>
-
                     {/* Category carousels — same look and behaviour as Featured,
-                        capped at 10 cards each with a Show all link underneath */}
+                        capped at 10 cards each with a Show all link underneath.
+                        Each is skipped if its category was removed in Product
+                        Lister so no dead links are left on the home page. */}
                     {hasCategory("Desktop PCs") && (
                         <FeaturedCarousel
                             title="Desktop PCs"
@@ -71,6 +78,27 @@ const Home = () => {
                             showAllPath="/products/laptops"
                         />
                     )}
+                    {hasCategory("Monitors") && (
+                        <FeaturedCarousel
+                            title="Monitors"
+                            category="Monitors"
+                            showAllPath="/products/monitors"
+                        />
+                    )}
+                    {hasCategory("Mini PCs") && (
+                        <FeaturedCarousel
+                            title="Mini PCs"
+                            category="Mini PCs"
+                            showAllPath="/products/mini-pcs"
+                        />
+                    )}
+                    {hasCategory("PC Accessories") && (
+                        <FeaturedCarousel
+                            title="PC Accessories"
+                            category="PC Accessories"
+                            showAllPath="/products/pc-accessories"
+                        />
+                    )}
 
                     {/* Block 2: three clickable category tiles — labels are part
                         of the images, so nothing sits on top of them. Each tile
@@ -78,25 +106,21 @@ const Home = () => {
                     <div className="home-images">
                         {hasCategory("Desktop PCs") && categoryHasProducts("Desktop PCs") && (
                             <Link to="/products/desktop-pcs" className="image-container category-tile">
-                                <img src={leftImage} alt="Office solutions — desktop PCs" className="home-image" />
+                                <img src={leftImage} alt="Office solutions — desktop PCs" className="home-image" width="960" height="1280" loading="lazy" decoding="async" />
                             </Link>
                         )}
                         {hasCategory("PC Accessories") && categoryHasProducts("PC Accessories") && (
                             <Link to="/products/pc-accessories" className="image-container category-tile">
-                                <img src={middleImage} alt="Accessories — PC accessories" className="home-image" />
+                                <img src={middleImage} alt="Accessories — PC accessories" className="home-image" width="960" height="1280" loading="lazy" decoding="async" />
                             </Link>
                         )}
                         {hasCategory("Mini PCs") && (
                             <Link to="/products/mini-pcs" className="image-container category-tile">
-                                <img src={rightImage} alt="Home &amp; gaming — mini PCs" className="home-image" />
+                                <img src={rightImage} alt="Home &amp; gaming — mini PCs" className="home-image" width="960" height="1280" loading="lazy" decoding="async" />
                             </Link>
                         )}
                     </div>
                 </div>
-
-                {/* Trust signals — warranty, delivery, workshop address.
-                    Every claim mirrors About/Terms; keep them in sync. */}
-                <TrustBadges />
 
                 {/* Featured Products Carousel */}
                 <FeaturedCarousel showAllPath="/products/all" />
@@ -105,19 +129,21 @@ const Home = () => {
                     CTA until real reviews are added in src/data/reviews.js */}
                 <Reviews />
 
-                {/* PC repairs banner — one image with the wording baked in,
-                    the whole picture links to the bookings page. */}
+                {/* PC repairs banner — same <picture> pattern: one graphic per
+                    screen size, dimensions reserved so the page never jumps. */}
                 <Link to="/bookings" className="hybrid-banner hybrid-banner--repairs">
-                    <img
-                        src={paletteImage}
-                        alt="Repairs &amp; diagnostics — PC giving you trouble? Drop it off or book a courier"
-                        className="hybrid-banner-image hybrid-banner-image--desktop"
-                    />
-                    <img
-                        src={paletteMobileImage}
-                        alt=""
-                        className="hybrid-banner-image hybrid-banner-image--mobile"
-                    />
+                    <picture>
+                        <source media="(max-width: 768px)" srcSet={paletteMobileImage} />
+                        <img
+                            src={paletteImage}
+                            alt="Repairs &amp; diagnostics — PC giving you trouble? Drop it off or book a courier"
+                            className="hybrid-banner-image"
+                            width="2048"
+                            height="600"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </picture>
                 </Link>
             </main>
             <Footer />
