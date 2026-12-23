@@ -182,17 +182,17 @@
     }
 }
 
-/* Flex container for main content */
+/* Flex container for main content — transparent so the whole home page is
+   one uniform background (#f5f5f5, set on .home-container). It used to be
+   a white card that framed the old welcome block; with the welcome gone it
+   sat as a random white slab between the grey sections above and below. */
 .home-content {
     display: flex;
     flex-direction: column;
-    gap: 28px; /* Space between the text block and the images block */
-    width: 100%; /* Full width so the side images can be bigger */
+    gap: 28px; /* Space between the carousels and the tiles */
+    width: 100%;
     margin: auto;
-    padding: 30px;
-    background: white;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    border-radius: 10px;
+    padding: 0; /* the carousels and tiles manage their own spacing */
 }
 
 /* Block 1: Welcome text + contact button */
