@@ -77,16 +77,56 @@
     -->
     <link rel="canonical" href="https://localtechza.co.za/" />
     <!--
-      Manrope: the site's webfont. Loaded with preconnect + display=swap so
-      text renders immediately in the fallback while it downloads — no blank
-      text, no layout shift. Weight range covers body (400/500), buttons and
-      prices (600/700) and headings (800).
+      Manrope: the site's webfont. The stylesheet is loaded NON-blocking
+      (media="print", swapped to all on load) so it never delays first
+      paint — text renders in the fallback font and swaps when Manrope
+      arrives (display=swap does this for the font files already).
     -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    />
+    <link
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    <!--
+      Banner preload = the LCP element. In a React SPA the banner <img> is
+      only created after the JS bundle downloads and renders — on slow 4G
+      that delayed its fetch by ~2.5s. Preloading here starts the download
+      at HTML-parse time instead. `media` picks the right graphic per
+      screen so phones never fetch the desktop one.
+
+      NOTE: these filenames are content-hashed by the build. They only
+      change if banner.webp / banner-mobile.webp are replaced — if you ever
+      swap those graphics, copy the new names from the deployed
+      /static/media/ folder into these two hrefs.
+    -->
+    <link
+      rel="preload"
+      as="image"
+      href="%PUBLIC_URL%/static/media/banner.da9fa5bcf31931aacbf3.webp"
+      media="(min-width: 769px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="%PUBLIC_URL%/static/media/banner-mobile.400ceca84a8e163525b3.webp"
+      media="(max-width: 768px)"
+      fetchpriority="high"
     />
     <title>LocalTech | Computers, PC Parts & Tech</title>
 

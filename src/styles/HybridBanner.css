@@ -28,13 +28,16 @@
 
 /* ============ Banner image ============ */
 /* <picture> picks the right graphic per screen size, so there is only one
-   img per banner now — no desktop/mobile hide rules needed. The width and
-   height attributes on the img reserve the box (no layout shift / CLS),
-   and `height: auto` keeps the correct ratio as the browser scales it. */
+   img per banner now. aspect-ratio reserves the exact layout box BEFORE
+   the file arrives — no shift when it loads (CLS). Desktop and phone
+   graphics have different shapes (2048x600 vs 1200x900), so the ratio is
+   set per breakpoint below; CSS aspect-ratio overrides the img's
+   width/height attributes, which only encode the desktop shape. */
 .hybrid-banner-image {
     display: block;
     width: 100%;
     height: auto;
+    aspect-ratio: 2048 / 600; /* desktop graphic's shape */
 }
 
 .hybrid-banner:focus-visible {
@@ -45,6 +48,14 @@
 @media (max-width: 768px) {
     .hybrid-banner {
         border-radius: 12px;
+    }
+
+    /* Phone graphic is a TALLER shape (1200x900) than the desktop one
+       (2048x600). Reserving the phone ratio here is what stops the page
+       jumping when the image loads — the single biggest CLS source on
+       mobile. */
+    .hybrid-banner-image {
+        aspect-ratio: 1200 / 900;
     }
 
     .hybrid-banner--shop {
