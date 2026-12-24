@@ -43,8 +43,10 @@ def un_js_str(literal):
 with open(PRODUCTS, "r", encoding="utf-8", newline="") as f:
     text = f.read()
 
-# Walk every product object, string-aware enough to read handle/status.
+# Walk every product object, string-aware enough to read handle/status plus
+# the fields the per-page meta needs (title, price, description, first image).
 handles = []
+product_data = []  # richer records used to write page-meta.json below
 for m in re.finditer(r"\{\s*\n\s*id:\s*(\d+),", text):
     start = m.start()
     depth = 0
@@ -73,9 +75,28 @@ for m in re.finditer(r"\{\s*\n\s*id:\s*(\d+),", text):
     status_m = re.search(r'\bstatus:\s*"(live|out|draft)"', block)
     if not handle_m:
         continue
-    if status_m and status_m.group(1) == "draft":
+    status = status_m.group(1) if status_m else "live"
+    if status == "draft":
         continue  # hidden from the site, so not indexable
-    handles.append(un_js_str(handle_m.group(1)))
+    handle = un_js_str(handle_m.group(1))
+    handles.append(handle)
+
+    title_m = re.search(r"title:\s*(" + JS_STR + ")", block)
+    # Negative lookbehind so "prices:" (variant map) is not mistaken for
+    # the single "price:" field.
+    price_m = re.search(r"(?<![A-Za-z])price:\s*([0-9]+(?:\.[0-9]+)?)", block)
+    desc_m = re.search(r"description:\s*(" + JS_STR + ")", block)
+    img_m = re.search(r'"(https://localtechza\.co\.za/images/[^"]+)"', block)
+
+    product_data.append({
+        "id": m.group(1),
+        "handle": handle,
+        "status": status,
+        "title": un_js_str(title_m.group(1)) if title_m else handle,
+        "price": float(price_m.group(1)) if price_m else None,
+        "description": un_js_str(desc_m.group(1)) if desc_m else "",
+        "image": img_m.group(1) if img_m else "",
+    })
 
 # Category pages are read straight out of src/data/categories.js, so a category
 # Product Lister creates is indexed by Google without editing this script.
@@ -203,6 +224,83 @@ for p in posts:
         "type": "article",
         **({"image": p["image"]} if p["image"] else {}),
     }
+
+
+# ---------- Product pages ----------
+# Every product page gets its own title, description, Open Graph tags and a
+# static Product JSON-LD block, all injected into the pre-rendered
+# index.html by make_static_routes.py. This is what lets bots, AI agents
+# and link previews (WhatsApp/Facebook) see the product WITHOUT running
+# JavaScript — the React app only runs for real shoppers.
+def snippet(text, limit=155):
+    """First paragraph of the marketing copy, collapsed to one line."""
+    first_para = re.split(r"\n\s*\n", (text or "").strip())[0]
+    first_para = re.sub(r"\s+", " ", first_para).strip()
+    if len(first_para) <= limit:
+        return first_para
+    cut = first_para[:limit]
+    return cut[: cut.rfind(" ")].rstrip(" ,;:-–—") + "…"
+
+
+def condition_for(name):
+    """Same heuristic as src/components/ProductJsonLd.js — only ever states
+    a condition the product's own title declares."""
+    n = (name or "").upper()
+    if "REFURBISHED" in n or "DEMO" in n or "OPEN BOX" in n:
+        return "https://schema.org/RefurbishedCondition"
+    if re.search(r"\bNEW\b", n):
+        return "https://schema.org/NewCondition"
+    return ""
+
+
+for p in product_data:
+    url = BASE + "/products/" + p["handle"] + "/"
+    name = p["title"]
+    entry = {
+        "title": name + " | LocalTech",
+        "description": snippet(p["description"]),
+        "url": url,
+        "type": "product",
+    }
+    if p["image"]:
+        entry["image"] = p["image"]
+    if p["price"] is not None:
+        entry["price"] = "{:.2f}".format(p["price"])
+        entry["availability"] = "out of stock" if p["status"] == "out" else "in stock"
+
+    # Static JSON-LD. The element id matches the one ProductJsonLd.js uses,
+    # so once React renders it REPLACES this tag instead of adding a second
+    # one — shoppers get one live block, bots get this static one.
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": name,
+        "url": url,
+        "description": p["description"] or entry["description"],
+    }
+    if p["image"]:
+        ld["image"] = [p["image"]]
+    if p["id"]:
+        ld["sku"] = str(p["id"])
+    if p["price"] is not None:
+        offer = {
+            "@type": "Offer",
+            "url": url,
+            "priceCurrency": "ZAR",
+            "price": entry["price"],
+            "availability": "https://schema.org/OutOfStock"
+            if p["status"] == "out"
+            else "https://schema.org/InStock",
+            "seller": {"@type": "Organization", "name": "LocalTech", "url": BASE + "/"},
+        }
+        cond = condition_for(name)
+        if cond:
+            offer["itemCondition"] = cond
+        ld["offers"] = offer
+    entry["jsonld"] = ld
+
+    page_meta["products/" + p["handle"]] = entry
+
 with open(META_OUT, "w", encoding="utf-8", newline="") as f:
     json.dump(page_meta, f, ensure_ascii=False, indent=2)
 

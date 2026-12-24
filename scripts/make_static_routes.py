@@ -97,6 +97,41 @@ def inject_page_meta(page, rel, url):
     )
     if meta.get("image"):
         og_tags.append(f'<meta property="og:image" content="{esc(meta["image"])}" />')
+    if meta.get("site_name"):
+        og_tags.append(
+            f'<meta property="og:site_name" content="{esc(meta["site_name"])}" />'
+        )
+    # Product pages: price and stock state in the Open Graph product
+    # namespace, so link previews and bots know what the item costs and
+    # whether it can be bought — no JavaScript needed.
+    if meta.get("price"):
+        og_tags.append(
+            f'<meta property="product:price:amount" content="{esc(meta["price"])}" />'
+        )
+        og_tags.append(
+            '<meta property="product:price:currency" content="ZAR" />'
+        )
+    if meta.get("availability"):
+        og_tags.append(
+            f'<meta property="product:availability" content="{esc(meta["availability"])}" />'
+        )
+
+    # Static JSON-LD (schema.org Product with price/stock/condition) for
+    # crawlers and AI agents that never run JavaScript. The element id is
+    # the same one ProductJsonLd.js uses at runtime, so when the React app
+    # renders it removes this tag and writes its own — one block for
+    # shoppers, one for bots, never two.
+    if meta.get("jsonld"):
+        payload = json.dumps(meta["jsonld"], ensure_ascii=False)
+        jsonld_tag = (
+            '<script type="application/ld+json" id="localtech-product-jsonld">'
+            + payload
+            + "</script>"
+        )
+        page = page.replace(
+            "</head>", "    " + jsonld_tag + "\n  </head>", 1
+        )
+
     page = page.replace("</head>", "    " + "\n    ".join(og_tags) + "\n  </head>", 1)
     return page
 
