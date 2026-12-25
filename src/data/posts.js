@@ -156,7 +156,7 @@ const posts = [
                 },
                 {
                     type: "p",
-                    text: "1. **Your space.** Measure where the computer will sit, including monitor and cable space. 2. **Your work.** Write down what you do daily: admin, study, accounts, design, or gaming. 3. **Memory and storage.** Make sure the machine has enough for your files and the programs you use. 4. **Ports.** Check for the screen, network, USB, and audio connections you need. 5. **Upgrade path.** Ask what can be changed later, such as memory or storage. 6. **Condition and support.** If you are buying refurbished, check that it has been tested and that help is available if something goes wrong."
+                    text: "1. Your space. Measure where the computer will sit, including monitor and cable space. 2. Your work. Write down what you do daily: admin, study, accounts, design, or gaming. 3. Memory and storage. Make sure the machine has enough for your files and the programs you use. 4. Ports. Check for the screen, network, USB, and audio connections you need. 5. Upgrade path. Ask what can be changed later, such as memory or storage. 6. Condition and support. If you are buying refurbished, check that it has been tested and that help is available if something goes wrong."
                 },
                 {
                     type: "p",
@@ -273,7 +273,7 @@ const posts = [
                 },
                 {
                     type: "ul",
-                    items: ["**A solid state drive (SSD).** If the computer still uses an old hard drive, an SSD can make everyday use feel much quicker.", "**More memory (RAM).** If the PC slows down when you have a few programs or browser tabs open, more memory can help.", "**A clean repair or service.** A worn battery, dusty cooling, or a faulty part can make a decent machine feel finished when it is not."]
+                    items: ["A solid state drive (SSD). If the computer still uses an old hard drive, an SSD can make everyday use feel much quicker.", "More memory (RAM). If the PC slows down when you have a few programs or browser tabs open, more memory can help.", "A clean repair or service. A worn battery, dusty cooling, or a faulty part can make a decent machine feel finished when it is not."]
                 },
                 {
                     type: "p",
