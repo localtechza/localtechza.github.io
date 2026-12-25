@@ -1,24 +1,24 @@
 {
   "files": {
     "main.css": "/static/css/main.1db4c699.css",
-    "main.js": "/static/js/main.3446e041.js",
+    "main.js": "/static/js/main.be45cc8f.js",
     "static/js/453.9da0e825.chunk.js": "/static/js/453.9da0e825.chunk.js",
-    "static/media/cleaner.webp": "/static/media/cleaner.e6a9cb169dcb085dd4c2.webp",
+    "static/media/cleaner.webp": "/static/media/cleaner.d79c51e001afaa031173.webp",
+    "static/media/palette.webp": "/static/media/palette.a3edd09b7daf87a28e6d.webp",
+    "static/media/right.webp": "/static/media/right.1dcca5fc4b043a88a710.webp",
+    "static/media/palette-mobile.webp": "/static/media/palette-mobile.3adc91d0be0ca642fd9e.webp",
+    "static/media/left.webp": "/static/media/left.f570ad2eb25b655ed620.webp",
+    "static/media/middle.webp": "/static/media/middle.f35dcbe17dbe60f5d9cb.webp",
     "static/media/banner.webp": "/static/media/banner.da9fa5bcf31931aacbf3.webp",
-    "static/media/palette.webp": "/static/media/palette.e539e38b3c9338f8be01.webp",
     "static/media/banner-mobile.webp": "/static/media/banner-mobile.400ceca84a8e163525b3.webp",
-    "static/media/palette-mobile.webp": "/static/media/palette-mobile.f9781345c4d016e13663.webp",
-    "static/media/middle.webp": "/static/media/middle.5b7fa5efd611a20fc1d2.webp",
-    "static/media/left.webp": "/static/media/left.70b2ee3b00561fdcd33c.webp",
-    "static/media/right.webp": "/static/media/right.a49460066dc4eb191533.webp",
     "static/media/logo.webp": "/static/media/logo.a84cf634e9aa0bb8d8c0.webp",
     "index.html": "/index.html",
     "main.1db4c699.css.map": "/static/css/main.1db4c699.css.map",
-    "main.3446e041.js.map": "/static/js/main.3446e041.js.map",
+    "main.be45cc8f.js.map": "/static/js/main.be45cc8f.js.map",
     "453.9da0e825.chunk.js.map": "/static/js/453.9da0e825.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.1db4c699.css",
-    "static/js/main.3446e041.js"
+    "static/js/main.be45cc8f.js"
   ]
 }
