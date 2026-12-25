@@ -185,6 +185,7 @@ products/led-digital-wall-clock-24-5-cm
 products/mirror-function-digital-alarm-clock
 products/diy-modern-3d-wall-clock-glow-in-the-dark
 products/diy-classic-3d-wall-clock-roman-numerals-glow-in-the-dark
+blog/mini-pc-vs-desktop-pc-south-africa-home-business
 blog/is-it-worth-upgrading-old-computer-or-replacing-it-south-africa
 blog/ssd-vs-hdd-which-upgrade-makes-old-pc-faster-south-africa
 blog/refurbished-computers-good-as-new-warranty-south-africa
