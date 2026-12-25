@@ -60,6 +60,47 @@ const Services = () => {
                         <button className="contact-button" onClick={() => navigate("/bookings")}>
                             Book Your PC In Here
                         </button>
+
+                        {/* ============ Websites & software ============ */}
+                        <h2>Websites & Online Stores</h2>
+                        <p>
+                            This very website is our work — designed, built and maintained
+                            in-house. We build clean, fast websites and small online stores
+                            for other small businesses. We keep projects small and
+                            personal: tell us what you need, and we'll tell you honestly
+                            what it would cost — no jargon, no endless meetings.
+                        </p>
+
+                        <h2>Custom Software & Office Automation</h2>
+                        <p>
+                            Tired of copy-pasting between spreadsheets every morning? We
+                            build the kind of tools we use ourselves — quoting systems,
+                            stock trackers, automatic report generation — tailored to how
+                            your business actually works. Tell us what eats your time and
+                            we'll tell you honestly whether it can be automated and what
+                            it would cost.
+                        </p>
+
+                        <h2>Software Setup & Training</h2>
+                        <p>
+                            For homes and businesses close to our Waterfall workshop we
+                            come to you in person — setting up email, office tools and
+                            backups on your PCs, and showing you or your staff how to use
+                            them properly. All the building, fixing and updating work
+                            happens remotely, wherever you are.
+                        </p>
+
+                        <ul>
+                            <li>✔ Small projects only, quoted upfront before anything starts</li>
+                            <li>✔ In-person visits close to Waterfall; everything else done remotely</li>
+                            <li>✔ Built and supported by the same people who sell you the PC</li>
+                        </ul>
+
+                        {/* Project enquiries go through the contact page — the repair
+                            bookings flow is for PC drop-offs and courier collections. */}
+                        <button className="contact-button" onClick={() => navigate("/contact")}>
+                            Ask About a Project
+                        </button>
                     </div>
 
                     {/* Image Section */}

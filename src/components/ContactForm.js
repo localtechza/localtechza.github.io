@@ -58,7 +58,14 @@ const ContactForm = () => {
                 <input type="email" name="email" value={formData.email} placeholder="Email" onChange={handleChange} required />
 
                 <label>Message:</label>
-                <textarea name="message" value={formData.message} placeholder="Message" onChange={handleChange} required></textarea>
+                <textarea
+                    name="message"
+                    value={formData.message}
+                    placeholder="Tell us what you need — for repairs, include the PC's symptoms; for website & software enquiries, describe the project"
+                    rows="8"
+                    onChange={handleChange}
+                    required
+                ></textarea>
 
                 <button type="submit" disabled={loading}>
                     {loading ? "Sending…" : "Send"}
