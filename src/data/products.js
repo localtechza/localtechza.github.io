@@ -249,7 +249,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
-        status: "out"
+        status: "draft"
     },
 
     
@@ -406,7 +406,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-5570-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a1000-15-6inch-laptop-autocad-workstation-c-grade-2-8.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "draft"
     },
 
     {
@@ -425,7 +426,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/refurbished-dell-precision-7770-i7-12th-gen-64gb-ddr5-1tb-nvme-nvidia-rtx-a4500-17-3-inch-laptop-autocad-workstation-b-grade-5.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "draft"
     },
 
     {
@@ -486,6 +488,7 @@ const products = [
         ],
         options: [],
         category: "Laptops",
+        status: "draft"
     },
 
     {
@@ -528,7 +531,8 @@ const products = [
             "https://localtechza.co.za/images/Laptops/345.webp"
         ],
         options: [],
-        category: "Laptops"
+        category: "Laptops",
+        status: "out"
     },
 
     
@@ -930,7 +934,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/hp-800-g3-mini.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "draft"
     },
 
     
@@ -987,7 +992,8 @@ const products = [
             "https://localtechza.co.za/images/Mini%20PCs/lenovothinkcentreneo50qgen53.webp"
         ],
         options: [],
-        category: "Mini PCs"
+        category: "Mini PCs",
+        status: "draft"
     },
 
     
@@ -1009,7 +1015,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     
@@ -1030,7 +1036,7 @@ const products = [
         ],
         options: [],
         category: "Mini PCs",
-        status: "out"
+        status: "draft"
     },
 
     {
