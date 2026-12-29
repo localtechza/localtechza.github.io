@@ -5,6 +5,11 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 import { CartProvider } from './context/CartContext'; // Import CartProvider
+import { sendVisitPulse } from './pulse';
+
+// Tell the ESP32 wall light that someone just opened the site.
+// Once per browser per 30 minutes; fire-and-forget, never blocks the page.
+sendVisitPulse();
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
