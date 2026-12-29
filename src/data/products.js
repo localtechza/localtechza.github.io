@@ -22,6 +22,23 @@ const products = [
     // Desktop PCs
     // =====================
     {
+        id: 216,
+        handle: "refurbished-dell-vostro-3671-mini-tower-i5-8gb-ddr4-256gb-ssd-computer",
+        title: "REFURBISHED - DELL VOSTRO 3671 MINI TOWER - i5 - 8GB DDR4 - 256GB SSD - COMPUTER",
+        description: "The Dell Vostro 3671 Mini Tower delivers reliable, cost‑effective performance for home offices and small business desks. This refurbished desktop PC combines a capable Intel processor with fast SSD storage, making it an ideal everyday computing solution for users who need dependable speed without enterprise pricing.\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nVostro 3671\n\nFORM FACTOR:\nMini Tower\n\nPROCESSOR:\nIntel® Core™ i5-9400\n\nCPU SPEED:\n2.80GHz\n\nCORES – THREADS:\n6 Cores – 6 Threads\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid-State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nOPTICAL DRIVE:\n\nNETWORKING:\nEthernet LAN\n10/100/1000Base-T(X)\n\nPORTS:\nUSB 2.0: 4\nUSB 3.0: 2\nHDMI 1.4\nLAN Port\nVGA\nHeadphone & Microphone jacks\nStereo Line-in, Speakers Line-out\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell Vostro 3671\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 5500.00,
+        images: {
+            "REFURBISHED - DELL VOSTRO 3671 MINI TOWER - i5 - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-vostro-3671-mini-tower-i5-8gb-ddr4-256gb-ssd-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-vostro-3671-mini-tower-i5-8gb-ddr4-256gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Desktop%20PCs/refurbished-dell-vostro-3671-mini-tower-i5-8gb-ddr4-256gb-ssd-computer-3.webp"
+        ],
+        options: [],
+        category: "Desktop PCs"
+    },
+
+    {
         id: 173,
         handle: "dell-pro-slim-qcs1250-ultra-5-235-16gb-ddr5-512gb-nvme-dell-se2426h-24inch-computer-set-demo",
         title: "DELL PRO SLIM QCS1250 - ULTRA 5 235 - 16GB DDR5 - 512GB NVME - DELL SE2426H - 24INCH - COMPUTER SET - DEMO",
@@ -327,6 +344,24 @@ const products = [
     // Laptops
     // =====================
     {
+        id: 220,
+        handle: "refurbished-hp-probook-440-g9-i7-12th-gen-16gb-ddr4-512gb-nvme-14-inch-laptop",
+        title: "REFURBISHED - HP PROBOOK 440 G9 - I7 12TH GEN - 16GB DDR4 - 512GB NVME - 14 INCH - LAPTOP",
+        description: "The refurbished HP ProBook 440 G9 delivers a powerful blend of portability and performance, making it an excellent choice for professionals and students alike. Powered by an Intel Core i7 12th generation processor and paired with 16GB of DDR4 memory, this laptop handles everyday tasks and multitasking with ease. Its compact 14-inch form factor and solid-state storage ensure a responsive and mobile computing experience.\n\nSPECIFICATIONS:\nBRAND:\nHP\n\nMODEL:\nProBook 440 G9\n\nCPU:\nIntel® Core™ i7 1255U\n\nRAM:\n16GB DDR4\n\nSSD:\n512GB NVMe\n\nGPU:\nIntel® UHD Graphics for 12th Gen\n\nDISPLAY:\n14\" FHD\nLED-backlit\n\nPORTS:\n2 x USB 3.0\n1 x Headphone / Microphone Combo Jack\n1 x Type-C\n1 x LAN Port\nDC-in jack\nHDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nHP ProBook 440 G9\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 10950.00,
+        images: {
+            "REFURBISHED - HP PROBOOK 440 G9 - I7 12TH GEN - 16GB DDR4 - 512GB NVME - 14 INCH - LAPTOP": "https://localtechza.co.za/images/Laptops/refurbished-hp-probook-440-g9-i7-12th-gen-16gb-ddr4-512gb-nvme-14-inch-laptop-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Laptops/refurbished-hp-probook-440-g9-i7-12th-gen-16gb-ddr4-512gb-nvme-14-inch-laptop-2.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-hp-probook-440-g9-i7-12th-gen-16gb-ddr4-512gb-nvme-14-inch-laptop-3.webp",
+            "https://localtechza.co.za/images/Laptops/refurbished-hp-probook-440-g9-i7-12th-gen-16gb-ddr4-512gb-nvme-14-inch-laptop-4.webp"
+        ],
+        options: [],
+        category: "Laptops"
+    },
+
+    {
         id: 165,
         handle: "refurbished-2-x-dell-precision-7760-i7-11th-gen-64gb-ddr4-1tb-nvme-nvidia-rtx-a4000-17-3-inch-laptop-autocad-workstation",
         title: "REFURBISHED - 2 X DELL PRECISION 7760 - I7 11TH GEN - 64GB DDR4 - 1TB NVME - NVIDIA RTX A4000 - 17.3 INCH - LAPTOP - AUTOCAD WORKSTATION",
@@ -575,6 +610,77 @@ const products = [
     // =====================
     // Mini PCs
     // =====================
+    {
+        id: 221,
+        handle: "refurbished-dell-optiplex-5000-mini-pc-i5-12th-gen-16gb-ddr4-256gb-nvme-wifi-computer",
+        title: "REFURBISHED - DELL OPTIPLEX 5000 MINI PC - I5 12TH GEN - 16GB DDR4 - 256GB NVME - WIFI - COMPUTER",
+        description: "Elevate your home or office setup with the powerful yet compact Dell OptiPlex 5000 Mini PC. This refurbished desktop computer packs a 12th generation Intel Core i5 processor and 16GB of DDR4 memory, delivering smooth multitasking and responsive performance for everyday computing tasks. With fast 256GB NVMe storage and built-in Wi-Fi connectivity, it provides a reliable and space‑saving solution for users seeking efficiency and speed in a small footprint.\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 5000\n\nFORM FACTOR:\nMini PC\n\nCPU:\nIntel® Core™ i5-12500T\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB NVMe Solid State Drive\n\nGPU:\nIntel® UHD Graphics 770\n\nDISPLAY:\nNo Monitor\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nNETWORKING:\nEthernet LAN\nWi-Fi\n\nPORTS:\nUSB 3.0 (4)\nType-C (1)\nHeadphone/Microphone combo port\nLAN Port (1)\nDisplayPorts (1)\nHDMI (1)\n\nWhat's in the box?\nDell OptiPlex 5000 Mini PC\nCharger & Power Cable\n\nWARRANTY:\n12 Months",
+        price: 8500.00,
+        images: {
+            "REFURBISHED - DELL OPTIPLEX 5000 MINI PC - I5 12TH GEN - 16GB DDR4 - 256GB NVME - WIFI - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-5000-mini-pc-i5-12th-gen-16gb-ddr4-256gb-nvme-wifi-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-5000-mini-pc-i5-12th-gen-16gb-ddr4-256gb-nvme-wifi-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-5000-mini-pc-i5-12th-gen-16gb-ddr4-256gb-nvme-wifi-computer-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-5000-mini-pc-i5-12th-gen-16gb-ddr4-256gb-nvme-wifi-computer-4.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 219,
+        handle: "refurbished-lenovo-thinkcentre-m70c-sff-intel-core-i3-10th-gen-8gb-ddr4-256gb-ssd-computer",
+        title: "REFURBISHED - LENOVO THINKCENTRE M70C SFF - INTEL CORE I3 10TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
+        description: "The refurbished Lenovo ThinkCentre M70c Small Form Factor desktop delivers efficient everyday computing for home offices and professional environments. Powered by an Intel Core i3 10th Gen processor with 8GB DDR4 memory and a 256GB SSD, it offers reliable performance and flexible connectivity in a compact chassis that fits any workspace.\n\nSPECIFICATIONS:\nMAKE:\nLenovo\n\nMODEL:\nThinkCentre M70c\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel Core i3-10100\n\nRAM:\n8GB DDR4\n\nSSD:\n256GB Solid State Drive\n\nGPU:\nIntel UHD Graphics 630\n\nNETWORKING:\nEthernet LAN\n\n10/100/1000Base-T(X)\n\nPORTS:\nUSB 2.0\nUSB 3.0\nLAN Port\nHeadphone/Microphone combo port\nDisplay Port\nVGA\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M70c\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 6500.00,
+        images: {
+            "REFURBISHED - LENOVO THINKCENTRE M70C SFF - INTEL CORE I3 10TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m70c-sff-i3-10th-gen-8gb-ddr4-256gb-ssd-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m70c-sff-i3-10th-gen-8gb-ddr4-256gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m70c-sff-i3-10th-gen-8gb-ddr4-256gb-ssd-computer-3.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    
+    {
+        id: 218,
+        handle: "refurbished-lenovo-thinkcentre-m70s-sff-i5-10th-gen-8gb-ddr4-256gb-ssd-computer",
+        title: "REFURBISHED - LENOVO THINKCENTRE M70S SFF - I5 10TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER",
+        description: "Experience reliable everyday performance with this refurbished Lenovo ThinkCentre M70S SFF desktop. Powered by a 10th generation Intel Core i5 processor and paired with 8GB of DDR4 memory and a 256GB solid state drive, this compact business PC delivers efficient multitasking in a space-saving Small Form Factor chassis. Perfect for home offices and professional environments, it offers flexible connectivity and upgrade options to suit your computing needs.\n\nSPECIFICATIONS:\nBRAND:\nLenovo\n\nMODEL:\nThinkCentre M70S\n\nFORM FACTOR:\nSmall Form Factor\n\nPROCESSOR:\nIntel® Core™ i5-10500\n\n12 MB Intel® Smart Cache\n\nPROCESSOR SPEED:\nBase Frequency: 3.10GHz\n\nMax Turbo Frequency: 4.50GHz\n\nPROCESSOR CORES – THREADS:\n6 Cores\n12 Threads\n\nMEMORY:\n8GB DDR4\n\nSTORAGE:\n256GB Solid State Drive\n\nGRAPHICS:\nIntel® UHD Graphics 630\n\nDISPLAY:\nNo Monitor\n\nNETWORKING:\nEthernet LAN\n10/100/1000Base-T(X)\n\nPORTS:\n2 x USB 2.0\n4 x USB 3.0\n1 x LAN Port\n1 x Headphone/Microphone combo port\n1 x Display Port\n1 x HDMI\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nLenovo ThinkCentre M70S\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 7250.00,
+        images: {
+            "REFURBISHED - LENOVO THINKCENTRE M70S SFF - I5 10TH GEN - 8GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m70s-sff-i5-10th-gen-8gb-ddr4-256gb-ssd-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m70s-sff-i5-10th-gen-8gb-ddr4-256gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m70s-sff-i5-10th-gen-8gb-ddr4-256gb-ssd-computer-3.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-lenovo-thinkcentre-m70s-sff-i5-10th-gen-8gb-ddr4-256gb-ssd-computer-4.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
+    {
+        id: 217,
+        handle: "refurbished-dell-optiplex-7070-sff-i7-9th-gen-16gb-ddr4-256gb-ssd-computer",
+        title: "REFURBISHED - DELL OPTIPLEX 7070 SFF - I7 9TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER",
+        description: "The refurbished Dell OptiPlex 7070 Small Form Factor desktop delivers solid performance for office tasks and everyday computing. Powered by an Intel Core i7 9th generation processor with 16GB of DDR4 memory and a 256GB solid-state drive, this PC offers responsive multitasking and fast boot times in a compact SFF chassis that fits neatly into any workspace.\n\nSPECIFICATIONS:\nBRAND:\nDell\n\nMODEL:\nOptiPlex 7070\n\nFORM FACTOR:\nSmall Form Factor\n\nCPU:\nIntel® Core™ i7-9700\n\nRAM:\n16GB DDR4\n\nSSD:\n256GB Solid-State Drive\n\nGPU:\nIntel® UHD Graphics 630\n\nPORTS:\n4 x USB 2.0\n4 x USB 3.0\nHeadphone/Microphone combo port\n1 x LAN Port\n1 x HDMI 1.4\n1 x Display Port\n\nOPERATING SYSTEM:\nWindows 11 Pro 64 Bit\n\nWhat's in the box?\nDell OptiPlex 7070 SFF\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 7250.00,
+        images: {
+            "REFURBISHED - DELL OPTIPLEX 7070 SFF - I7 9TH GEN - 16GB DDR4 - 256GB SSD - COMPUTER": "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7070-sff-i7-9th-gen-16gb-ddr4-256gb-ssd-computer-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7070-sff-i7-9th-gen-16gb-ddr4-256gb-ssd-computer-2.webp",
+            "https://localtechza.co.za/images/Mini%20PCs/refurbished-dell-optiplex-7070-sff-i7-9th-gen-16gb-ddr4-256gb-ssd-computer-3.webp"
+        ],
+        options: [],
+        category: "Mini PCs"
+    },
+
     {
         id: 181,
         handle: "refurbished-mecer-jupiter-h610-mini-pc-i3-12th-gen-8gb-ddr4-128gb-ssd-computer",
@@ -1172,6 +1278,41 @@ const products = [
     // =====================
     // Monitors
     // =====================
+    {
+        id: 223,
+        handle: "refurbished-lg-24mp58vq-24inch-hd-computer-monitor",
+        title: "REFURBISHED - LG 24MP58VQ - 24INCH - HD - COMPUTER MONITOR",
+        description: "The LG 24MP58VQ is a 23.8-inch Full HD IPS monitor that delivers crisp, vibrant visuals and wide viewing angles, making it perfect for everyday office work, business applications, multimedia, and general home use. With HDMI and VGA connectivity and eye-care features like Reader Mode and Flicker Safe, this refurbished computer monitor offers reliable performance and comfortable viewing for any setup.\n\nSPECIFICATIONS:\nBRAND:\nLG\n\nMODEL:\n24MP58VQ\n\nSCREEN SIZE:\n24-inch\n\nDISPLAY:\nLED IPS\n\nRESOLUTION:\nFull HD (1920 × 1080)\n\nASPECT RATIO:\n16:9\n\nREFRESH RATE:\n60Hz\n\nRESPONSE TIME:\n5ms (GTG)\n\nBRIGHTNESS:\n250 cd/m²\n\nCONTRAST RATIO:\n1000:1\n\nVIEWING ANGLE:\n178° / 178°\n\nSCREEN SURFACE:\nAnti-glare\n\nCOLOUR SUPPORT:\n16.7 million colours\n\nCONNECTIVITY:\n1 × HDMI\n1 × VGA (D-Sub)\n\nWhat's in the box?\nLG 24MP58VQ\nPower Cable\n\nWARRANTY:\n12 Months",
+        price: 2150.00,
+        images: {
+            "REFURBISHED - LG 24MP58VQ - 24INCH - HD - COMPUTER MONITOR": "https://localtechza.co.za/images/Monitors/refurbished-lg-24mp58vq-24inch-hd-computer-monitor-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Monitors/refurbished-lg-24mp58vq-24inch-hd-computer-monitor-2.webp",
+            "https://localtechza.co.za/images/Monitors/refurbished-lg-24mp58vq-24inch-hd-computer-monitor-3.webp"
+        ],
+        options: [],
+        category: "Monitors"
+    },
+
+    {
+        id: 222,
+        handle: "refurbished-dell-s2817q-28inch-fhd-computer-monitor",
+        title: "REFURBISHED - DELL S2817Q - 28INCH - FHD - COMPUTER MONITOR",
+        description: "Elevate your workspace with the refurbished Dell S2817Q 28-inch FHD monitor, a premium display designed for professional productivity and sharp visual performance. This computer monitor features accurate colour reproduction, wide viewing angles and versatile connectivity, making it an ideal choice for office environments, multitasking and everyday business use.\n\nSPECIFICATIONS:\nBRAND:\nDELL\n\nMODEL:\nS2817Q\n\nSCREEN SIZE:\n28-inch\n\nDISPLAY:\nLED IPS\n\nRESOLUTION:\n3840 × 2160\n\nASPECT RATIO:\n16:9\n\nREFRESH RATE:\n60Hz\n\nRESPONSE TIME:\n2ms (Fast)\n\nBRIGHTNESS:\n300 cd/m²\n\nCONTRAST RATIO:\n1000:1\n\nCOLOUR GAMUT:\n72% NTSC\n\nSCREEN SURFACE:\nAnti-glare\n\nCONNECTIVITY:\n2 × HDMI 2.0 (MHL)\n1 × DisplayPort 1.2\n1 × Mini DisplayPort\n1 × USB 3.0 Upstream\n2 × USB 3.0 Downstream\n1 × Audio Line-Out\n\nWhat's in the box?\nDell Monitor 28inch\nMonitor stand\nPower cable\n\nWARRANTY:\n12 Months",
+        price: 3950.00,
+        images: {
+            "REFURBISHED - DELL S2817Q - 28INCH - FHD - COMPUTER MONITOR": "https://localtechza.co.za/images/Monitors/refurbished-dell-s2817q-28inch-fhd-computer-monitor-1.webp"
+        },
+        allImages: [
+            "https://localtechza.co.za/images/Monitors/refurbished-dell-s2817q-28inch-fhd-computer-monitor-2.webp",
+            "https://localtechza.co.za/images/Monitors/refurbished-dell-s2817q-28inch-fhd-computer-monitor-3.webp",
+            "https://localtechza.co.za/images/Monitors/refurbished-dell-s2817q-28inch-fhd-computer-monitor-4.webp"
+        ],
+        options: [],
+        category: "Monitors"
+    },
+
     
     {
         id: 85,
