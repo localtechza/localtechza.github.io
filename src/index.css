@@ -6,8 +6,16 @@
   box-sizing: border-box;
 }
 
+html,
 body {
   margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip; /* stops sideways panning on mobile when something is a few px too wide */
+}
+
+body {
   /* Manrope (loaded in index.html) with the previous system stack as
      fallback — display=swap means text is always visible while it loads. */
   font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',

@@ -250,15 +250,17 @@ html, body {
     .footer-content p {
         margin: 5px 0;
         text-align: center;
-        white-space: nowrap; /* Prevents text from breaking into a new line */
+        white-space: normal;
+        overflow-wrap: break-word;
     }
 
     .footer-content p:nth-child(2) {
-        display: inline-block; /* Ensures it's on the same line */
+        display: block;
     }
 
     .footer-content p:nth-child(2) a {
-        white-space: nowrap; /* Ensures email stays on the same line */
+        white-space: normal;
+        overflow-wrap: break-word;
     }
 }
 
